@@ -1,0 +1,42 @@
+version: 1
+# All limits are per invocation. No automatic multi-decade reconciliation.
+reserve_bytes: 536870912
+max_requests: 150
+transfer_bytes: 30000000
+max_elapsed_minutes: 30
+providers:
+  fred:
+    core: true
+    cadence_days: 1
+    lookback_days: {D: 35, W: 112, M: 365, Q: 730}
+  wdi:
+    core: true
+    cadence_days: 30
+    lookback_days: {A: 1095}
+  alfred:
+    core: false
+    cadence_days: 28
+    lookback_days: {M: 455, Q: 730}
+  imf:
+    core: false
+    cadence_days: 30
+    release_months: [4, 10]
+    release_window_days: 7
+    lookback_days: {A: 730}
+  oecd:
+    core: false
+    cadence_days: 30
+    lookback_days: {M: 365}
+  mospi:
+    core: false
+    cadence_days: 90
+    lookback_days: {M: 31}
+    historical_only: true
+  mospi-release:
+    core: false
+    manual: true
+    instruction: Verify the new dated official PDF, reviewed cells, base and hash before enabling any new issue.
+  rbi:
+    core: false
+    manual: true
+    instruction: Reconcile the official WSS or Bulletin with the approved local extract. Use import-rbi for validation and refresh --source rbi --series NAME --file PATH for promotion.

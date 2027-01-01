@@ -1,0 +1,32 @@
+version: 1
+campaign: '2026-12-27'
+# Exact economic rules. A missing rule is an intentional refusal to derive.
+growth:
+  fred: [real_gdp, cpi_sa, cpi_headline, industrial_production, nonfarm_payrolls, retail_food_sales, cpi_food, cpi_energy]
+  alfred: [real_gdp, cpi_headline, cpi_sa, nonfarm_payrolls, retail_food_sales]
+  mospi: [cpi_legacy_general, cpi_legacy_cfpi, iip_legacy_mining]
+  mospi-release: [real_gdp, real_gva, real_pfce, real_exports, real_imports, cpi_headline, cpi_food,
+                  cpi_housing_utilities, cpi_transport, iip_overall, iip_mining,
+                  iip_manufacturing, iip_electricity_gas, iip_water_waste]
+  rbi: [merch_exports, merch_imports, inr_neer_40]
+rate_changes:
+  fred: [unemployment, effective_funds]
+  alfred: [unemployment]
+daily:
+  fred.USA.treasury_10y: mean_observed_yield
+  fred.USA.treasury_2y: mean_observed_yield
+  fred.USA.wti_spot: mean_observed_spot
+# Calendar-day review thresholds from reference end, not asserted provider publication dates.
+stale_days:
+  fred: {D: 8, W: 21, M: 65, Q: 120}
+  wdi: {A: 550}
+  imf: {A: 550}
+  oecd: {M: 90}
+  mospi: {M: 65}
+  mospi-release: {Q: 130, M: 65}
+  rbi: {W: 21, fortnightly: 40, M: 95}
+# Changing a pinned rule or adding a verified methodology break changes the snapshot ID.
+breaks: {}
+# Guard thresholds for investigation, not outlier removal.
+jump_percent: {D: 25, W: 12, M: 10, Q: 12, A: 30, fortnightly: 20}
+jump_points: {D: 1, W: 2, M: 2, Q: 4, A: 8, fortnightly: 5}

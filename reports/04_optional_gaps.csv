@@ -1,0 +1,19 @@
+series_id,period_start,observation_id,severity,code,detail
+BLS.USA.cpi_energy_importance,,,warning,catalogue_only,"metadata_only in audit, outside Phase 02 allowlist"
+BLS.USA.cpi_food_importance,,,warning,catalogue_only,"metadata_only in audit, outside Phase 02 allowlist"
+Federal Reserve Board.IND.inr_usd,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_food_weight,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_headline_linked,,,warning,catalogue_only,"metadata_only in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_housing_utilities_weight,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_legacy_rice_pds,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_transport_weight,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+RBI.IND.inr_usd,,,warning,catalogue_only,"manual_download in audit, outside Phase 02 allowlist"
+alfred.USA.bank_credit,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.cpi_energy,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.cpi_food,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.effective_funds,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.industrial_production,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.trade_balance_gs,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.treasury_10y,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.treasury_2y,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.wti_spot,,,warning,catalogue_only,No ALFRED cutoff selected for this series

@@ -1,0 +1,7 @@
+cutoff,quarter,month,prior_yoy_quarters,payroll_latest,signal_in_hand,advance_level_available_later,advance_yoy_scorable,complete_origin
+2026-07-31,2026-07-01,1,10,2026-06-01,True,True,False,False
+2026-08-31,2026-07-01,2,10,2026-07-01,True,True,False,False
+2026-09-30,2026-07-01,3,10,2026-08-01,True,True,False,False
+2026-10-31,2026-10-01,1,11,2026-09-01,True,False,False,False
+2026-11-30,2026-10-01,2,11,2026-10-01,True,False,False,False
+2026-12-26,2026-10-01,3,11,2026-11-01,True,False,False,False

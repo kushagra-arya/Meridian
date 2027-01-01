@@ -1,0 +1,61 @@
+version: cpi-v1
+# Percent of basket and percentage points are different quantities.
+residual_limit_pp: '0.002'
+USA:
+  basket: CPI-U
+  scope: U.S. city average, all urban consumers
+  adjustment: NSA
+  base: 1982-84
+  headline: SA0
+  nodes:
+    SA0: [null, All items, fred.USA.cpi_headline, CPIAUCNS]
+    SAF1: [SA0, Food, fred.USA.cpi_food, CPIUFDNS]
+    SA0E: [SA0, Energy, fred.USA.cpi_energy, CPIENGNS]
+    SA0L1E: [SA0, All items less food and energy, null, null]
+  method: https://www.bls.gov/cpi/factsheets/contributions-effects.htm
+  codes: https://www.bls.gov/cpi/additional-resources/index-publication-level.htm
+  aggregation: https://www.bls.gov/opub/hom/cpi/calculation.htm
+  # BLS Tables 1 and 7. Importance is for the preceding month only.
+  releases:
+    '2026-01': https://www.bls.gov/news.release/archives/cpi_02132026.htm
+    '2026-02': https://www.bls.gov/news.release/archives/cpi_03112026.htm
+    '2026-03': https://www.bls.gov/news.release/archives/cpi_04102026.htm
+    '2026-04': https://www.bls.gov/news.release/archives/cpi_05122026.htm
+    '2026-05': https://www.bls.gov/news.release/archives/cpi_06102026.htm
+    '2026-06': https://www.bls.gov/news.release/archives/cpi_07142026.htm
+    '2026-07': https://www.bls.gov/news.release/archives/cpi_08122026.htm
+    '2026-08': https://www.bls.gov/news.release/archives/cpi_09112026.htm
+    '2026-09': https://www.bls.gov/news.release/archives/cpi_10142026.htm
+    '2026-11': https://www.bls.gov/news.release/archives/cpi_12102026.htm
+IND:
+  basket: CPI 2024
+  scope: All India, Combined
+  adjustment: unknown
+  base: '2024'
+  headline: All India
+  nodes:
+    All India: [null, All items, mospi-release.IND.cpi_headline, Combined / All India / All items]
+    '01': [All India, Food and beverages, mospi-release.IND.cpi_food, Combined / 01 / Food and beverages]
+    '02': [All India, Tobacco and intoxicants, null, null]
+    '03': [All India, Clothing and footwear, null, null]
+    '04': [All India, Housing and utilities including fuels, mospi-release.IND.cpi_housing_utilities, Combined / 04 / Housing and utilities]
+    '05': [All India, Furnishings and household maintenance, null, null]
+    '06': [All India, Health, null, null]
+    '07': [All India, Transport, mospi-release.IND.cpi_transport, Combined / 07 / Transport]
+    '08': [All India, Information and communication, null, null]
+    '09': [All India, Recreation sport and culture, null, null]
+    '10': [All India, Education services, null, null]
+    '11': [All India, Restaurants and accommodation, null, null]
+    '13': [All India, Personal care and other services, null, null]
+  method: https://mospi.gov.in/uploads/documents/documents/1770891066052-Annexure_V.pdf
+  releases:
+    '2026-01': india_cpi
+    '2026-11': india_nov
+  legacy:
+    series: mospi.IND.cpi_legacy_cfpi
+    code: All India/Combined/Consumer Food Price-Overall
+    base: '2012'
+  current:
+    series: mospi.IND.cpi_headline_2024_linked
+    code: All India Combined general CPI
+    start: '2025-01-01'

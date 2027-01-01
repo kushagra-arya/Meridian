@@ -1,0 +1,62 @@
+name: MERIDIAN validation and optional local refresh
+'on':
+  workflow_dispatch:
+    inputs:
+      refresh:
+        type: boolean
+        description: Run on the approved persistent Windows host
+        default: false
+  schedule:
+    - cron: '30 1 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: meridian-daily
+  cancel-in-progress: false
+jobs:
+  test:
+    if: github.event_name == 'workflow_dispatch' || vars.MERIDIAN_TEST_CRON == 'enabled' || vars.MERIDIAN_DURABLE_REFRESH == 'enabled'
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.10'
+      - name: Install pinned local dependencies
+        shell: powershell
+        run: .\scripts\setup.ps1
+      - name: Offline tests only
+        shell: powershell
+        run: |
+          .\.venv\Scripts\python.exe -m meridian validate
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+  refresh:
+    needs: test
+    if: vars.MERIDIAN_DURABLE_REFRESH == 'enabled' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.refresh)
+    runs-on: [self-hosted, Windows, X64, meridian-persistent]
+    timeout-minutes: 35
+    environment: meridian-local
+    steps:
+      # No checkout or clean. Use a separately provisioned durable, private workspace.
+      - name: Run trusted installed code against local state
+        shell: powershell
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          MOSPI_USERNAME: ${{ secrets.MOSPI_USERNAME }}
+          MOSPI_PASSWORD: ${{ secrets.MOSPI_PASSWORD }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if (-not $env:MERIDIAN_ROOT -or -not (Test-Path -LiteralPath (Join-Path $env:MERIDIAN_ROOT 'data\warehouse\CURRENT.json'))) {
+            throw 'The approved persistent local workspace is required.'
+          }
+          if (-not $env:FRED_API_KEY) { throw 'Missing Actions secret FRED_API_KEY' }
+          if (-not $env:MOSPI_USERNAME -or -not $env:MOSPI_PASSWORD) { throw 'Missing MoSPI Actions secrets' }
+          Set-Location -LiteralPath $env:MERIDIAN_ROOT
+          $head = git rev-parse HEAD
+          if ($LASTEXITCODE -ne 0 -or $head -ne $env:GITHUB_SHA) { throw 'Install the reviewed workflow revision on the persistent host first.' }
+          & powershell.exe -NoProfile -NonInteractive -File .\scripts\refresh.ps1
+          exit $LASTEXITCODE

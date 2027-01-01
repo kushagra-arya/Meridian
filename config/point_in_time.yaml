@@ -1,0 +1,71 @@
+version: 1
+review_date: '2026-12-27'
+initial:
+  alfred.USA.real_gdp:
+    source: https://www.bea.gov/news/schedule/full
+    dates:
+      '2026-01-01': '2026-04-30'
+      '2026-04-01': '2026-07-30'
+      '2026-07-01': '2026-10-29'
+  alfred.USA.cpi_headline:
+    source: https://www.bls.gov/schedule/2026/
+    dates:
+      '2026-11-01': '2026-12-10'
+# Documentary calendar snapshot. These dates are never data availability timestamps.
+calendar:
+  - indicators: [real_gdp]
+    source: fred
+    next: '2027-01-28'
+    url: https://www.bea.gov/news/schedule/next-year
+  - indicators: [cpi_headline, cpi_food, cpi_energy, cpi_sa]
+    source: fred
+    next: '2027-01-13'
+    url: https://www.bls.gov/schedule/2027/
+  - indicators: [nonfarm_payrolls, unemployment]
+    source: fred
+    next: '2027-01-08'
+    url: https://www.bls.gov/schedule/2027/
+  - indicators: [industrial_production]
+    source: fred
+    next: '2027-01-15'
+    url: https://www.federalreserve.gov/releases/g17/
+  - indicators: [real_gdp, real_gva, real_pfce, real_exports, real_imports]
+    source: mospi-release
+    next: '2027-02-26'
+    receipt: india_gdp
+  - indicators: [cpi_headline, cpi_food, cpi_housing_utilities, cpi_transport]
+    source: mospi-release
+    next: '2027-01-12'
+    qualification: or next working day
+    receipt: india_nov
+  - indicators: [iip_overall, iip_mining, iip_manufacturing, iip_electricity_gas, iip_water_waste]
+    source: mospi-release
+    next: '2026-12-28'
+    receipt: india_iip
+pseudo:
+  # Month-end planning assumptions. No dates are written to the warehouse.
+  fred: {M: 1, Q: 1}
+methods:
+  gdp_nowcast: {train: 60, holdout: 12, recent: 4, horizons: [1, 2, 3]}
+  cpi_forecast: {train: 120, holdout: 24, recent: 12, horizons: [1, 3, 6]}
+  industrial_production: {train: 96, holdout: 24, recent: 12, horizons: [1, 3, 6]}
+  unemployment: {train: 96, holdout: 24, recent: 12, horizons: [1, 3, 6]}
+  regimes: {train: 80, holdout: 16, recent: 4, horizons: [0]}
+  break_gdp: {train: 48, holdout: 8, recent: 12, horizons: [0]}
+  break_cpi: {train: 96, holdout: 12, recent: 24, horizons: [0]}
+  cpi_contributions: {train: 13, holdout: 0, recent: 13, horizons: [0]}
+  scenarios: {train: 80, holdout: 16, recent: 4, horizons: [1]}
+design:
+  gdp_nowcast: {primary: "prior real GDP YoY and last eligible payroll YoY", optional: "IP, retail sales and unemployment", fallback: "GDP persistence only, label a different specification"}
+  gdp_nowcast_india: {primary: "quarterly real GDP and monthly total IIP YoY", optional: "credit and merchandise exports", fallback: "defer pending same-base history"}
+  cpi_forecast: {primary: "headline CPI YoY lags from national index", optional: "energy and food indices with matching definitions", fallback: "persistence and seasonal naive if observed"}
+  industrial_production: {primary: "total IP YoY lags", optional: "sector and payroll indicators", fallback: "total IP seasonal naive, never substitute mining"}
+  unemployment: {primary: "national unemployment rate lags in percent", optional: "payroll growth and production", fallback: "no change, no annual interpolation"}
+  regimes: {primary: "quarterly GDP YoY and quarter-end headline CPI YoY", optional: "unemployment and rates", fallback: "defer when either input is absent"}
+  break_gdp: {primary: "same-basis real GDP YoY", optional: "revision and methodology notes", fallback: "descriptive split at documented boundaries only"}
+  break_cpi: {primary: "same-basket CPI YoY", optional: "basket and weight change notes", fallback: "do not join incompatible bases"}
+  cpi_contributions: {primary: "exhaustive category hierarchy, dated weights and index pairs", optional: "published contributions to reconcile", fallback: "individual categories only"}
+  scenarios: {primary: "prior-quarter close payroll YoY and effective funds rate", optional: "IP or oil, one at a time", fallback: "defer until shocks defined"}
+  scenarios_india: {primary: "prior-quarter close IIP and credit growth", optional: "repo and trade", fallback: "defer until releases align"}
+  international_comparison: {primary: "eight WDI measures by reported year", optional: "OECD CLI context", fallback: "restrict to common nonmissing labels"}
+  official_weo_outlook: {primary: "WEO GDP projections with published edition", optional: "separately classified fiscal measures", fallback: "no accuracy scoring from a single edition"}

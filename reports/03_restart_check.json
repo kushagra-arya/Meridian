@@ -1,0 +1,50 @@
+{
+  "before": {
+    "files": 2804,
+    "fingerprint": "bade1f88a6fcc82ecdbc93fbb420b4819d6d69fc377350086e9e3ca347583a51",
+    "requests": 569,
+    "checkpoints": 332
+  },
+  "checks": [
+    {
+      "arguments": [
+        "-m",
+        "meridian",
+        "backfill",
+        "--resume",
+        "--source",
+        "rbi",
+        "--series",
+        "repo_week_end"
+      ],
+      "result": {
+        "outcomes": {},
+        "skipped": 1,
+        "stopped": [],
+        "requests": 569,
+        "download_bytes": 9213062
+      }
+    },
+    {
+      "arguments": [
+        "-m",
+        "meridian",
+        "backfill",
+        "--resume"
+      ],
+      "result": {
+        "outcomes": {},
+        "skipped": 332,
+        "stopped": [],
+        "requests": 569,
+        "download_bytes": 9213062
+      }
+    }
+  ],
+  "after": {
+    "files": 2804,
+    "fingerprint": "bade1f88a6fcc82ecdbc93fbb420b4819d6d69fc377350086e9e3ca347583a51",
+    "requests": 569,
+    "checkpoints": 332
+  }
+}

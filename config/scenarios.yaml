@@ -1,0 +1,16 @@
+version: us-conditional-v1
+series:
+  gdp: [fred.USA.real_gdp.yoy, GDPC1, Q, '%', '2017', SAAR]
+  payroll: [fred.USA.nonfarm_payrolls.yoy, PAYEMS, M, '%', null, SA]
+  funds: [fred.USA.effective_funds, FEDFUNDS, M, '%', null, NSA]
+penalty: 0.1
+max_vif: 5.0
+max_horizon: 4
+bootstrap:
+  seed: 12041
+  draws: 1500
+  block: 4
+guardrails:
+  change_quantiles: [0.025, 0.975]
+  typical_quantiles: [0.05, 0.95]
+  max_abs_pp: {funds: 1.0, payroll: 1.5}

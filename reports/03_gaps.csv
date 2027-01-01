@@ -1,0 +1,233 @@
+series_id,reason,detail
+mospi.IND.cpi_legacy_general,empty_response,2014-01-01..2014-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2015-01-01..2015-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2016-01-01..2016-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2017-01-01..2017-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2018-01-01..2018-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2019-01-01..2019-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2020-01-01..2020-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2021-01-01..2021-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2022-01-01..2022-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2023-01-01..2023-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2024-01-01..2024-12-31 as_of=None
+mospi.IND.cpi_legacy_general,empty_response,2025-01-01..2025-12-31 as_of=None
+wdi.IND.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.IND.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.IND.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.IND.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.IND.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.IND.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.IND.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.IND.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.IND.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.IND.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.IND.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.IND.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.IND.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.IND.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.USA.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.USA.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.USA.cpi_inflation,explicit_missing,1 source missing markers retained
+wdi.USA.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.USA.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.USA.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.USA.trade_share,explicit_missing,1 source missing markers retained
+wdi.USA.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.USA.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.USA.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.USA.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.USA.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.USA.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.USA.general_gov_gross_debt,shorter_than_window,31 returned vs 32 calendar slots. Check endpoints and source gaps.
+imf.USA.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.USA.general_gov_net_lending,shorter_than_window,31 returned vs 32 calendar slots. Check endpoints and source gaps.
+imf.USA.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.USA.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.CHN.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CHN.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CHN.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CHN.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CHN.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CHN.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CHN.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CHN.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.CHN.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.CHN.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.CHN.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.CHN.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.CHN.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.CHN.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.JPN.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.JPN.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.JPN.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.JPN.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.JPN.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.JPN.trade_share,explicit_missing,1 source missing markers retained
+wdi.JPN.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.JPN.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.JPN.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.JPN.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.JPN.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.JPN.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.JPN.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.JPN.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.JPN.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.DEU.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.DEU.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.DEU.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.DEU.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.DEU.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.DEU.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.DEU.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.DEU.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.DEU.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.DEU.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.DEU.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.DEU.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.DEU.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.DEU.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.GBR.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.GBR.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.GBR.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.GBR.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.GBR.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.GBR.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.GBR.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.GBR.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.GBR.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.GBR.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.GBR.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.GBR.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.GBR.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.GBR.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.FRA.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.FRA.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.FRA.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.FRA.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.FRA.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.FRA.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.FRA.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.FRA.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.FRA.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.FRA.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.FRA.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.FRA.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.FRA.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.FRA.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.CAN.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CAN.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CAN.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CAN.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CAN.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CAN.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CAN.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.CAN.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.CAN.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.CAN.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.CAN.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.CAN.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.CAN.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.CAN.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.BRA.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.BRA.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.BRA.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.BRA.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.BRA.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.BRA.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.BRA.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.BRA.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.BRA.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.BRA.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.BRA.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.BRA.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.BRA.general_gov_net_lending,shorter_than_window,31 returned vs 32 calendar slots. Check endpoints and source gaps.
+imf.BRA.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.BRA.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+wdi.KOR.real_gdp_growth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.KOR.real_gdp_per_capita,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.KOR.cpi_inflation,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.KOR.unemployment_ilo,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.KOR.population,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.KOR.trade_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.KOR.current_account_share,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+wdi.KOR.life_expectancy_at_birth,explicit_missing,1 source missing markers retained
+wdi.KOR.life_expectancy_at_birth,shorter_than_window,26 returned vs 27 calendar slots. Check endpoints and source gaps.
+imf.KOR.real_gdp_growth,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.KOR.cpi_inflation,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.KOR.general_gov_gross_debt,shorter_than_window,20 returned vs 32 calendar slots. Check endpoints and source gaps.
+imf.KOR.general_gov_gross_debt,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+imf.KOR.general_gov_net_lending,shorter_than_window,20 returned vs 32 calendar slots. Check endpoints and source gaps.
+imf.KOR.general_gov_net_lending,WEO_classification,Unconfirmed forecast split kept as staff estimates. Future periods segregated.
+oecd.KOR.leading_indicator,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+fred.USA.real_gdp,shorter_than_window,107 returned vs 108 calendar slots. Check endpoints and source gaps.
+alfred.USA.real_gdp,limited_vintages,Selected cutoffs only. No complete first-print panel.
+fred.USA.cpi_sa,explicit_missing,1 source missing markers retained
+fred.USA.cpi_sa,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.cpi_sa,explicit_missing,6 source missing markers retained
+alfred.USA.cpi_sa,limited_vintages,Selected cutoffs only. No complete first-print panel.
+fred.USA.cpi_headline,explicit_missing,1 source missing markers retained
+fred.USA.cpi_headline,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.cpi_headline,explicit_missing,6 source missing markers retained
+alfred.USA.cpi_headline,limited_vintages,Selected cutoffs only. No complete first-print panel.
+fred.USA.industrial_production,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.industrial_production,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.nonfarm_payrolls,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.nonfarm_payrolls,limited_vintages,Selected cutoffs only. No complete first-print panel.
+fred.USA.unemployment,explicit_missing,1 source missing markers retained
+fred.USA.unemployment,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.unemployment,explicit_missing,6 source missing markers retained
+alfred.USA.unemployment,limited_vintages,Selected cutoffs only. No complete first-print panel.
+fred.USA.retail_food_sales,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.retail_food_sales,limited_vintages,Selected cutoffs only. No complete first-print panel.
+fred.USA.effective_funds,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.effective_funds,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.treasury_10y,explicit_missing,291 source missing markers retained
+fred.USA.treasury_10y,shorter_than_window,7037 returned vs 7040 calendar slots. Check endpoints and source gaps.
+alfred.USA.treasury_10y,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.treasury_2y,explicit_missing,291 source missing markers retained
+fred.USA.treasury_2y,shorter_than_window,7037 returned vs 7040 calendar slots. Check endpoints and source gaps.
+alfred.USA.treasury_2y,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.trade_balance_gs,shorter_than_window,322 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.trade_balance_gs,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.bank_credit,shorter_than_window,1406 returned vs 1408 calendar slots. Check endpoints and source gaps.
+alfred.USA.bank_credit,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.wti_spot,explicit_missing,651 source missing markers retained
+fred.USA.wti_spot,shorter_than_window,7037 returned vs 7040 calendar slots. Check endpoints and source gaps.
+alfred.USA.wti_spot,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.cpi_food,explicit_missing,1 source missing markers retained
+fred.USA.cpi_food,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.cpi_food,outside_selection,No ALFRED cutoff selected for this series
+fred.USA.cpi_energy,explicit_missing,1 source missing markers retained
+fred.USA.cpi_energy,shorter_than_window,323 returned vs 324 calendar slots. Check endpoints and source gaps.
+alfred.USA.cpi_energy,outside_selection,No ALFRED cutoff selected for this series
+mospi-release.IND.real_gdp,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.real_gva,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.real_pfce,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.real_exports,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.real_imports,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.cpi_headline,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.cpi_food,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.cpi_housing_utilities,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.cpi_transport,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.iip_overall,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.iip_mining,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.iip_manufacturing,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.iip_electricity_gas,sparse_publication,Reviewed statements only. No full historical feed.
+mospi-release.IND.iip_water_waste,sparse_publication,Reviewed statements only. No full historical feed.
+mospi.IND.iip_legacy_mining,shorter_than_window,168 returned vs 171 calendar slots. Check endpoints and source gaps.
+rbi.IND.repo_week_end,sparse_publication,Reviewed statements only. No full historical feed.
+rbi.IND.scb_credit_growth,sparse_publication,Reviewed statements only. No full historical feed.
+rbi.IND.broad_money,sparse_publication,Reviewed statements only. No full historical feed.
+rbi.IND.inr_neer_40,sparse_publication,Reviewed statements only. No full historical feed.
+rbi.IND.merch_exports,sparse_publication,Reviewed statements only. No full historical feed.
+rbi.IND.merch_imports,sparse_publication,Reviewed statements only. No full historical feed.
+mospi.IND.cpi_legacy_general,shorter_than_window,17 returned vs 168 calendar slots. Check endpoints and source gaps.
+BLS.USA.cpi_food_importance,excluded,"metadata_only in audit, outside Phase 02 allowlist"
+BLS.USA.cpi_energy_importance,excluded,"metadata_only in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_food_weight,excluded,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_housing_utilities_weight,excluded,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_transport_weight,excluded,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_headline_linked,excluded,"metadata_only in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_legacy_rice_pds,excluded,"verified in audit, outside Phase 02 allowlist"
+RBI.IND.inr_usd,excluded,"manual_download in audit, outside Phase 02 allowlist"
+Federal Reserve Board.IND.inr_usd,excluded,"verified in audit, outside Phase 02 allowlist"

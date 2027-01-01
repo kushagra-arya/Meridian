@@ -1,0 +1,35 @@
+version: 1
+archive: "2026-12-27"
+start: "2000-01-01"
+through: "2026-12-27"
+india_start: "2012-01-01"
+# Campaign-wide ceilings, including the pilot and subsequent resumes.
+max_requests: 850
+max_download_bytes: 50000000
+max_archive_bytes: 150000000
+source_requests:
+  wdi: 40
+  imf: 60
+  fred: 150
+  alfred: 160
+  oecd: 6
+  mospi: 400
+  mospi-release: 8
+  rbi: 0
+vintages:
+  series: [GDPC1, CPIAUCNS, CPIAUCSL, PAYEMS, UNRATE, RSAFS]
+  start: "2023-01-01"
+  cutoffs: ["2026-07-31", "2026-08-31", "2026-09-30", "2026-10-31", "2026-11-30", "2026-12-27"]
+  # BEA advance GDP and BLS November CPI announcement dates. Test actual availability.
+  targets:
+    - [GDPC1, "2026-01-01", "2026-04-30"]
+    - [GDPC1, "2026-04-01", "2026-07-30"]
+    - [GDPC1, "2026-07-01", "2026-10-29"]
+    - [CPIAUCNS, "2026-11-01", "2026-12-10"]
+manual:
+  repo_week_end: wss5-20261225.csv
+  scb_credit_growth: scb_credit_growth.csv
+  broad_money: broad_money.csv
+  inr_neer_40: inr_neer_40.csv
+  merch_exports: merch_exports.csv
+  merch_imports: merch_imports.csv

@@ -1,0 +1,7 @@
+series_id,snapshots,periods,snapshot_rows,first_cutoff,last_cutoff
+alfred.USA.cpi_headline,7,47,268,2026-07-31,2026-12-26
+alfred.USA.cpi_sa,6,47,267,2026-07-31,2026-12-26
+alfred.USA.nonfarm_payrolls,6,47,267,2026-07-31,2026-12-26
+alfred.USA.real_gdp,9,15,90,2026-04-30,2026-12-26
+alfred.USA.retail_food_sales,6,47,267,2026-07-31,2026-12-26
+alfred.USA.unemployment,6,47,267,2026-07-31,2026-12-26

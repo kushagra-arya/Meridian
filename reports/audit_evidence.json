@@ -1,0 +1,5105 @@
+[
+  {
+    "id": "wdi",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/country/IND;USA;CHN;JPN;DEU;GBR;FRA;CAN;BRA;KOR/indicator/NY.GDP.MKTP.KD.ZG;NY.GDP.PCAP.KD;FP.CPI.TOTL.ZG;SL.UEM.TOTL.ZS;SP.POP.TOTL;NE.TRD.GNFS.ZS;BN.CAB.XOKA.GD.ZS;SP.DYN.LE00.IN?source=2&mrnev=2&format=json&per_page=160",
+    "http": 200,
+    "bytes_read": 33950,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:50:06+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:50:06 GMT",
+    "sha256_read": "ed3754c3668be521a1dc5a062df3d7146db33dd3a4de1bd0020a127cca7b2b7e",
+    "elapsed_ms": 1500,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": 160,
+      "total": 160,
+      "sourceid": null,
+      "lastupdated": "2026-12-16"
+    },
+    "records": 160,
+    "first": "2023",
+    "last": "2025",
+    "fields": [
+      "indicator",
+      "country",
+      "countryiso3code",
+      "date",
+      "value",
+      "obs_status",
+      "decimal"
+    ],
+    "coverage": {
+      "BRA/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "BRA/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "BRA/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "BRA/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "BRA/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "BRA/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "BRA/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "BRA/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "CAN/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "CAN/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "CAN/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "CAN/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "CAN/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "CAN/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "CAN/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "CAN/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "CHN/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "CHN/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "CHN/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "CHN/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "CHN/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "CHN/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "CHN/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "CHN/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "DEU/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "DEU/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "DEU/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "DEU/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "DEU/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "DEU/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "DEU/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "DEU/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "FRA/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "FRA/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "FRA/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "FRA/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "FRA/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "FRA/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "FRA/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "FRA/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "GBR/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "GBR/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "GBR/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "GBR/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "GBR/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "GBR/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "GBR/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "GBR/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "IND/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "IND/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "IND/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "IND/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "IND/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "IND/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "IND/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "IND/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "JPN/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "JPN/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "JPN/NE.TRD.GNFS.ZS": [
+        "2023",
+        "2024"
+      ],
+      "JPN/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "JPN/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "JPN/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "JPN/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "JPN/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "KOR/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "KOR/FP.CPI.TOTL.ZG": [
+        "2024",
+        "2025"
+      ],
+      "KOR/NE.TRD.GNFS.ZS": [
+        "2024",
+        "2025"
+      ],
+      "KOR/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "KOR/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "KOR/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "KOR/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "KOR/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ],
+      "USA/BN.CAB.XOKA.GD.ZS": [
+        "2024",
+        "2025"
+      ],
+      "USA/FP.CPI.TOTL.ZG": [
+        "2023",
+        "2024"
+      ],
+      "USA/NE.TRD.GNFS.ZS": [
+        "2023",
+        "2024"
+      ],
+      "USA/NY.GDP.MKTP.KD.ZG": [
+        "2024",
+        "2025"
+      ],
+      "USA/NY.GDP.PCAP.KD": [
+        "2024",
+        "2025"
+      ],
+      "USA/SL.UEM.TOTL.ZS": [
+        "2024",
+        "2025"
+      ],
+      "USA/SP.DYN.LE00.IN": [
+        "2023",
+        "2024"
+      ],
+      "USA/SP.POP.TOTL": [
+        "2024",
+        "2025"
+      ]
+    },
+    "example": {
+      "indicator": "NY.GDP.MKTP.KD.ZG",
+      "countryiso3code": "BRA",
+      "date": "2025",
+      "value": 2.2857464902475
+    }
+  },
+  {
+    "id": "imf_codes",
+    "method": "GET",
+    "url": "https://www.imf.org/external/datamapper/api/v2/indicators",
+    "http": 403,
+    "bytes_read": 418,
+    "result": "http_error",
+    "retrieved_utc": "2026-12-26T23:50:07+00:00",
+    "media": "text/html",
+    "declared_bytes": "418",
+    "server_date": "Sat, 26 Dec 2026 23:50:07 GMT",
+    "sha256_read": "21a6e5ad14c332948e7bcbd9648d9d98fb35f32c0112e69a5925687c539a772b",
+    "elapsed_ms": 156
+  },
+  {
+    "id": "imf_gdp",
+    "method": "GET",
+    "url": "https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH/IND/USA/CHN/JPN/DEU/GBR/FRA/CAN/BRA/KOR?periods=2024,2025,2026,2027",
+    "http": 403,
+    "bytes_read": 506,
+    "result": "http_error",
+    "retrieved_utc": "2026-12-26T23:50:07+00:00",
+    "media": "text/html",
+    "declared_bytes": "506",
+    "server_date": "Sat, 26 Dec 2026 23:50:07 GMT",
+    "sha256_read": "e6fc2e3ac1b659454f32f29e562c4dc1f078e3cd03cd03943708b4afe68ecb54",
+    "elapsed_ms": 125
+  },
+  {
+    "id": "oecd_structure",
+    "method": "GET",
+    "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.STES/DSD_STES@DF_CLI/latest?references=all",
+    "http": 200,
+    "bytes_read": 1800001,
+    "result": "size_cap",
+    "retrieved_utc": "2026-12-26T23:50:08+00:00",
+    "media": "application/vnd.sdmx.structure+xml",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:50:08 GMT",
+    "sha256_read": "05c73e949c9e3a2a0cf14e76259fa969d068391dbd196aefa9e5e3cd96685a98",
+    "elapsed_ms": 2094
+  },
+  {
+    "id": "rbi",
+    "method": "GET",
+    "url": "https://data.rbi.org.in/",
+    "http": 200,
+    "bytes_read": 50732,
+    "result": "html",
+    "retrieved_utc": "2026-12-26T23:50:10+00:00",
+    "media": "text/html",
+    "declared_bytes": "50732",
+    "server_date": "Sat, 26 Dec 2026 23:50:10 GMT",
+    "sha256_read": "6df017cb8d40dbd2dfa779b92ba7dd012ad9769e37ee026d253ba716cf2ffbc9",
+    "elapsed_ms": 1234
+  },
+  {
+    "id": "cpi_spec",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/layout/swagger_user_cpi.yaml",
+    "http": 200,
+    "bytes_read": 5982,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:50:11+00:00",
+    "media": "text/yaml",
+    "declared_bytes": "5982",
+    "server_date": "Sat, 26 Dec 2026 23:50:12 GMT",
+    "sha256_read": "f1b5533a9503ac466b61b5212e61ba094269630f9e9636b6e0d96be4338fd2af",
+    "elapsed_ms": 203,
+    "version": "1.0.11",
+    "paths": {
+      "/api/cpi/getItemIndex": [
+        "base_year",
+        "year",
+        "month_code",
+        "item_code",
+        "page",
+        "Format"
+      ],
+      "/api/cpi/getCPIIndex": [
+        "base_year",
+        "series",
+        "year",
+        "month_code",
+        "state_code",
+        "group_code",
+        "subgroup_code",
+        "sector_code",
+        "page",
+        "Format"
+      ]
+    }
+  },
+  {
+    "id": "iip_spec",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/layout/swagger_user_iip.yaml",
+    "http": 200,
+    "bytes_read": 6134,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:50:11+00:00",
+    "media": "text/yaml",
+    "declared_bytes": "6134",
+    "server_date": "Sat, 26 Dec 2026 23:50:13 GMT",
+    "sha256_read": "fe4eb7632bab035e24934e704b522df778f1e5759cce6001dbcde6c34019bf04",
+    "elapsed_ms": 234,
+    "version": "1.0.11",
+    "paths": {
+      "/api/iip/getIIPAnnual": [
+        "base_year",
+        "financial_year",
+        "category_code",
+        "subcategory_code",
+        "page",
+        "type",
+        "Format"
+      ],
+      "/api/iip/getIIPMonthly": [
+        "base_year",
+        "year",
+        "month_code",
+        "category_code",
+        "subcategory_code",
+        "page",
+        "type",
+        "Format"
+      ]
+    }
+  },
+  {
+    "id": "nas_spec",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/layout/swagger_user_nas.yaml",
+    "http": 200,
+    "bytes_read": 4186,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:50:11+00:00",
+    "media": "text/yaml",
+    "declared_bytes": "4186",
+    "server_date": "Sat, 26 Dec 2026 23:50:12 GMT",
+    "sha256_read": "7f65bf3f1030ee433d1d4c6271a1fa2db225d616bec5f6dc2a76f5269a1c4f72",
+    "elapsed_ms": 188,
+    "version": "1.0.11",
+    "paths": {
+      "/api/nas/getNASData": [
+        "series",
+        "frequency_code",
+        "indicator_code",
+        "quarterly_code",
+        "year",
+        "approach_code",
+        "revision_code",
+        "account_code",
+        "institutional_code",
+        "industry_code",
+        "subindustry_code",
+        "page",
+        "Format"
+      ]
+    }
+  },
+  {
+    "id": "cpi_meta",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/API/CPI%20Metadata.xlsx",
+    "http": 200,
+    "bytes_read": 34619,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:50:12+00:00",
+    "media": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "declared_bytes": "34619",
+    "server_date": "Sat, 26 Dec 2026 23:50:13 GMT",
+    "sha256_read": "b241cee7548a98b2dfae9cf2419339e8efa6287318993d42226a15d5366faf7e",
+    "elapsed_ms": 312,
+    "sheets": [
+      "Series",
+      "Month",
+      "State_code",
+      "Group_code",
+      "SubGroup_code",
+      "Sector",
+      "Item"
+    ],
+    "checked": {
+      "All India": "99",
+      "Combined": "3",
+      "General": "8",
+      "Rice PDS": "1.1.01.1.1.01.P"
+    }
+  },
+  {
+    "id": "iip_meta",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/API/IIP%20Metadata.xlsx",
+    "http": 200,
+    "bytes_read": 486,
+    "result": "unexpected_html",
+    "retrieved_utc": "2026-12-26T23:50:12+00:00",
+    "media": "text/html",
+    "declared_bytes": "486",
+    "server_date": "Sat, 26 Dec 2026 23:50:13 GMT",
+    "sha256_read": "d7e3c4726ad7691ce9af85def96495d7bed2c5b91705b3bc715e03a157f9c77a",
+    "elapsed_ms": 188
+  },
+  {
+    "id": "nas_meta",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/API/NAS%20Metadata.xlsx",
+    "http": 200,
+    "bytes_read": 486,
+    "result": "unexpected_html",
+    "retrieved_utc": "2026-12-26T23:50:12+00:00",
+    "media": "text/html",
+    "declared_bytes": "486",
+    "server_date": "Sat, 26 Dec 2026 23:50:13 GMT",
+    "sha256_read": "d7e3c4726ad7691ce9af85def96495d7bed2c5b91705b3bc715e03a157f9c77a",
+    "elapsed_ms": 203
+  },
+  {
+    "id": "oecd_dsd",
+    "method": "GET",
+    "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.STES/DSD_STES@DF_CLI/latest?references=children",
+    "http": 200,
+    "bytes_read": 20500,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:04+00:00",
+    "media": "application/vnd.sdmx.structure+xml",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:04 GMT",
+    "sha256_read": "3eca1653961601b24a39fda72dd09cfe33030f0c48559a75b1a114a7ae0c5c08",
+    "elapsed_ms": 562,
+    "flow": {
+      "id": "DSD_STES@DF_CLI",
+      "agencyID": "OECD.SDD.STES",
+      "version": "4.1",
+      "isFinal": "true"
+    },
+    "fields": [
+      "REF_AREA",
+      "FREQ",
+      "MEASURE",
+      "UNIT_MEASURE",
+      "ACTIVITY",
+      "ADJUSTMENT",
+      "TRANSFORMATION",
+      "TIME_HORIZ",
+      "METHODOLOGY"
+    ]
+  },
+  {
+    "id": "wdi_meta",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG;NY.GDP.PCAP.KD;FP.CPI.TOTL.ZG;SL.UEM.TOTL.ZS;SP.POP.TOTL;NE.TRD.GNFS.ZS;BN.CAB.XOKA.GD.ZS;SP.DYN.LE00.IN?source=2&format=json",
+    "http": 200,
+    "bytes_read": 102,
+    "result": "api_error",
+    "retrieved_utc": "2026-12-26T23:51:04+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:03 GMT",
+    "sha256_read": "f230e5b6d8f652aa544aec29624faa117c27571ce309a7a474584e1cfeb45c1b",
+    "elapsed_ms": 438,
+    "message_id": "120"
+  },
+  {
+    "id": "india_gdp",
+    "method": "GET",
+    "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1796035596614-Press%20Note%20on%20GDP%20Estimates%20for%20Q2%202026-27.pdf",
+    "http": 200,
+    "bytes_read": 902373,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:51:05+00:00",
+    "media": "application/pdf",
+    "declared_bytes": "902373",
+    "server_date": "Sat, 26 Dec 2026 23:51:13 GMT",
+    "sha256_read": "38d4f22a494648a076ece7a494f6eb0b647a0ac1b86ccaf007c0256eb7ac2e89",
+    "elapsed_ms": 953,
+    "pages": 16,
+    "table": "PDF p11 statements 1 and 2 (constant), Q1 and Q2 only",
+    "fields": [
+      "FY",
+      "quarter",
+      "item",
+      "INR crore",
+      "YoY"
+    ],
+    "coverage": {
+      "GDP": [
+        "2024-06",
+        "2024-09",
+        "2025-06",
+        "2025-09",
+        "2026-06",
+        "2026-09"
+      ],
+      "GVA": [
+        "2024-06",
+        "2024-09",
+        "2025-06",
+        "2025-09",
+        "2026-06",
+        "2026-09"
+      ],
+      "PFCE": [
+        "2024-06",
+        "2024-09",
+        "2025-06",
+        "2025-09",
+        "2026-06",
+        "2026-09"
+      ],
+      "Exports": [
+        "2024-06",
+        "2024-09",
+        "2025-06",
+        "2025-09",
+        "2026-06",
+        "2026-09"
+      ],
+      "Imports": [
+        "2024-06",
+        "2024-09",
+        "2025-06",
+        "2025-09",
+        "2026-06",
+        "2026-09"
+      ]
+    },
+    "first": "2024-06",
+    "last": "2026-09",
+    "records": 30
+  },
+  {
+    "id": "mospi_cpi",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/api/cpi/getCPIIndex?base_year=2012&series=Current&year=2024&month_code=1&state_code=99&sector_code=3&group_code=8&page=1&Format=JSON",
+    "http": 200,
+    "bytes_read": 51,
+    "result": "empty",
+    "retrieved_utc": "2026-12-26T23:51:05+00:00",
+    "media": "application/json",
+    "declared_bytes": "51",
+    "server_date": "Sat, 26 Dec 2026 23:51:06 GMT",
+    "sha256_read": "ab8bc9dd51190bee5da5478bd2e8b37074c787b085ca82efe1c6371148ca8c53",
+    "elapsed_ms": 250,
+    "page": null,
+    "records": 0,
+    "first": null,
+    "last": null,
+    "fields": [],
+    "coverage": {}
+  },
+  {
+    "id": "mospi_iip",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/api/iip/getIIPMonthly?base_year=2011-12&year=2024&month_code=1&type=Sectoral&page=1&Format=JSON",
+    "http": 200,
+    "bytes_read": 2043,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:51:05+00:00",
+    "media": "application/json",
+    "declared_bytes": "2043",
+    "server_date": "Sat, 26 Dec 2026 23:51:06 GMT",
+    "sha256_read": "42be7ff5d6c7f6d62dc62fa3eb2fb8d751cc3ef032092798c324f82ab2c1c8ac",
+    "elapsed_ms": 203,
+    "page": {
+      "page": 1,
+      "totalRecords": 26,
+      "totalPages": 3,
+      "recordPerPage": 10
+    },
+    "records": 10,
+    "first": "2024-01",
+    "last": "2024-01",
+    "fields": [
+      "base_year",
+      "year",
+      "month",
+      "type",
+      "category",
+      "sub_category",
+      "index",
+      "growth_rate"
+    ],
+    "coverage": {
+      "2011-12/Manufacturing/Manufacture of Beverages": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Manufacture of Food Products": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Manufacture of Leather and Related Products": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Manufacture of Paper and Paper Products": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Manufacture of Textiles": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Manufacture of Tobacco Products": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Manufacture of Wearing Apparel": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Manufacture of Wood and Products of Wood and Cork, Except Furniture; Manufacture of Articles of Straw and Plaiting Materials": [
+        "2024-01"
+      ],
+      "2011-12/Manufacturing/Printing and Reproduction of Recorded Media": [
+        "2024-01"
+      ],
+      "2011-12/Mining": [
+        "2024-01"
+      ]
+    }
+  },
+  {
+    "id": "india_cpi",
+    "method": "GET",
+    "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1770891893893_6b458c0a-c327-4fef-a554-41131ea67273_Press_Relase_of_CPI_for_Jan26.pdf",
+    "http": 200,
+    "bytes_read": 720906,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:51:06+00:00",
+    "media": "application/pdf",
+    "declared_bytes": "720906",
+    "server_date": "Sat, 26 Dec 2026 23:51:13 GMT",
+    "sha256_read": "cd4d8fd861a43f4467237813bc6e9a943bf56b471d1baefae9ba1d3d240a00bb",
+    "elapsed_ms": 453,
+    "pages": 22,
+    "table": "PDF p12 Annex I Combined",
+    "fields": [
+      "division",
+      "index",
+      "inflation"
+    ],
+    "coverage": {
+      "All India": [
+        "2026-01"
+      ],
+      "01": [
+        "2026-01"
+      ],
+      "04": [
+        "2026-01"
+      ],
+      "07": [
+        "2026-01"
+      ]
+    },
+    "first": "2026-01",
+    "last": "2026-01",
+    "records": 4,
+    "weights_page": 21,
+    "combined_weights_pct": {
+      "01": 36.753,
+      "04": 17.665,
+      "07": 8.796
+    }
+  },
+  {
+    "id": "weo_page",
+    "method": "GET",
+    "url": "https://data.imf.org/datasets/WEO",
+    "http": 403,
+    "bytes_read": 380,
+    "result": "http_error",
+    "retrieved_utc": "2026-12-26T23:51:07+00:00",
+    "media": "text/html",
+    "declared_bytes": "380",
+    "server_date": "Sat, 26 Dec 2026 23:51:07 GMT",
+    "sha256_read": "805f6ae735a45e2e2a76e76fc696d7b887ba83b7ec0e2b6e85dee4cb95fa97da",
+    "elapsed_ms": 1172
+  },
+  {
+    "id": "weo_archive",
+    "method": "GET",
+    "url": "https://data.imf.org/en/Datasets/WEO/Dataset-Vintages",
+    "http": 403,
+    "bytes_read": 414,
+    "result": "http_error",
+    "retrieved_utc": "2026-12-26T23:51:08+00:00",
+    "media": "text/html",
+    "declared_bytes": "414",
+    "server_date": "Sat, 26 Dec 2026 23:51:07 GMT",
+    "sha256_read": "5c1c32720b9236706655810a6f95eb966ae83b424ff567bcbd186882e2fceac2",
+    "elapsed_ms": 125
+  },
+  {
+    "id": "imf_dsd",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/structure/dataflow/IMF.RES/WEO/+?references=children",
+    "http": 200,
+    "bytes_read": 14741,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:34+00:00",
+    "media": "application/vnd.sdmx.structure+json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:34 GMT",
+    "sha256_read": "5f7b09dee7e40132cb4b199a9360646233995dbc7e25d06ee50831d17cf326e8",
+    "elapsed_ms": 1422,
+    "fields": [
+      "dataStructures",
+      "dataflows"
+    ],
+    "version": "9.0.0",
+    "dimensions": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY"
+    ]
+  },
+  {
+    "id": "oecd_cli",
+    "method": "GET",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_CLI,4.1/.M.LI...AA...H?startPeriod=2025-01&endPeriod=2025-01&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
+    "http": 200,
+    "bytes_read": 6628,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:51:35+00:00",
+    "media": "application/vnd.sdmx.data+csv",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:35 GMT",
+    "sha256_read": "1ff2ee048daa5b1cc955ab293ef14f8c1aed73d0967a80ca175c221ab589f20d",
+    "elapsed_ms": 953,
+    "records": 22,
+    "first": "2025-01",
+    "last": "2025-01",
+    "fields": [
+      "STRUCTURE",
+      "STRUCTURE_ID",
+      "STRUCTURE_NAME",
+      "ACTION",
+      "REF_AREA",
+      "Reference area",
+      "FREQ",
+      "Frequency of observation",
+      "MEASURE",
+      "Measure",
+      "UNIT_MEASURE",
+      "Unit of measure",
+      "ACTIVITY",
+      "Economic activity",
+      "ADJUSTMENT",
+      "Adjustment",
+      "TRANSFORMATION",
+      "Transformation",
+      "TIME_HORIZ",
+      "Time horizon",
+      "METHODOLOGY",
+      "Calculation methodology",
+      "TIME_PERIOD",
+      "Time period",
+      "OBS_VALUE",
+      "Observation value",
+      "OBS_STATUS",
+      "Observation status",
+      "UNIT_MULT",
+      "Unit multiplier",
+      "DECIMALS",
+      "Decimals",
+      "BASE_PER",
+      "Base period"
+    ],
+    "coverage": {
+      "A5M": [
+        "2025-01"
+      ],
+      "AUS": [
+        "2025-01"
+      ],
+      "BRA": [
+        "2025-01"
+      ],
+      "CAN": [
+        "2025-01"
+      ],
+      "CHN": [
+        "2025-01"
+      ],
+      "DEU": [
+        "2025-01"
+      ],
+      "ESP": [
+        "2025-01"
+      ],
+      "FRA": [
+        "2025-01"
+      ],
+      "G20": [
+        "2025-01"
+      ],
+      "G4E": [
+        "2025-01"
+      ],
+      "G7": [
+        "2025-01"
+      ],
+      "GBR": [
+        "2025-01"
+      ],
+      "IDN": [
+        "2025-01"
+      ],
+      "IND": [
+        "2025-01"
+      ],
+      "ITA": [
+        "2025-01"
+      ],
+      "JPN": [
+        "2025-01"
+      ],
+      "KOR": [
+        "2025-01"
+      ],
+      "MEX": [
+        "2025-01"
+      ],
+      "NAFTA": [
+        "2025-01"
+      ],
+      "TUR": [
+        "2025-01"
+      ],
+      "USA": [
+        "2025-01"
+      ],
+      "ZAF": [
+        "2025-01"
+      ]
+    }
+  },
+  {
+    "id": "india_iip",
+    "method": "GET",
+    "url": "https://mospi.gov.in/uploads/latestReleases/latest_release_1796034034695_65895831-21ce-48a0-91b9-d870b045084a_IIP_Press_Release_October_2026.pdf",
+    "http": 200,
+    "bytes_read": 1063397,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:51:36+00:00",
+    "media": "application/pdf",
+    "declared_bytes": "1063397",
+    "server_date": "Sat, 26 Dec 2026 23:51:43 GMT",
+    "sha256_read": "f7b87c114ba70eea8a751e14b8771d448e64ae036a65ee093aabef34a1142b04",
+    "elapsed_ms": 594,
+    "pages": 8,
+    "table": "PDF p4 statement I Oct row",
+    "fields": [
+      "month",
+      "sector",
+      "weight",
+      "index"
+    ],
+    "coverage": {
+      "General": [
+        "2025-10",
+        "2026-10"
+      ],
+      "Mining and quarrying": [
+        "2025-10",
+        "2026-10"
+      ],
+      "Manufacturing": [
+        "2025-10",
+        "2026-10"
+      ],
+      "Electricity and gas": [
+        "2025-10",
+        "2026-10"
+      ],
+      "Water, sewerage and waste": [
+        "2025-10",
+        "2026-10"
+      ]
+    },
+    "first": "2025-10",
+    "last": "2026-10",
+    "records": 10
+  },
+  {
+    "id": "wb_NY.GDP.MKTP.KD.ZG",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json&source=2",
+    "http": 200,
+    "bytes_read": 909,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:36+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:36 GMT",
+    "sha256_read": "ed7703d841d4dde2d1cb858f0dd53229fe3e841f72abb17dbc8c950ad20c88ce",
+    "elapsed_ms": 312,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "NY.GDP.MKTP.KD.ZG",
+    "title": "GDP growth (annual %)",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "cpi_groups",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/api/cpi/getCPIIndex?base_year=2012&series=Current&year=2024&month_code=1&state_code=99&sector_code=3&page=1&Format=JSON",
+    "http": 200,
+    "bytes_read": 2103,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:51:37+00:00",
+    "media": "application/json",
+    "declared_bytes": "2103",
+    "server_date": "Sat, 26 Dec 2026 23:51:38 GMT",
+    "sha256_read": "c434529065ac590b4ef8f2ea1b74b33e924e7dd213b24dd2fe47fffe3282f364",
+    "elapsed_ms": 359,
+    "page": {
+      "page": 1,
+      "totalRecords": 28,
+      "totalPages": 3,
+      "recordPerPage": 10
+    },
+    "records": 10,
+    "first": "2024-01",
+    "last": "2024-01",
+    "fields": [
+      "baseyear",
+      "year",
+      "month",
+      "state",
+      "sector",
+      "group",
+      "subgroup",
+      "index",
+      "inflation",
+      "status"
+    ],
+    "coverage": {
+      "2012/All India/Combined/Consumer Food Price/Consumer Food Price-Overall": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Fuel and Light/Fuel and Light-Overall": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Housing/Housing-Overall": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Miscellaneous/Education": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Miscellaneous/Health": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Miscellaneous/Household Goods and Services": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Miscellaneous/Miscellaneous-Overall": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Miscellaneous/Personal Care and Effects": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Miscellaneous/Recreation and Amusement": [
+        "2024-01"
+      ],
+      "2012/All India/Combined/Miscellaneous/Transport and Communication": [
+        "2024-01"
+      ]
+    }
+  },
+  {
+    "id": "cpi_item",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/api/cpi/getItemIndex?base_year=2012&year=2024&month_code=1&item_code=1.1.01.1.1.01.P&page=1&Format=JSON",
+    "http": 200,
+    "bytes_read": 255,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:51:37+00:00",
+    "media": "application/json",
+    "declared_bytes": "255",
+    "server_date": "Sat, 26 Dec 2026 23:51:38 GMT",
+    "sha256_read": "b400dd594c48f3eb8168b28ca157a6eaee6ccb37343bbdc085200972ebbdcf8a",
+    "elapsed_ms": 188,
+    "page": {
+      "page": 1,
+      "totalRecords": 1,
+      "totalPages": 1,
+      "recordPerPage": 10
+    },
+    "records": 1,
+    "first": "2024-01",
+    "last": "2024-01",
+    "fields": [
+      "baseyear",
+      "year",
+      "month",
+      "item",
+      "index",
+      "inflation",
+      "status"
+    ],
+    "coverage": {
+      "2012/Rice – PDS": [
+        "2024-01"
+      ]
+    }
+  },
+  {
+    "id": "rbi_wss",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/BS_viewWss.aspx",
+    "http": 200,
+    "bytes_read": 80533,
+    "result": "html",
+    "retrieved_utc": "2026-12-26T23:51:37+00:00",
+    "media": "text/html",
+    "declared_bytes": "80533",
+    "server_date": "Sat, 26 Dec 2026 23:51:37 GMT",
+    "sha256_read": "a20c86cdc398a9f7ff35e0f5558d248cef735705d876bbe9b76010a9bd03132f",
+    "elapsed_ms": 640
+  },
+  {
+    "id": "wb_NY.GDP.PCAP.KD",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.KD?format=json&source=2",
+    "http": 200,
+    "bytes_read": 1100,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:37+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:36 GMT",
+    "sha256_read": "46689488cd435920647264ede1bfb2d4b51b09800fb36f3d3b1422a0b11ea49d",
+    "elapsed_ms": 469,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "NY.GDP.PCAP.KD",
+    "title": "GDP per capita (constant 2015 US$)",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "bls_weights",
+    "method": "GET",
+    "url": "https://www.bls.gov/news.release/cpi.t01.htm",
+    "http": 403,
+    "bytes_read": 1325,
+    "result": "http_error",
+    "retrieved_utc": "2026-12-26T23:51:38+00:00",
+    "media": "text/html",
+    "declared_bytes": "1325",
+    "server_date": "Sat, 26 Dec 2026 23:51:37 GMT",
+    "sha256_read": "b417d190c89c6cb7dfd1e0bad02370f2b06870dec18eb2dc37e5d502bde0faa7",
+    "elapsed_ms": 125
+  },
+  {
+    "id": "wb_FP.CPI.TOTL.ZG",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/FP.CPI.TOTL.ZG?format=json&source=2",
+    "http": 200,
+    "bytes_read": 632,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:38+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:37 GMT",
+    "sha256_read": "df9371a3b6c01e55a3f28991e62e1b1ebbe0cd2a7da94456be9938c7a2962233",
+    "elapsed_ms": 438,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "FP.CPI.TOTL.ZG",
+    "title": "Inflation, consumer prices (annual %)",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "wb_SL.UEM.TOTL.ZS",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/SL.UEM.TOTL.ZS?format=json&source=2",
+    "http": 200,
+    "bytes_read": 670,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:39+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:38 GMT",
+    "sha256_read": "3ae370ed4bebba092338e94334c35add71490324ee57f1dfe81885dade51f52f",
+    "elapsed_ms": 328,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "SL.UEM.TOTL.ZS",
+    "title": "Unemployment, total (% of total labor force) (modeled ILO estimate)",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "wb_NE.TRD.GNFS.ZS",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/NE.TRD.GNFS.ZS?format=json&source=2",
+    "http": 200,
+    "bytes_read": 778,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:40+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:40 GMT",
+    "sha256_read": "9d62a99289a9f6dad8827991e27354173795ea0ae71a7952d24db22a41e4f442",
+    "elapsed_ms": 937,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "NE.TRD.GNFS.ZS",
+    "title": "Trade (% of GDP)",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "wb_SP.POP.TOTL",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json&source=2",
+    "http": 200,
+    "bytes_read": 1099,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:40+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:39 GMT",
+    "sha256_read": "2f8491efc00bf2c0995112ff8e87aba69e5e9d22d0880b22f7e3a4ec757ba05c",
+    "elapsed_ms": 141,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "SP.POP.TOTL",
+    "title": "Population, total",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "wb_BN.CAB.XOKA.GD.ZS",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/BN.CAB.XOKA.GD.ZS?format=json&source=2",
+    "http": 200,
+    "bytes_read": 1168,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:42+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:41 GMT",
+    "sha256_read": "0c9f6a6e82c0fb828a7d41a14766f8810a57109b219db5d768d5bd53fdfedfb5",
+    "elapsed_ms": 140,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "BN.CAB.XOKA.GD.ZS",
+    "title": "Current account balance (% of GDP)",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "wb_SP.DYN.LE00.IN",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json&source=2",
+    "http": 200,
+    "bytes_read": 969,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:51:42+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:51:41 GMT",
+    "sha256_read": "a39cb6fddfbbb953053690366243dffe77a266c4deae79c46ce5a06da9f5fc31",
+    "elapsed_ms": 157,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": "50",
+      "total": 1
+    },
+    "code": "SP.DYN.LE00.IN",
+    "title": "Life expectancy at birth, total (years)",
+    "fields": [
+      "id",
+      "name",
+      "unit",
+      "source",
+      "sourceNote",
+      "sourceOrganization",
+      "topics"
+    ],
+    "definition_present": true
+  },
+  {
+    "id": "imf_codes_sdmx",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/availability/dataflow/IMF.RES/WEO/9.0.0",
+    "http": 404,
+    "bytes_read": 54,
+    "result": "http_error",
+    "retrieved_utc": "2026-12-26T23:52:48+00:00",
+    "media": "application/json",
+    "declared_bytes": "54",
+    "server_date": "Sat, 26 Dec 2026 23:52:48 GMT",
+    "sha256_read": "3494d22a0b9ae1678a72df5841b7a6ec60e75499b91341f9763a556d6b8cb1f9",
+    "elapsed_ms": 1047
+  },
+  {
+    "id": "rbi_index",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/WSSViewDetail.aspx?PARAM1=9%2F11%2F2026&TYPE=Basic",
+    "http": 200,
+    "bytes_read": 106067,
+    "result": "html",
+    "retrieved_utc": "2026-12-26T23:52:50+00:00",
+    "media": "text/html",
+    "declared_bytes": "106067",
+    "server_date": "Sat, 26 Dec 2026 23:52:49 GMT",
+    "sha256_read": "fe2b6d7c9ec71866862b6eb30a135f5e66c237d4cefdd00f3f1aab0ef09104ad",
+    "elapsed_ms": 516
+  },
+  {
+    "id": "rbi_rates",
+    "method": "GET",
+    "url": "https://rbi.org.in/scripts/WSSView.aspx?Id=28927",
+    "http": 200,
+    "bytes_read": 85965,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:52:50+00:00",
+    "media": "text/html",
+    "declared_bytes": "85965",
+    "server_date": "Sat, 26 Dec 2026 23:52:50 GMT",
+    "sha256_read": "58e80ed33925cac47c96ed8b3adcc1326eeabdbc6c0775da319896f8ee3c6c2d",
+    "elapsed_ms": 781,
+    "table": "WSS 5, policy repo row",
+    "fields": [
+      "week ended",
+      "percent"
+    ],
+    "coverage": {
+      "repo": [
+        "2025-12-19",
+        "2026-11-20",
+        "2026-11-27",
+        "2026-12-04",
+        "2026-12-11",
+        "2026-12-18"
+      ]
+    },
+    "first": "2025-12-19",
+    "last": "2026-12-18",
+    "records": 6
+  },
+  {
+    "id": "oecd_builder",
+    "method": "GET",
+    "url": "https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.SDD.STES&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_STES%40DF_CLI&df%5Bvs%5D=4.1&dq=.M.LI...AA...H&lo=10&lom=LASTNPERIODS&pg=0&snb=49&tm=Tourism&to%5BTIME_PERIOD%5D=false",
+    "http": 200,
+    "bytes_read": 174446,
+    "result": "html",
+    "retrieved_utc": "2026-12-26T23:52:51+00:00",
+    "media": "text/html",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:52:50 GMT",
+    "sha256_read": "174d9a4e92e47196b183db5e1ec69c52856efeeb81a340e31ed3a51141279621",
+    "elapsed_ms": 1672
+  },
+  {
+    "id": "imf_tree",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/structure/dataflow/IMF.RES/WEO/9.0.0?references=descendants",
+    "http": 200,
+    "bytes_read": 1800001,
+    "result": "size_cap",
+    "retrieved_utc": "2026-12-26T23:53:04+00:00",
+    "media": "application/vnd.sdmx.structure+json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:53:04 GMT",
+    "sha256_read": "0908f5f73d58fc336ae770b734b179682d46c10e2f9510054c38677f2456a2d4",
+    "elapsed_ms": 3063
+  },
+  {
+    "id": "imf_one",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/USA.NGDP_RPCH.*?lastNObservations=2",
+    "http": 200,
+    "bytes_read": 3444,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:53:07+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:53:08 GMT",
+    "sha256_read": "1b652213e518065489a11fcd01e3d6d093d3315f93b6bd5a30f268ad106aba84",
+    "elapsed_ms": 1140,
+    "records": 2,
+    "first": "2030",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "USA/NGDP_RPCH": [
+        "2030",
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)"
+  },
+  {
+    "id": "rbi_file",
+    "method": "GET",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Wss/DOCs/WSS11092026_EE03E4F3865094E34AA284F0E31E9A7C7.XLSX",
+    "http": 200,
+    "bytes_read": 47427,
+    "result": "unexpected_html",
+    "retrieved_utc": "2026-12-26T23:53:09+00:00",
+    "media": "text/html",
+    "declared_bytes": "47427",
+    "server_date": null,
+    "sha256_read": "abe6d6e86770a7099c5d738c64c0694ea0e3d6546c9b5d9b3c25a74bd49946c3",
+    "elapsed_ms": 1782
+  },
+  {
+    "id": "rbi_rates_file",
+    "method": "GET",
+    "url": "https://rbidocs.rbi.org.in/rdocs/Wss/DOCs/5T_25122026FF6868C759C5493D803B4A06BF71A0DE.XLSX",
+    "http": 200,
+    "bytes_read": 48675,
+    "result": "unexpected_html",
+    "retrieved_utc": "2026-12-26T23:53:10+00:00",
+    "media": "text/html",
+    "declared_bytes": "48675",
+    "server_date": null,
+    "sha256_read": "6ba9b69e4c8db7b1a549ef4c6a29e902139c6a6607622d7f1605dd0f5688cf95",
+    "elapsed_ms": 297
+  },
+  {
+    "id": "imf_indicators",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/IND.*.A?lastNObservations=1",
+    "http": 200,
+    "bytes_read": 23481,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:53:20+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:53:21 GMT",
+    "sha256_read": "6b3a0974fe85d01d74b00ad9a6fc5cd6621a4c65ec490278717edc4f9d7d8f25",
+    "elapsed_ms": 1484,
+    "records": 40,
+    "first": "2031",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "IND/BCA": [
+        "2031"
+      ],
+      "IND/BCA_NGDPD": [
+        "2031"
+      ],
+      "IND/GGR": [
+        "2031"
+      ],
+      "IND/GGR_NGDP": [
+        "2031"
+      ],
+      "IND/GGSB": [
+        "2031"
+      ],
+      "IND/GGSB_NPGDP": [
+        "2031"
+      ],
+      "IND/GGX": [
+        "2031"
+      ],
+      "IND/GGXCNL": [
+        "2031"
+      ],
+      "IND/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "IND/GGXONLB": [
+        "2031"
+      ],
+      "IND/GGXONLB_NGDP": [
+        "2031"
+      ],
+      "IND/GGXWDG": [
+        "2031"
+      ],
+      "IND/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "IND/GGX_NGDP": [
+        "2031"
+      ],
+      "IND/LP": [
+        "2031"
+      ],
+      "IND/LUR": [
+        "2031"
+      ],
+      "IND/NGDP": [
+        "2031"
+      ],
+      "IND/NGDPD": [
+        "2031"
+      ],
+      "IND/NGDPDPC": [
+        "2031"
+      ],
+      "IND/NGDPPC": [
+        "2031"
+      ],
+      "IND/NGDPRPC": [
+        "2031"
+      ],
+      "IND/NGDPRPPPPC": [
+        "2031"
+      ],
+      "IND/NGDP_D": [
+        "2031"
+      ],
+      "IND/NGDP_FY": [
+        "2031"
+      ],
+      "IND/NGDP_R": [
+        "2031"
+      ],
+      "IND/NGDP_RPCH": [
+        "2031"
+      ],
+      "IND/NGSD_NGDP": [
+        "2031"
+      ],
+      "IND/NID_NGDP": [
+        "2031"
+      ],
+      "IND/PCPI": [
+        "2031"
+      ],
+      "IND/PCPIE": [
+        "2031"
+      ],
+      "IND/PCPIEPCH": [
+        "2031"
+      ],
+      "IND/PCPIPCH": [
+        "2031"
+      ],
+      "IND/PPPEX": [
+        "2031"
+      ],
+      "IND/PPPGDP": [
+        "2031"
+      ],
+      "IND/PPPPC": [
+        "2031"
+      ],
+      "IND/PPPSH": [
+        "2031"
+      ],
+      "IND/TMG_RPCH": [
+        "2031"
+      ],
+      "IND/TM_RPCH": [
+        "2031"
+      ],
+      "IND/TXG_RPCH": [
+        "2031"
+      ],
+      "IND/TX_RPCH": [
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)"
+  },
+  {
+    "id": "weo",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/IND+USA+CHN+JPN+DEU+GBR+FRA+CAN+BRA+KOR.NGDP_RPCH+PCPIPCH+GGXWDG_NGDP+GGXCNL_NGDP.A?c%5BTIME_PERIOD%5D=ge:2024+le:2027",
+    "http": 200,
+    "bytes_read": 3018,
+    "result": "empty",
+    "retrieved_utc": "2026-12-26T23:53:41+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:53:41 GMT",
+    "sha256_read": "3a0237a6a9df327d5cdc719b8d34279bf188a5397bab65561710c39f4e0b3d6f",
+    "elapsed_ms": 1172,
+    "records": 0,
+    "first": null,
+    "last": null,
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {},
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)"
+  },
+  {
+    "id": "rbi_credit",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28701",
+    "http": 200,
+    "bytes_read": 87221,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:53:42+00:00",
+    "media": "text/html",
+    "declared_bytes": "87221",
+    "server_date": "Sat, 26 Dec 2026 23:53:41 GMT",
+    "sha256_read": "4570a6cefb74765b69545f046e10e8d67f17ba4ff7c792ad6f9d06187c814762",
+    "elapsed_ms": 610,
+    "table": "WSS 4, 7.1a, current YoY column",
+    "fields": [
+      "as of",
+      "growth percent"
+    ],
+    "coverage": {
+      "credit_yoy": [
+        "2026-08-31"
+      ]
+    },
+    "first": "2026-08-31",
+    "last": "2026-08-31",
+    "records": 1
+  },
+  {
+    "id": "rbi_money",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/WSSView.aspx?Id=28703",
+    "http": 200,
+    "bytes_read": 86749,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:53:42+00:00",
+    "media": "text/html",
+    "declared_bytes": "86749",
+    "server_date": "Sat, 26 Dec 2026 23:53:42 GMT",
+    "sha256_read": "c3333c42ec1eb4debdebf1d3b71dde7c55c13b675f55a0f38a2606f4220501dd",
+    "elapsed_ms": 640,
+    "table": "WSS 6, M3 outstanding",
+    "fields": [
+      "as of",
+      "INR crore"
+    ],
+    "coverage": {
+      "M3": [
+        "2026-03-31",
+        "2026-08-31"
+      ]
+    },
+    "first": "2026-03-31",
+    "last": "2026-08-31",
+    "records": 2
+  },
+  {
+    "id": "rbi_bulletin",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?mon=11&yr=2026",
+    "http": 200,
+    "bytes_read": 332961,
+    "result": "html",
+    "retrieved_utc": "2026-12-26T23:53:43+00:00",
+    "media": "text/html",
+    "declared_bytes": "332961",
+    "server_date": "Sat, 26 Dec 2026 23:53:43 GMT",
+    "sha256_read": "0d78493a79b6fd72fb7175c7ed88442dc2dd4586589b662ab0ca4f57fc9f13ef",
+    "elapsed_ms": 829
+  },
+  {
+    "id": "weo_window",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/IND+USA+CHN+JPN+DEU+GBR+FRA+CAN+BRA+KOR.NGDP_RPCH+PCPIPCH+GGXWDG_NGDP+GGXCNL_NGDP.A?lastNObservations=8",
+    "http": 200,
+    "bytes_read": 11365,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:53:59+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:53:59 GMT",
+    "sha256_read": "f3646b59d20de7d6dd91e8e6f6dfde60a5d75398882d8fd5b0aef18fffb88894",
+    "elapsed_ms": 1156,
+    "records": 320,
+    "first": "2024",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "BRA/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "BRA/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "BRA/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "BRA/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CAN/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CAN/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CAN/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CAN/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CHN/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CHN/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CHN/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "CHN/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "DEU/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "DEU/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "DEU/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "DEU/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "FRA/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "FRA/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "FRA/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "FRA/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "GBR/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "GBR/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "GBR/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "GBR/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "IND/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "IND/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "IND/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "IND/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "JPN/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "JPN/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "JPN/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "JPN/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "KOR/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "KOR/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "KOR/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "KOR/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "USA/GGXCNL_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "USA/GGXWDG_NGDP": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "USA/NGDP_RPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ],
+      "USA/PCPIPCH": [
+        "2024",
+        "2025",
+        "2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)",
+    "country_updates": {
+      "BRA/GGXCNL_NGDP": "9/24/2026",
+      "BRA/GGXWDG_NGDP": "9/24/2026",
+      "BRA/NGDP_RPCH": "9/24/2026",
+      "BRA/PCPIPCH": "9/24/2026",
+      "CAN/GGXCNL_NGDP": "9/24/2026",
+      "CAN/GGXWDG_NGDP": "9/24/2026",
+      "CAN/NGDP_RPCH": "9/24/2026",
+      "CAN/PCPIPCH": "9/24/2026",
+      "CHN/GGXCNL_NGDP": "9/29/2026",
+      "CHN/GGXWDG_NGDP": "9/29/2026",
+      "CHN/NGDP_RPCH": "9/29/2026",
+      "CHN/PCPIPCH": "9/29/2026",
+      "DEU/GGXCNL_NGDP": "9/30/2026",
+      "DEU/GGXWDG_NGDP": "9/30/2026",
+      "DEU/NGDP_RPCH": "9/30/2026",
+      "DEU/PCPIPCH": "9/30/2026",
+      "FRA/GGXCNL_NGDP": "9/25/2026",
+      "FRA/GGXWDG_NGDP": "9/25/2026",
+      "FRA/NGDP_RPCH": "9/25/2026",
+      "FRA/PCPIPCH": "9/25/2026",
+      "GBR/GGXCNL_NGDP": "9/30/2026",
+      "GBR/GGXWDG_NGDP": "9/30/2026",
+      "GBR/NGDP_RPCH": "9/30/2026",
+      "GBR/PCPIPCH": "9/30/2026",
+      "IND/GGXCNL_NGDP": "9/24/2026",
+      "IND/GGXWDG_NGDP": "9/24/2026",
+      "IND/NGDP_RPCH": "9/24/2026",
+      "IND/PCPIPCH": "9/24/2026",
+      "JPN/GGXCNL_NGDP": "9/24/2026",
+      "JPN/GGXWDG_NGDP": "9/24/2026",
+      "JPN/NGDP_RPCH": "9/24/2026",
+      "JPN/PCPIPCH": "9/24/2026",
+      "KOR/GGXCNL_NGDP": "9/24/2026",
+      "KOR/GGXWDG_NGDP": "9/24/2026",
+      "KOR/NGDP_RPCH": "9/24/2026",
+      "KOR/PCPIPCH": "9/24/2026",
+      "USA/GGXCNL_NGDP": "9/30/2026",
+      "USA/GGXWDG_NGDP": "9/30/2026",
+      "USA/NGDP_RPCH": "9/30/2026",
+      "USA/PCPIPCH": "9/30/2026"
+    }
+  },
+  {
+    "id": "rbi_trade",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24626",
+    "http": 200,
+    "bytes_read": 140832,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:54:00+00:00",
+    "media": "text/html",
+    "declared_bytes": "140832",
+    "server_date": "Sat, 26 Dec 2026 23:53:59 GMT",
+    "sha256_read": "fefe0ecb2f543ab576c3a669975a7b981053b3db7c79822f0351ce32a8c3d2f2",
+    "elapsed_ms": 1656,
+    "table": "Bulletin 32, rows 1 and 2, USD million",
+    "fields": [
+      "month",
+      "direction",
+      "USD million"
+    ],
+    "coverage": {
+      "Exports": [
+        "2025-09",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ],
+      "Imports": [
+        "2025-09",
+        "2026-05",
+        "2026-06",
+        "2026-07",
+        "2026-08",
+        "2026-09"
+      ]
+    },
+    "first": "2025-09",
+    "last": "2026-09",
+    "records": 12
+  },
+  {
+    "id": "rbi_fx",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24631",
+    "http": 200,
+    "bytes_read": 134981,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:54:01+00:00",
+    "media": "text/html",
+    "declared_bytes": "134981",
+    "server_date": "Sat, 26 Dec 2026 23:54:01 GMT",
+    "sha256_read": "20496175991407f3cf32409d005440dfa1344c99e46617938ba24cd2ec2b7afa",
+    "elapsed_ms": 797,
+    "table": "Bulletin 37, 40 currencies, trade weighted 1.1",
+    "fields": [
+      "month",
+      "NEER"
+    ],
+    "coverage": {
+      "NEER": [
+        "2025-10",
+        "2026-09",
+        "2026-10"
+      ]
+    },
+    "first": "2025-10",
+    "last": "2026-10",
+    "records": 3
+  },
+  {
+    "id": "india_nov",
+    "method": "GET",
+    "url": "https://mospi.gov.in/uploads/latestreleasesfiles/1797245162241-Press%20Release%20of%20CPI%20for%20November%202026.pdf",
+    "http": 200,
+    "bytes_read": 529372,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:54:02+00:00",
+    "media": "application/pdf",
+    "declared_bytes": "529372",
+    "server_date": "Sat, 26 Dec 2026 23:54:12 GMT",
+    "sha256_read": "43160b0a93b971d1081cf0d2196ed70103896c106e85e28bf2a869c09ad5cbaa",
+    "elapsed_ms": 3438,
+    "pages": 11,
+    "table": "PDF p6 Annex I Combined",
+    "fields": [
+      "division",
+      "index",
+      "inflation"
+    ],
+    "coverage": {
+      "All India": [
+        "2026-11"
+      ],
+      "01": [
+        "2026-11"
+      ],
+      "04": [
+        "2026-11"
+      ],
+      "07": [
+        "2026-11"
+      ]
+    },
+    "first": "2026-11",
+    "last": "2026-11",
+    "records": 4
+  },
+  {
+    "id": "weo_metadata",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/IND+USA+CHN+JPN+DEU+GBR+FRA+CAN+BRA+KOR.NGDP_RPCH+PCPIPCH+GGXWDG_NGDP+GGXCNL_NGDP.A?lastNObservations=1&attributes=all",
+    "http": 200,
+    "bytes_read": 12103,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:54:54+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:54:55 GMT",
+    "sha256_read": "ac828a0cd105420ae57cdf447445c3ac12877482f227739e02220da52373df5e",
+    "elapsed_ms": 1328,
+    "records": 40,
+    "first": "2031",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "BRA/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "BRA/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "BRA/NGDP_RPCH": [
+        "2031"
+      ],
+      "BRA/PCPIPCH": [
+        "2031"
+      ],
+      "CAN/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "CAN/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "CAN/NGDP_RPCH": [
+        "2031"
+      ],
+      "CAN/PCPIPCH": [
+        "2031"
+      ],
+      "CHN/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "CHN/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "CHN/NGDP_RPCH": [
+        "2031"
+      ],
+      "CHN/PCPIPCH": [
+        "2031"
+      ],
+      "DEU/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "DEU/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "DEU/NGDP_RPCH": [
+        "2031"
+      ],
+      "DEU/PCPIPCH": [
+        "2031"
+      ],
+      "FRA/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "FRA/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "FRA/NGDP_RPCH": [
+        "2031"
+      ],
+      "FRA/PCPIPCH": [
+        "2031"
+      ],
+      "GBR/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "GBR/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "GBR/NGDP_RPCH": [
+        "2031"
+      ],
+      "GBR/PCPIPCH": [
+        "2031"
+      ],
+      "IND/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "IND/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "IND/NGDP_RPCH": [
+        "2031"
+      ],
+      "IND/PCPIPCH": [
+        "2031"
+      ],
+      "JPN/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "JPN/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "JPN/NGDP_RPCH": [
+        "2031"
+      ],
+      "JPN/PCPIPCH": [
+        "2031"
+      ],
+      "KOR/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "KOR/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "KOR/NGDP_RPCH": [
+        "2031"
+      ],
+      "KOR/PCPIPCH": [
+        "2031"
+      ],
+      "USA/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "USA/GGXWDG_NGDP": [
+        "2031"
+      ],
+      "USA/NGDP_RPCH": [
+        "2031"
+      ],
+      "USA/PCPIPCH": [
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)",
+    "PUBLICATION_DATE": "2026-10-13T02:00:00Z",
+    "UPDATE_DATE": "2026-10-13T02:00:00Z"
+  },
+  {
+    "id": "imf_concepts",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/structure/conceptscheme/IMF.RES/CS_WEO/+",
+    "http": 200,
+    "bytes_read": 4898,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:54:56+00:00",
+    "media": "application/vnd.sdmx.structure+json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:54:56 GMT",
+    "sha256_read": "a4198f87202f3dc7e4703c72bdc41b0debc17ff197fa413bff1eb623377d8c34",
+    "elapsed_ms": 1031,
+    "fields": [
+      "conceptSchemes"
+    ]
+  },
+  {
+    "id": "imf_history",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/USA.NGDP_RPCH.A?lastNObservations=1&includeHistory=true",
+    "http": 200,
+    "bytes_read": 3410,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:54:57+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:54:57 GMT",
+    "sha256_read": "d6ad08e5a598dea63142d2ffb4c8f5b1d080539c05a0772ec467049a026907c6",
+    "elapsed_ms": 1204,
+    "records": 1,
+    "first": "2031",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "USA/NGDP_RPCH": [
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)"
+  },
+  {
+    "id": "imf_dictionary",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/structure/codelist/IMF.RES/CL_WEO_INDICATOR/+",
+    "http": 200,
+    "bytes_read": 199036,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-26T23:55:20+00:00",
+    "media": "application/vnd.sdmx.structure+json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:55:20 GMT",
+    "sha256_read": "9622e7155961c0de5d4c6162fd9bbc4ffcfd21f96596cd859ce8d552ba0bb27d",
+    "elapsed_ms": 1781,
+    "fields": [
+      "codelists"
+    ],
+    "codes": [
+      "NGDP_RPCH",
+      "GGXWDG_NGDP",
+      "GGXCNL_NGDP",
+      "PCPIPCH"
+    ]
+  },
+  {
+    "id": "imf_india",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/IND.NGDP_RPCH.A?lastNObservations=1&attributes=all",
+    "http": 200,
+    "bytes_read": 10459,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:55:22+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:55:22 GMT",
+    "sha256_read": "8b73fb85a8080d1ec58e91f696a2772ecf02931d52009a9392cd0efa7a575914",
+    "elapsed_ms": 1250,
+    "records": 1,
+    "first": "2031",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "IND/NGDP_RPCH": [
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)",
+    "PUBLICATION_DATE": "2026-10-13T02:00:00Z",
+    "UPDATE_DATE": "2026-10-13T02:00:00Z",
+    "LATEST_ACTUAL_ANNUAL_DATA": "FY2025/26",
+    "BASE_YEAR": "FY2022/23",
+    "START_END_MONTHS_OF_REPORTING_YEAR": "April/March",
+    "reporting_note": "GDP year t denotes FY t to t+1, April through March. Latest quarter in this WEO methodology note ended June 2026."
+  },
+  {
+    "id": "imf_usa",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/USA.NGDP_RPCH.A?lastNObservations=1&attributes=all",
+    "http": 200,
+    "bytes_read": 9696,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:55:23+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:55:24 GMT",
+    "sha256_read": "5771c7cc70b8b6b77d72ef003152b21f1e564bf8b6fe06bbfdc9ab1ba1ae1bdc",
+    "elapsed_ms": 1140,
+    "records": 1,
+    "first": "2031",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "USA/NGDP_RPCH": [
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)",
+    "PUBLICATION_DATE": "2026-10-13T02:00:00Z",
+    "UPDATE_DATE": "2026-10-13T02:00:00Z",
+    "LATEST_ACTUAL_ANNUAL_DATA": "2025",
+    "BASE_YEAR": "2017",
+    "START_END_MONTHS_OF_REPORTING_YEAR": "January/December"
+  },
+  {
+    "id": "imf_cutoff",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/IND+USA+CHN+JPN+DEU+GBR+FRA+CAN+BRA+KOR.GGXCNL_NGDP.A?lastNObservations=1&attributes=all",
+    "http": 200,
+    "bytes_read": 10125,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:55:38+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:55:38 GMT",
+    "sha256_read": "395eda532246d2c9e419a9b13db5e5bfed995551f1520b5f8439b48364c176d8",
+    "elapsed_ms": 1328,
+    "records": 10,
+    "first": "2031",
+    "last": "2031",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "BRA/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "CAN/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "CHN/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "DEU/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "FRA/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "GBR/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "IND/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "JPN/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "KOR/GGXCNL_NGDP": [
+        "2031"
+      ],
+      "USA/GGXCNL_NGDP": [
+        "2031"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)",
+    "PUBLICATION_DATE": "2026-10-13T02:00:00Z",
+    "UPDATE_DATE": "2026-10-13T02:00:00Z"
+  },
+  {
+    "id": "weo_first",
+    "method": "GET",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/IND+USA+CHN+JPN+DEU+GBR+FRA+CAN+BRA+KOR.NGDP_RPCH+PCPIPCH+GGXWDG_NGDP+GGXCNL_NGDP.A?firstNObservations=1",
+    "http": 200,
+    "bytes_read": 6563,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:58:38+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:58:38 GMT",
+    "sha256_read": "5c7cf97d430518c5b86ff8bda8e30ff8edbdd5e23d8f8b1e731bf3d4b915944c",
+    "elapsed_ms": 1546,
+    "records": 40,
+    "first": "1980",
+    "last": "2012",
+    "fields": [
+      "COUNTRY",
+      "INDICATOR",
+      "FREQUENCY",
+      "TIME_PERIOD",
+      "OBS_VALUE"
+    ],
+    "coverage": {
+      "BRA/GGXCNL_NGDP": [
+        "2001"
+      ],
+      "BRA/GGXWDG_NGDP": [
+        "2000"
+      ],
+      "BRA/NGDP_RPCH": [
+        "1980"
+      ],
+      "BRA/PCPIPCH": [
+        "1980"
+      ],
+      "CAN/GGXCNL_NGDP": [
+        "1980"
+      ],
+      "CAN/GGXWDG_NGDP": [
+        "1980"
+      ],
+      "CAN/NGDP_RPCH": [
+        "1980"
+      ],
+      "CAN/PCPIPCH": [
+        "1980"
+      ],
+      "CHN/GGXCNL_NGDP": [
+        "1982"
+      ],
+      "CHN/GGXWDG_NGDP": [
+        "1995"
+      ],
+      "CHN/NGDP_RPCH": [
+        "1980"
+      ],
+      "CHN/PCPIPCH": [
+        "1981"
+      ],
+      "DEU/GGXCNL_NGDP": [
+        "1991"
+      ],
+      "DEU/GGXWDG_NGDP": [
+        "1991"
+      ],
+      "DEU/NGDP_RPCH": [
+        "1980"
+      ],
+      "DEU/PCPIPCH": [
+        "1980"
+      ],
+      "FRA/GGXCNL_NGDP": [
+        "1980"
+      ],
+      "FRA/GGXWDG_NGDP": [
+        "1980"
+      ],
+      "FRA/NGDP_RPCH": [
+        "1980"
+      ],
+      "FRA/PCPIPCH": [
+        "1980"
+      ],
+      "GBR/GGXCNL_NGDP": [
+        "1980"
+      ],
+      "GBR/GGXWDG_NGDP": [
+        "1980"
+      ],
+      "GBR/NGDP_RPCH": [
+        "1980"
+      ],
+      "GBR/PCPIPCH": [
+        "1980"
+      ],
+      "IND/GGXCNL_NGDP": [
+        "1988"
+      ],
+      "IND/GGXWDG_NGDP": [
+        "1991"
+      ],
+      "IND/NGDP_RPCH": [
+        "1980"
+      ],
+      "IND/PCPIPCH": [
+        "1980"
+      ],
+      "JPN/GGXCNL_NGDP": [
+        "1980"
+      ],
+      "JPN/GGXWDG_NGDP": [
+        "1980"
+      ],
+      "JPN/NGDP_RPCH": [
+        "1980"
+      ],
+      "JPN/PCPIPCH": [
+        "1980"
+      ],
+      "KOR/GGXCNL_NGDP": [
+        "2012"
+      ],
+      "KOR/GGXWDG_NGDP": [
+        "2012"
+      ],
+      "KOR/NGDP_RPCH": [
+        "1980"
+      ],
+      "KOR/PCPIPCH": [
+        "1980"
+      ],
+      "USA/GGXCNL_NGDP": [
+        "2001"
+      ],
+      "USA/GGXWDG_NGDP": [
+        "2001"
+      ],
+      "USA/NGDP_RPCH": [
+        "1980"
+      ],
+      "USA/PCPIPCH": [
+        "1980"
+      ]
+    },
+    "flow": "urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=IMF.RES:WEO(9.0.0)"
+  },
+  {
+    "id": "wdi_early",
+    "method": "GET",
+    "url": "https://api.worldbank.org/v2/country/IND;USA;CHN;JPN;DEU;GBR;FRA;CAN;BRA;KOR/indicator/NY.GDP.MKTP.KD.ZG;NY.GDP.PCAP.KD;FP.CPI.TOTL.ZG;SL.UEM.TOTL.ZS;SP.POP.TOTL;NE.TRD.GNFS.ZS;BN.CAB.XOKA.GD.ZS;SP.DYN.LE00.IN?source=2&date=1960:1961&format=json&per_page=160",
+    "http": 200,
+    "bytes_read": 35700,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:58:40+00:00",
+    "media": "application/json",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:58:43 GMT",
+    "sha256_read": "86d00b17cd062e21c9b841e64a0d9a6c3007c03f8bd61edada2fe72568ae8755",
+    "elapsed_ms": 4719,
+    "page": {
+      "page": 1,
+      "pages": 1,
+      "per_page": 160,
+      "total": 160,
+      "sourceid": null,
+      "lastupdated": "2026-12-16"
+    },
+    "records": 99,
+    "first": "1960",
+    "last": "1961",
+    "fields": [
+      "indicator",
+      "country",
+      "countryiso3code",
+      "date",
+      "value",
+      "unit",
+      "obs_status",
+      "decimal"
+    ],
+    "coverage": {
+      "BRA/NE.TRD.GNFS.ZS": [
+        "1960",
+        "1961"
+      ],
+      "BRA/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "BRA/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "BRA/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "BRA/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "CAN/BN.CAB.XOKA.GD.ZS": [
+        "1960",
+        "1961"
+      ],
+      "CAN/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "CAN/NE.TRD.GNFS.ZS": [
+        "1961"
+      ],
+      "CAN/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "CAN/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "CAN/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "CAN/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "CHN/NE.TRD.GNFS.ZS": [
+        "1960",
+        "1961"
+      ],
+      "CHN/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "CHN/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "CHN/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "CHN/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "DEU/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "DEU/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "DEU/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "DEU/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "DEU/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "FRA/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "FRA/NE.TRD.GNFS.ZS": [
+        "1960",
+        "1961"
+      ],
+      "FRA/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "FRA/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "FRA/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "FRA/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "GBR/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "GBR/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "GBR/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "GBR/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "GBR/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "IND/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "IND/NE.TRD.GNFS.ZS": [
+        "1960",
+        "1961"
+      ],
+      "IND/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "IND/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "IND/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "IND/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "JPN/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "JPN/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "JPN/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "JPN/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "JPN/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "KOR/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "KOR/NE.TRD.GNFS.ZS": [
+        "1960",
+        "1961"
+      ],
+      "KOR/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "KOR/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "KOR/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "KOR/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ],
+      "USA/FP.CPI.TOTL.ZG": [
+        "1960",
+        "1961"
+      ],
+      "USA/NY.GDP.MKTP.KD.ZG": [
+        "1961"
+      ],
+      "USA/NY.GDP.PCAP.KD": [
+        "1960",
+        "1961"
+      ],
+      "USA/SP.DYN.LE00.IN": [
+        "1960",
+        "1961"
+      ],
+      "USA/SP.POP.TOTL": [
+        "1960",
+        "1961"
+      ]
+    }
+  },
+  {
+    "id": "rbi_selected",
+    "method": "GET",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24591",
+    "http": 200,
+    "bytes_read": 159196,
+    "result": "html",
+    "retrieved_utc": "2026-12-26T23:58:44+00:00",
+    "media": "text/html",
+    "declared_bytes": "159196",
+    "server_date": "Sat, 26 Dec 2026 23:58:44 GMT",
+    "sha256_read": "b669550525cb573ca5a09ab8533d6fba26a926fa509df8e98c6dd6b53373d4da",
+    "elapsed_ms": 1063
+  },
+  {
+    "id": "cpi_back",
+    "method": "GET",
+    "url": "https://api.mospi.gov.in/api/cpi/getCPIIndex?base_year=2012&series=Back&year=2013&month_code=1&state_code=99&sector_code=3&page=1&Format=JSON",
+    "http": 200,
+    "bytes_read": 508,
+    "result": "sample",
+    "retrieved_utc": "2026-12-26T23:58:45+00:00",
+    "media": "application/json",
+    "declared_bytes": "508",
+    "server_date": "Sat, 26 Dec 2026 23:58:47 GMT",
+    "sha256_read": "c94b503f7b6d118871780d54483bcd60c4ec2729abcd66504e875e74f658a507",
+    "elapsed_ms": 187,
+    "page": {
+      "page": 1,
+      "totalRecords": 2,
+      "totalPages": 1,
+      "recordPerPage": 10
+    },
+    "records": 2,
+    "first": "2013-01",
+    "last": "2013-01",
+    "fields": [
+      "baseyear",
+      "year",
+      "month",
+      "state",
+      "sector",
+      "group",
+      "subgroup",
+      "index",
+      "inflation",
+      "status"
+    ],
+    "coverage": {
+      "2012/All India/Combined/General/General-Overall": [
+        "2013-01"
+      ],
+      "2012/All India/Combined/Housing/Housing-Overall": [
+        "2013-01"
+      ]
+    }
+  },
+  {
+    "id": "fed_h10",
+    "method": "GET",
+    "url": "https://www.federalreserve.gov/releases/h10/current/",
+    "http": 200,
+    "bytes_read": 86470,
+    "result": "reviewed_table",
+    "retrieved_utc": "2026-12-26T23:59:06+00:00",
+    "media": "text/html",
+    "declared_bytes": null,
+    "server_date": "Sat, 26 Dec 2026 23:59:06 GMT",
+    "sha256_read": "60d467aefc34547b4535fbfef7d859744918c6a5d06f3ac14ad4715f74118a1a",
+    "elapsed_ms": 750,
+    "table": "Board H.10 India rupee",
+    "fields": [
+      "day",
+      "INR/USD"
+    ],
+    "coverage": {
+      "INR": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
+    "first": "2026-12-14",
+    "last": "2026-12-18",
+    "records": 5
+  },
+  {
+    "id": "fred_meta",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=GDPC1&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 930,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:04+00:00",
+    "media": "application/json",
+    "declared_bytes": "930",
+    "server_date": "Sun, 27 Dec 2026 00:25:04 GMT",
+    "sha256_read": "545e02d31b0474b6e3e8ea80b795e5be43625d9caa7298aa9f09754dc17fe5c8",
+    "elapsed_ms": 985,
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "total": null
+  },
+  {
+    "id": "fred_release",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/release?series_id=GDPC1&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 259,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:06+00:00",
+    "media": "application/json",
+    "declared_bytes": "259",
+    "server_date": "Sun, 27 Dec 2026 00:25:05 GMT",
+    "sha256_read": "b99e6486594cdba716996cec1655b43ca8fdf3c157b89fdeac61217d4b51fad3",
+    "elapsed_ms": 875,
+    "returned": 1,
+    "fields": [
+      "releases"
+    ],
+    "total": null
+  },
+  {
+    "id": "fred_sample",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=GDPC1&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 471,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:07+00:00",
+    "media": "application/json",
+    "declared_bytes": "471",
+    "server_date": "Sun, 27 Dec 2026 00:25:07 GMT",
+    "sha256_read": "9d6c4390edaa21432bfbfaf2620c7d9ee463b4482d2fefc2ff9ebc2ea5d1c459",
+    "elapsed_ms": 625,
+    "records": 2,
+    "first": "2026-04-01",
+    "last": "2026-07-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "GDPC1": [
+        "2026-04-01",
+        "2026-07-01"
+      ]
+    },
+    "total": 319
+  },
+  {
+    "id": "alfred_dates",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=GDPC1&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:08+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:25:08 GMT",
+    "sha256_read": "8d6f563dd552c6fc2e738cb2a81943a3413755ec372eda22f14dbfa7b57d5db4",
+    "elapsed_ms": 610,
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-23",
+      "2026-11-25"
+    ],
+    "total": 422
+  },
+  {
+    "id": "alfred_asof",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=GDPC1&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 472,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:09+00:00",
+    "media": "application/json",
+    "declared_bytes": "472",
+    "server_date": "Sun, 27 Dec 2026 00:25:09 GMT",
+    "sha256_read": "e9eefc607f7ab722aa2efb63b1761565db4755f18fbcaf14b00260d73a0fc64f",
+    "elapsed_ms": 657,
+    "records": 2,
+    "first": "2023-10-01",
+    "last": "2024-01-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "GDPC1": [
+        "2023-10-01",
+        "2024-01-01"
+      ]
+    },
+    "total": 309
+  },
+  {
+    "id": "fred_meta:GDPC1",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=GDPC1&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 930,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:41+00:00",
+    "media": "application/json",
+    "declared_bytes": "930",
+    "server_date": "Sun, 27 Dec 2026 00:25:42 GMT",
+    "sha256_read": "545e02d31b0474b6e3e8ea80b795e5be43625d9caa7298aa9f09754dc17fe5c8",
+    "elapsed_ms": 1672,
+    "series_id": "GDPC1",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1947-01-01",
+      "observation_end": "2026-07-01",
+      "frequency_short": "Q",
+      "units": "Billions of Chained 2017 Dollars",
+      "seasonal_adjustment_short": "SAAR",
+      "last_updated": "2026-12-23 07:57:12-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:GDPC1",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=GDPC1&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 471,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:43+00:00",
+    "media": "application/json",
+    "declared_bytes": "471",
+    "server_date": "Sun, 27 Dec 2026 00:25:43 GMT",
+    "sha256_read": "9d6c4390edaa21432bfbfaf2620c7d9ee463b4482d2fefc2ff9ebc2ea5d1c459",
+    "elapsed_ms": 532,
+    "series_id": "GDPC1",
+    "records": 2,
+    "first": "2026-04-01",
+    "last": "2026-07-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "GDPC1": [
+        "2026-04-01",
+        "2026-07-01"
+      ]
+    },
+    "returned": 2,
+    "total": 319
+  },
+  {
+    "id": "alfred_dates:GDPC1",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=GDPC1&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:45+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:25:44 GMT",
+    "sha256_read": "8d6f563dd552c6fc2e738cb2a81943a3413755ec372eda22f14dbfa7b57d5db4",
+    "elapsed_ms": 532,
+    "series_id": "GDPC1",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-23",
+      "2026-11-25"
+    ],
+    "total": 422
+  },
+  {
+    "id": "alfred_asof:GDPC1",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=GDPC1&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 472,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:46+00:00",
+    "media": "application/json",
+    "declared_bytes": "472",
+    "server_date": "Sun, 27 Dec 2026 00:25:45 GMT",
+    "sha256_read": "e9eefc607f7ab722aa2efb63b1761565db4755f18fbcaf14b00260d73a0fc64f",
+    "elapsed_ms": 625,
+    "series_id": "GDPC1",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2023-10-01",
+    "last": "2024-01-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "GDPC1": [
+        "2023-10-01",
+        "2024-01-01"
+      ]
+    },
+    "returned": 2,
+    "total": 309
+  },
+  {
+    "id": "fred_meta:CPIAUCSL",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=CPIAUCSL&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 3158,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:47+00:00",
+    "media": "application/json",
+    "declared_bytes": "3158",
+    "server_date": "Sun, 27 Dec 2026 00:25:47 GMT",
+    "sha256_read": "5b90e74a3de81acb9c4e989674dc3cae8ec09b4fd0a8244b4392cbdeea89b8c3",
+    "elapsed_ms": 563,
+    "series_id": "CPIAUCSL",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1947-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Index 1982-1984=100",
+      "seasonal_adjustment_short": "SA",
+      "last_updated": "2026-12-10 08:03:39-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:CPIAUCSL",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCSL&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 468,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:48+00:00",
+    "media": "application/json",
+    "declared_bytes": "468",
+    "server_date": "Sun, 27 Dec 2026 00:25:48 GMT",
+    "sha256_read": "effd169dcdf6158270fcd17e314651264ccaf1649730ce5e7783885d367df9e5",
+    "elapsed_ms": 515,
+    "series_id": "CPIAUCSL",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIAUCSL": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 959
+  },
+  {
+    "id": "alfred_dates:CPIAUCSL",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=CPIAUCSL&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:49+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:25:49 GMT",
+    "sha256_read": "cb8b359fdc25636c5f8020e7e6684973931a282872483d775e90fc0d08bcd92b",
+    "elapsed_ms": 547,
+    "series_id": "CPIAUCSL",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-10",
+      "2026-11-10"
+    ],
+    "total": 672
+  },
+  {
+    "id": "alfred_asof:CPIAUCSL",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCSL&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 468,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:50+00:00",
+    "media": "application/json",
+    "declared_bytes": "468",
+    "server_date": "Sun, 27 Dec 2026 00:25:50 GMT",
+    "sha256_read": "39ca9e363b0163708de16446a94dd53577ece14838ae6a3ac1ee039787a87b12",
+    "elapsed_ms": 984,
+    "series_id": "CPIAUCSL",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIAUCSL": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 929
+  },
+  {
+    "id": "fred_meta:CPIAUCNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=CPIAUCNS&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 735,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:52+00:00",
+    "media": "application/json",
+    "declared_bytes": "735",
+    "server_date": "Sun, 27 Dec 2026 00:25:52 GMT",
+    "sha256_read": "06076f835b053316088995447f2a9e09b48f0eaeb531c8bd690400f1cef0965f",
+    "elapsed_ms": 515,
+    "series_id": "CPIAUCNS",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1913-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Index 1982-1984=100",
+      "seasonal_adjustment_short": "NSA",
+      "last_updated": "2026-12-10 08:03:35-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:CPIAUCNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCNS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 468,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:53+00:00",
+    "media": "application/json",
+    "declared_bytes": "468",
+    "server_date": "Sun, 27 Dec 2026 00:25:53 GMT",
+    "sha256_read": "5dbc27fcadc4850aaf3271f762d14c49c36c0f1d67b21887beba41a856633656",
+    "elapsed_ms": 547,
+    "series_id": "CPIAUCNS",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIAUCNS": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1367
+  },
+  {
+    "id": "alfred_dates:CPIAUCNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=CPIAUCNS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:54+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:25:54 GMT",
+    "sha256_read": "b9150830a7d44aa56f201a91365b261c57a64911a36f5606d029487913da8511",
+    "elapsed_ms": 563,
+    "series_id": "CPIAUCNS",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-10",
+      "2026-11-10"
+    ],
+    "total": 934
+  },
+  {
+    "id": "alfred_asof:CPIAUCNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIAUCNS&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 469,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:55+00:00",
+    "media": "application/json",
+    "declared_bytes": "469",
+    "server_date": "Sun, 27 Dec 2026 00:25:55 GMT",
+    "sha256_read": "f16332161f4d3f2072ccedbc1d4db89a3e0e5184cf45abdbe6436e56ca1b72b0",
+    "elapsed_ms": 719,
+    "series_id": "CPIAUCNS",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIAUCNS": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1337
+  },
+  {
+    "id": "fred_meta:INDPRO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=INDPRO&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 744,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:57+00:00",
+    "media": "application/json",
+    "declared_bytes": "744",
+    "server_date": "Sun, 27 Dec 2026 00:25:56 GMT",
+    "sha256_read": "7c79bcd926016a059c0c5c172078291f1f3081936cbaede3582e2f3421ae4c98",
+    "elapsed_ms": 516,
+    "series_id": "INDPRO",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1919-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Index 2022=100",
+      "seasonal_adjustment_short": "SA",
+      "last_updated": "2026-12-16 08:21:09-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:INDPRO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=INDPRO&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 471,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:25:58+00:00",
+    "media": "application/json",
+    "declared_bytes": "471",
+    "server_date": "Sun, 27 Dec 2026 00:25:57 GMT",
+    "sha256_read": "18059c11c7c9089a3836333116d8fd120f792055ae0ebd8cd0bf829d4a8281bd",
+    "elapsed_ms": 515,
+    "series_id": "INDPRO",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "INDPRO": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1295
+  },
+  {
+    "id": "alfred_dates:INDPRO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=INDPRO&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 183,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:25:59+00:00",
+    "media": "application/json",
+    "declared_bytes": "183",
+    "server_date": "Sun, 27 Dec 2026 00:25:59 GMT",
+    "sha256_read": "e7680e2a35b213ee541247c699ac1d774de2194db083e1cc08b038877de9674c",
+    "elapsed_ms": 609,
+    "series_id": "INDPRO",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-16",
+      "2026-11-24"
+    ],
+    "total": 1227
+  },
+  {
+    "id": "alfred_asof:INDPRO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=INDPRO&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 470,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:00+00:00",
+    "media": "application/json",
+    "declared_bytes": "470",
+    "server_date": "Sun, 27 Dec 2026 00:26:00 GMT",
+    "sha256_read": "7e61ff75f25d91cdc7a7bf49d5f512fdb7446b7ebc57d3b0bd16d861bc6322eb",
+    "elapsed_ms": 1125,
+    "series_id": "INDPRO",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "INDPRO": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1265
+  },
+  {
+    "id": "fred_meta:PAYEMS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=PAYEMS&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 2179,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:02+00:00",
+    "media": "application/json",
+    "declared_bytes": "2179",
+    "server_date": "Sun, 27 Dec 2026 00:26:02 GMT",
+    "sha256_read": "4ff5cb3f765603d07734fa7d5acf30500bd187bdffa4f6fe1e1dd9eff08455f4",
+    "elapsed_ms": 578,
+    "series_id": "PAYEMS",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1939-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Thousands of Persons",
+      "seasonal_adjustment_short": "SA",
+      "last_updated": "2026-12-04 07:50:38-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:PAYEMS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=PAYEMS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 467,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:03+00:00",
+    "media": "application/json",
+    "declared_bytes": "467",
+    "server_date": "Sun, 27 Dec 2026 00:26:03 GMT",
+    "sha256_read": "c076d3cbe597fb543149db10e13c64599f42da36532f0d01e1ef082b29b2fc41",
+    "elapsed_ms": 515,
+    "series_id": "PAYEMS",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "PAYEMS": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1055
+  },
+  {
+    "id": "alfred_dates:PAYEMS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=PAYEMS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:04+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:04 GMT",
+    "sha256_read": "741f91cb3c55083769230d23c30940b3ad3de8ac67f11b705449dfea8ac33478",
+    "elapsed_ms": 547,
+    "series_id": "PAYEMS",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-04",
+      "2026-11-06"
+    ],
+    "total": 862
+  },
+  {
+    "id": "alfred_asof:PAYEMS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=PAYEMS&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 467,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:05+00:00",
+    "media": "application/json",
+    "declared_bytes": "467",
+    "server_date": "Sun, 27 Dec 2026 00:26:05 GMT",
+    "sha256_read": "7ee6b17ef75512940ca4c9dd0715dad8cd6d92f40fee2e8e339758cc9f820655",
+    "elapsed_ms": 766,
+    "series_id": "PAYEMS",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "PAYEMS": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1025
+  },
+  {
+    "id": "fred_meta:UNRATE",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=UNRATE&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 1036,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:07+00:00",
+    "media": "application/json",
+    "declared_bytes": "1036",
+    "server_date": "Sun, 27 Dec 2026 00:26:06 GMT",
+    "sha256_read": "e3797eb0182f595bd37f8e83247e8177bbc85fee015498c1a8347676a99219ee",
+    "elapsed_ms": 578,
+    "series_id": "UNRATE",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1948-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Percent",
+      "seasonal_adjustment_short": "SA",
+      "last_updated": "2026-12-04 07:50:37-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:UNRATE",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 458,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:08+00:00",
+    "media": "application/json",
+    "declared_bytes": "458",
+    "server_date": "Sun, 27 Dec 2026 00:26:07 GMT",
+    "sha256_read": "e68a0acc546c07c430c98e361abfa50445aa86bc023d7ef60117a63dc6534cee",
+    "elapsed_ms": 515,
+    "series_id": "UNRATE",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "UNRATE": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 947
+  },
+  {
+    "id": "alfred_dates:UNRATE",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=UNRATE&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:09+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:09 GMT",
+    "sha256_read": "8beea284b8e307f1f88ac13e18e21ef7e10118789625a3dd729d1c2ee5bf29b8",
+    "elapsed_ms": 578,
+    "series_id": "UNRATE",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-04",
+      "2026-11-06"
+    ],
+    "total": 802
+  },
+  {
+    "id": "alfred_asof:UNRATE",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=UNRATE&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 460,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:10+00:00",
+    "media": "application/json",
+    "declared_bytes": "460",
+    "server_date": "Sun, 27 Dec 2026 00:26:10 GMT",
+    "sha256_read": "3587f1d03b941ae4f6ca6fdb042d1c38eda271387837a4ef7a6104a192bb8167",
+    "elapsed_ms": 968,
+    "series_id": "UNRATE",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "UNRATE": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 917
+  },
+  {
+    "id": "fred_meta:RSAFS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=RSAFS&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 1093,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:12+00:00",
+    "media": "application/json",
+    "declared_bytes": "1093",
+    "server_date": "Sun, 27 Dec 2026 00:26:11 GMT",
+    "sha256_read": "f1b727a9ad564c12189ac5cd0ad91480778de8b5b429c4547614a874da377ff3",
+    "elapsed_ms": 515,
+    "series_id": "RSAFS",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1992-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Millions of Dollars",
+      "seasonal_adjustment_short": "SA",
+      "last_updated": "2026-12-16 07:37:29-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:RSAFS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=RSAFS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 466,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:13+00:00",
+    "media": "application/json",
+    "declared_bytes": "466",
+    "server_date": "Sun, 27 Dec 2026 00:26:12 GMT",
+    "sha256_read": "f31db8a59e4aa868b95e047a01b8064daaaf4c2b60c4675a175515288e93d69a",
+    "elapsed_ms": 500,
+    "series_id": "RSAFS",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "RSAFS": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 419
+  },
+  {
+    "id": "alfred_dates:RSAFS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=RSAFS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:14+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:14 GMT",
+    "sha256_read": "9b6c20859d296e164625bca53449bb9342fdc5fc00c59f9c1c16217d710da7bf",
+    "elapsed_ms": 531,
+    "series_id": "RSAFS",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-16",
+      "2026-11-17"
+    ],
+    "total": 328
+  },
+  {
+    "id": "alfred_asof:RSAFS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=RSAFS&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 470,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:15+00:00",
+    "media": "application/json",
+    "declared_bytes": "470",
+    "server_date": "Sun, 27 Dec 2026 00:26:15 GMT",
+    "sha256_read": "9dfdcddb2348dae0da26a02b93334d0848fb9f0283d969da70850e7fe25e8796",
+    "elapsed_ms": 687,
+    "series_id": "RSAFS",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "RSAFS": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 389
+  },
+  {
+    "id": "fred_meta:FEDFUNDS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=FEDFUNDS&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 4435,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:16+00:00",
+    "media": "application/json",
+    "declared_bytes": "4435",
+    "server_date": "Sun, 27 Dec 2026 00:26:16 GMT",
+    "sha256_read": "1363ea61ded75f078a0f31c4109f51f046b6f1cf178ca6080147b0a4ceb6f001",
+    "elapsed_ms": 531,
+    "series_id": "FEDFUNDS",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1954-07-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Percent",
+      "seasonal_adjustment_short": "NSA",
+      "last_updated": "2026-12-01 15:16:55-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:FEDFUNDS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 462,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:18+00:00",
+    "media": "application/json",
+    "declared_bytes": "462",
+    "server_date": "Sun, 27 Dec 2026 00:26:17 GMT",
+    "sha256_read": "7c7162497cdf964be9653e09f0df90091417e4c56a33ca605afad9f191527955",
+    "elapsed_ms": 562,
+    "series_id": "FEDFUNDS",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "FEDFUNDS": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 869
+  },
+  {
+    "id": "alfred_dates:FEDFUNDS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=FEDFUNDS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:19+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:18 GMT",
+    "sha256_read": "77d80c0c9383487b43bc751f7b88ce85d13c0746ff80514b097309eed53ee694",
+    "elapsed_ms": 547,
+    "series_id": "FEDFUNDS",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-01",
+      "2026-11-02"
+    ],
+    "total": 367
+  },
+  {
+    "id": "alfred_asof:FEDFUNDS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=FEDFUNDS&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 462,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:20+00:00",
+    "media": "application/json",
+    "declared_bytes": "462",
+    "server_date": "Sun, 27 Dec 2026 00:26:20 GMT",
+    "sha256_read": "eeede27c8fa85e4ded7732ed34d0ae8d81f5f4d8039443fa62f8d9da37d9abf3",
+    "elapsed_ms": 1297,
+    "series_id": "FEDFUNDS",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "FEDFUNDS": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 839
+  },
+  {
+    "id": "fred_meta:DGS10",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=DGS10&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 1054,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:22+00:00",
+    "media": "application/json",
+    "declared_bytes": "1054",
+    "server_date": "Sun, 27 Dec 2026 00:26:21 GMT",
+    "sha256_read": "c94bb663132276cbec5c632d67ecc4faaeb873619a1e6161264d7faf2e3800b8",
+    "elapsed_ms": 563,
+    "series_id": "DGS10",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1962-01-02",
+      "observation_end": "2026-12-22",
+      "frequency_short": "D",
+      "units": "Percent",
+      "seasonal_adjustment_short": "NSA",
+      "last_updated": "2026-12-23 15:16:40-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:DGS10",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 464,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:23+00:00",
+    "media": "application/json",
+    "declared_bytes": "464",
+    "server_date": "Sun, 27 Dec 2026 00:26:22 GMT",
+    "sha256_read": "e00992e65a486d09ffc6ec56b28dce36a9c2dfa7d2d705c16879e2c3aaef787c",
+    "elapsed_ms": 500,
+    "series_id": "DGS10",
+    "records": 2,
+    "first": "2026-12-21",
+    "last": "2026-12-22",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "DGS10": [
+        "2026-12-21",
+        "2026-12-22"
+      ]
+    },
+    "returned": 2,
+    "total": 16951
+  },
+  {
+    "id": "alfred_dates:DGS10",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=DGS10&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 183,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:24+00:00",
+    "media": "application/json",
+    "declared_bytes": "183",
+    "server_date": "Sun, 27 Dec 2026 00:26:24 GMT",
+    "sha256_read": "faed25b0a31618a646339f6a8702a34a02b368aaf97e28e80bf29a8ddce52de4",
+    "elapsed_ms": 578,
+    "series_id": "DGS10",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-23",
+      "2026-12-22"
+    ],
+    "total": 5177
+  },
+  {
+    "id": "alfred_asof:DGS10",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS10&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 464,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:25+00:00",
+    "media": "application/json",
+    "declared_bytes": "464",
+    "server_date": "Sun, 27 Dec 2026 00:26:25 GMT",
+    "sha256_read": "4de577f62d10326ea824f17356b5923a229b1db6cf11ea023b09d394a29d1e05",
+    "elapsed_ms": 704,
+    "series_id": "DGS10",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-06-26",
+    "last": "2024-06-27",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "DGS10": [
+        "2024-06-26",
+        "2024-06-27"
+      ]
+    },
+    "returned": 2,
+    "total": 16303
+  },
+  {
+    "id": "fred_meta:DGS2",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=DGS2&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 1076,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:27+00:00",
+    "media": "application/json",
+    "declared_bytes": "1076",
+    "server_date": "Sun, 27 Dec 2026 00:26:27 GMT",
+    "sha256_read": "ac4c59c1b230ec52a8c6799ee7e3da62e90d5f22c4ee87f91a6aa803cfe7b15d",
+    "elapsed_ms": 984,
+    "series_id": "DGS2",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1976-06-01",
+      "observation_end": "2026-12-22",
+      "frequency_short": "D",
+      "units": "Percent",
+      "seasonal_adjustment_short": "NSA",
+      "last_updated": "2026-12-23 15:16:37-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:DGS2",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 464,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:28+00:00",
+    "media": "application/json",
+    "declared_bytes": "464",
+    "server_date": "Sun, 27 Dec 2026 00:26:28 GMT",
+    "sha256_read": "17c4d6bba1d7ffeefffbc8700dc8c2ff35f85f334c3b3593e8d8f6b2641e086d",
+    "elapsed_ms": 500,
+    "series_id": "DGS2",
+    "records": 2,
+    "first": "2026-12-21",
+    "last": "2026-12-22",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "DGS2": [
+        "2026-12-21",
+        "2026-12-22"
+      ]
+    },
+    "returned": 2,
+    "total": 13191
+  },
+  {
+    "id": "alfred_dates:DGS2",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=DGS2&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 183,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:29+00:00",
+    "media": "application/json",
+    "declared_bytes": "183",
+    "server_date": "Sun, 27 Dec 2026 00:26:29 GMT",
+    "sha256_read": "d6e9c693ac75c34c4e5a86703ed3b944c263352abb0d9dbed685ecb6e39732dc",
+    "elapsed_ms": 578,
+    "series_id": "DGS2",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-23",
+      "2026-12-22"
+    ],
+    "total": 5178
+  },
+  {
+    "id": "alfred_asof:DGS2",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DGS2&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 463,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:30+00:00",
+    "media": "application/json",
+    "declared_bytes": "463",
+    "server_date": "Sun, 27 Dec 2026 00:26:35 GMT",
+    "sha256_read": "d308bdb611798259ccdef7fc3d186bbe2a55c86ec7d8b20ae98abd1951c148f3",
+    "elapsed_ms": 5750,
+    "series_id": "DGS2",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-06-26",
+    "last": "2024-06-27",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "DGS2": [
+        "2024-06-26",
+        "2024-06-27"
+      ]
+    },
+    "returned": 2,
+    "total": 12543
+  },
+  {
+    "id": "fred_meta:BOPGSTB",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=BOPGSTB&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 787,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:37+00:00",
+    "media": "application/json",
+    "declared_bytes": "787",
+    "server_date": "Sun, 27 Dec 2026 00:26:37 GMT",
+    "sha256_read": "94d373273f399646eb4c4cb21f8159fdffdbfcd5264934394a60249561059fae",
+    "elapsed_ms": 829,
+    "series_id": "BOPGSTB",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1992-01-01",
+      "observation_end": "2026-10-01",
+      "frequency_short": "M",
+      "units": "Millions of Dollars",
+      "seasonal_adjustment_short": "SA",
+      "last_updated": "2026-12-08 07:53:33-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:BOPGSTB",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BOPGSTB&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 468,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:38+00:00",
+    "media": "application/json",
+    "declared_bytes": "468",
+    "server_date": "Sun, 27 Dec 2026 00:26:38 GMT",
+    "sha256_read": "294cc6db06760f5b567a6de35785cfbaa78dbcc969d68dc99d1bfc00fff8d64c",
+    "elapsed_ms": 532,
+    "series_id": "BOPGSTB",
+    "records": 2,
+    "first": "2026-09-01",
+    "last": "2026-10-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "BOPGSTB": [
+        "2026-09-01",
+        "2026-10-01"
+      ]
+    },
+    "returned": 2,
+    "total": 418
+  },
+  {
+    "id": "alfred_dates:BOPGSTB",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=BOPGSTB&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:39+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:39 GMT",
+    "sha256_read": "9247594982f511cf5a8435389d0910cf841d865a4c2b5c5068dc905956c279e7",
+    "elapsed_ms": 750,
+    "series_id": "BOPGSTB",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-08",
+      "2026-11-04"
+    ],
+    "total": 360
+  },
+  {
+    "id": "alfred_asof:BOPGSTB",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=BOPGSTB&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 470,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:41+00:00",
+    "media": "application/json",
+    "declared_bytes": "470",
+    "server_date": "Sun, 27 Dec 2026 00:26:40 GMT",
+    "sha256_read": "408eb2b99a675b9545c3401b5a0a91b4502a42d2713ce9e581a507db2602d548",
+    "elapsed_ms": 625,
+    "series_id": "BOPGSTB",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-03-01",
+    "last": "2024-04-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "BOPGSTB": [
+        "2024-03-01",
+        "2024-04-01"
+      ]
+    },
+    "returned": 2,
+    "total": 388
+  },
+  {
+    "id": "fred_meta:TOTBKCR",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=TOTBKCR&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 740,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:42+00:00",
+    "media": "application/json",
+    "declared_bytes": "740",
+    "server_date": "Sun, 27 Dec 2026 00:26:41 GMT",
+    "sha256_read": "6bb7ecd012d824d43b75adf648115a52855190da514cf61075ecd2921295e0db",
+    "elapsed_ms": 531,
+    "series_id": "TOTBKCR",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1973-01-03",
+      "observation_end": "2026-12-09",
+      "frequency_short": "W",
+      "units": "Billions of U.S. Dollars",
+      "seasonal_adjustment_short": "SA",
+      "last_updated": "2026-12-18 15:24:10-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:TOTBKCR",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=TOTBKCR&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 473,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:43+00:00",
+    "media": "application/json",
+    "declared_bytes": "473",
+    "server_date": "Sun, 27 Dec 2026 00:26:43 GMT",
+    "sha256_read": "cd5e4db80ccf03d56f7629cb2f2bed94dbf22fac2f2d7f372fadc7833920fe52",
+    "elapsed_ms": 579,
+    "series_id": "TOTBKCR",
+    "records": 2,
+    "first": "2026-12-02",
+    "last": "2026-12-09",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "TOTBKCR": [
+        "2026-12-02",
+        "2026-12-09"
+      ]
+    },
+    "returned": 2,
+    "total": 2815
+  },
+  {
+    "id": "alfred_dates:TOTBKCR",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=TOTBKCR&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 183,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:44+00:00",
+    "media": "application/json",
+    "declared_bytes": "183",
+    "server_date": "Sun, 27 Dec 2026 00:26:44 GMT",
+    "sha256_read": "fc82da80162fb07b155af9272668c726c8f11353e7b98e06a635b03175b1b123",
+    "elapsed_ms": 563,
+    "series_id": "TOTBKCR",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-18",
+      "2026-12-11"
+    ],
+    "total": 1566
+  },
+  {
+    "id": "alfred_asof:TOTBKCR",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=TOTBKCR&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 475,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:45+00:00",
+    "media": "application/json",
+    "declared_bytes": "475",
+    "server_date": "Sun, 27 Dec 2026 00:26:45 GMT",
+    "sha256_read": "830ee6052e6d6d283cad6c7a49830c4d76d96aaf19f8de6441f2216a01ad1892",
+    "elapsed_ms": 844,
+    "series_id": "TOTBKCR",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-06-12",
+    "last": "2024-06-19",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "TOTBKCR": [
+        "2024-06-12",
+        "2024-06-19"
+      ]
+    },
+    "returned": 2,
+    "total": 2686
+  },
+  {
+    "id": "fred_meta:DCOILWTICO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=DCOILWTICO&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 654,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:47+00:00",
+    "media": "application/json",
+    "declared_bytes": "654",
+    "server_date": "Sun, 27 Dec 2026 00:26:47 GMT",
+    "sha256_read": "2daa1ceb47b5e57e8e5773b4caf10d36044af05d16ee8aceeebe3a89e5f893dc",
+    "elapsed_ms": 1234,
+    "series_id": "DCOILWTICO",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1986-01-02",
+      "observation_end": "2026-12-22",
+      "frequency_short": "D",
+      "units": "Dollars per Barrel",
+      "seasonal_adjustment_short": "NSA",
+      "last_updated": "2026-12-23 12:18:28-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:DCOILWTICO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DCOILWTICO&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 466,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:49+00:00",
+    "media": "application/json",
+    "declared_bytes": "466",
+    "server_date": "Sun, 27 Dec 2026 00:26:48 GMT",
+    "sha256_read": "f652e01d120a439ea170f7372f69fa3de3ff7a258a8f6d964d215049a7baf67d",
+    "elapsed_ms": 532,
+    "series_id": "DCOILWTICO",
+    "records": 2,
+    "first": "2026-12-21",
+    "last": "2026-12-22",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "DCOILWTICO": [
+        "2026-12-21",
+        "2026-12-22"
+      ]
+    },
+    "returned": 2,
+    "total": 10689
+  },
+  {
+    "id": "alfred_dates:DCOILWTICO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=DCOILWTICO&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:50+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:49 GMT",
+    "sha256_read": "a9669ffdee383f22a4837a20bfe8069340895b11b9ff3d0d5a3bd8b0227c0810",
+    "elapsed_ms": 563,
+    "series_id": "DCOILWTICO",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-23",
+      "2026-12-16"
+    ],
+    "total": 812
+  },
+  {
+    "id": "alfred_asof:DCOILWTICO",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=DCOILWTICO&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 466,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:51+00:00",
+    "media": "application/json",
+    "declared_bytes": "466",
+    "server_date": "Sun, 27 Dec 2026 00:26:50 GMT",
+    "sha256_read": "d194f0847d9334e9bb48b58f8ceee522cc019aac916ad4f578c648b8e41556d9",
+    "elapsed_ms": 547,
+    "series_id": "DCOILWTICO",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-05-29",
+    "last": "2024-05-30",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "DCOILWTICO": [
+        "2024-05-29",
+        "2024-05-30"
+      ]
+    },
+    "returned": 2,
+    "total": 10021
+  },
+  {
+    "id": "fred_meta:CPIUFDNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=CPIUFDNS&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 722,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:52+00:00",
+    "media": "application/json",
+    "declared_bytes": "722",
+    "server_date": "Sun, 27 Dec 2026 00:26:52 GMT",
+    "sha256_read": "7abbb16bd8926b22a5d410c63c97e7e52bb3e0f591620eeaa61dba39296e8af0",
+    "elapsed_ms": 547,
+    "series_id": "CPIUFDNS",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1913-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Index 1982-1984=100",
+      "seasonal_adjustment_short": "NSA",
+      "last_updated": "2026-12-10 08:04:43-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:CPIUFDNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIUFDNS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 469,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:53+00:00",
+    "media": "application/json",
+    "declared_bytes": "469",
+    "server_date": "Sun, 27 Dec 2026 00:26:53 GMT",
+    "sha256_read": "a4e0ee51e50938719136f4120444913ead38ae61d40d33947000fe4f499addec",
+    "elapsed_ms": 610,
+    "series_id": "CPIUFDNS",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIUFDNS": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1367
+  },
+  {
+    "id": "alfred_dates:CPIUFDNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=CPIUFDNS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:54+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:54 GMT",
+    "sha256_read": "e3ec51cb3f84fb632fb0c9300f1d3e115f57dc877c186488ea0fe3c3be5e6624",
+    "elapsed_ms": 922,
+    "series_id": "CPIUFDNS",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-10",
+      "2026-11-10"
+    ],
+    "total": 933
+  },
+  {
+    "id": "alfred_asof:CPIUFDNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIUFDNS&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 469,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:56+00:00",
+    "media": "application/json",
+    "declared_bytes": "469",
+    "server_date": "Sun, 27 Dec 2026 00:26:56 GMT",
+    "sha256_read": "764f436f68602f04a637cc3e51b164650374daf86d6821ecd78e20310422a548",
+    "elapsed_ms": 687,
+    "series_id": "CPIUFDNS",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIUFDNS": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 1337
+  },
+  {
+    "id": "fred_meta:CPIENGNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series?series_id=CPIENGNS&file_type=json&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 724,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:57+00:00",
+    "media": "application/json",
+    "declared_bytes": "724",
+    "server_date": "Sun, 27 Dec 2026 00:26:57 GMT",
+    "sha256_read": "106ebd48251354d9a3b80d8d666e9ccaa268c751e23b5e17b90d19da3abb9273",
+    "elapsed_ms": 516,
+    "series_id": "CPIENGNS",
+    "returned": 1,
+    "fields": [
+      "seriess"
+    ],
+    "metadata": {
+      "observation_start": "1957-01-01",
+      "observation_end": "2026-11-01",
+      "frequency_short": "M",
+      "units": "Index 1982-1984=100",
+      "seasonal_adjustment_short": "NSA",
+      "last_updated": "2026-12-10 08:03:42-06"
+    },
+    "total": null
+  },
+  {
+    "id": "fred_sample:CPIENGNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIENGNS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 468,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:26:58+00:00",
+    "media": "application/json",
+    "declared_bytes": "468",
+    "server_date": "Sun, 27 Dec 2026 00:26:58 GMT",
+    "sha256_read": "6124c2b7d41d378ec591c549293ca9529b561a010cd9a2071a83c556e85acefe",
+    "elapsed_ms": 594,
+    "series_id": "CPIENGNS",
+    "records": 2,
+    "first": "2026-10-01",
+    "last": "2026-11-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIENGNS": [
+        "2026-10-01",
+        "2026-11-01"
+      ]
+    },
+    "returned": 2,
+    "total": 839
+  },
+  {
+    "id": "alfred_dates:CPIENGNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/vintagedates?series_id=CPIENGNS&file_type=json&limit=2&sort_order=desc&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 182,
+    "result": "metadata",
+    "retrieved_utc": "2026-12-27T00:26:59+00:00",
+    "media": "application/json",
+    "declared_bytes": "182",
+    "server_date": "Sun, 27 Dec 2026 00:26:59 GMT",
+    "sha256_read": "a76679a5da52e5491cd4600671aa8a0e57d38a27d8444451a086ed96fcb42624",
+    "elapsed_ms": 531,
+    "series_id": "CPIENGNS",
+    "returned": 2,
+    "fields": [
+      "vintage_dates"
+    ],
+    "dates": [
+      "2026-12-10",
+      "2026-11-10"
+    ],
+    "total": 360
+  },
+  {
+    "id": "alfred_asof:CPIENGNS",
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?series_id=CPIENGNS&file_type=json&limit=2&sort_order=desc&realtime_start=2024-06-30&realtime_end=2024-06-30&api_key=[redacted]",
+    "http": 200,
+    "bytes_read": 468,
+    "result": "sample",
+    "retrieved_utc": "2026-12-27T00:27:01+00:00",
+    "media": "application/json",
+    "declared_bytes": "468",
+    "server_date": "Sun, 27 Dec 2026 00:27:01 GMT",
+    "sha256_read": "34aa3896f43dbb581176d102e0ca6a90de3bf4ba8884c8b23a34608f165d94de",
+    "elapsed_ms": 1078,
+    "series_id": "CPIENGNS",
+    "as_of": "2024-06-30",
+    "records": 2,
+    "first": "2024-04-01",
+    "last": "2024-05-01",
+    "fields": [
+      "date",
+      "realtime_start",
+      "realtime_end",
+      "value"
+    ],
+    "coverage": {
+      "CPIENGNS": [
+        "2024-04-01",
+        "2024-05-01"
+      ]
+    },
+    "returned": 2,
+    "total": 809
+  }
+]

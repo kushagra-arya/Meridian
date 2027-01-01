@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "scope": "Phase 02 bounded acceptance, latest successful run per series",
+  "samples": [
+    {
+      "run_id": "515e65fe84234deaad7fbc96eeec2f9f",
+      "source": "alfred",
+      "series_id": "alfred.USA.real_gdp",
+      "start_utc": "2026-12-27T01:10:04.400390+00:00",
+      "input": "live",
+      "records": 2,
+      "repeats": 2,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "2023-10-01",
+        "2024-01-01"
+      ],
+      "status": [
+        "published",
+        "published"
+      ],
+      "availability_basis": [
+        "verified_historical_vintage"
+      ],
+      "retrievals": [
+        {
+          "role": "series",
+          "http": 200,
+          "bytes": 930,
+          "sha256": "cbb9d7f1cd0598651e0438e040c6c29446d818db020e31ddbbbace1414c4c3eb",
+          "retained": true
+        },
+        {
+          "role": "vintage",
+          "http": 200,
+          "bytes": 169,
+          "sha256": "3cfd0c685ba842c11c65959ce91c06f03af5dcce310283b39ac0610ad1f650b0",
+          "retained": true
+        },
+        {
+          "role": "data",
+          "http": 200,
+          "bytes": 469,
+          "sha256": "206c30599cc984c89c50d390b57d773a1b58b6e813f0676e4f577a365747876d",
+          "retained": true
+        }
+      ]
+    },
+    {
+      "run_id": "024bd56bdcbb4e3086f2c684e2b0cf21",
+      "source": "fred",
+      "series_id": "fred.USA.real_gdp",
+      "start_utc": "2026-12-27T01:10:02.582655+00:00",
+      "input": "live",
+      "records": 2,
+      "repeats": 2,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "2025-01-01",
+        "2025-04-01"
+      ],
+      "status": [
+        "published",
+        "published"
+      ],
+      "availability_basis": [
+        "local_first_seen"
+      ],
+      "retrievals": [
+        {
+          "role": "series",
+          "http": 200,
+          "bytes": 930,
+          "sha256": "545e02d31b0474b6e3e8ea80b795e5be43625d9caa7298aa9f09754dc17fe5c8",
+          "retained": true
+        },
+        {
+          "role": "data",
+          "http": 200,
+          "bytes": 469,
+          "sha256": "3edff7c64f745b35d8f5eac10b06a66fc7f4363bf0d3c9f1355dfd9720fee79c",
+          "retained": true
+        }
+      ]
+    },
+    {
+      "run_id": "8d5f459e54364fe7b4884838cd4d5353",
+      "source": "imf",
+      "series_id": "imf.IND.real_gdp_growth",
+      "start_utc": "2026-12-27T01:10:09.353194+00:00",
+      "input": "live",
+      "records": 2,
+      "repeats": 2,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "2025",
+        "2026"
+      ],
+      "status": [
+        "published",
+        "projected"
+      ],
+      "availability_basis": [
+        "documented_release"
+      ],
+      "retrievals": [
+        {
+          "role": "data",
+          "http": 200,
+          "bytes": 10662,
+          "sha256": "cf9091e3851066cfa00c763acd36e350e42c672c877c3c8b45d761ed19cdb033",
+          "retained": true
+        }
+      ]
+    },
+    {
+      "run_id": "3a6769d593204263872cd89f2650d309",
+      "source": "mospi-release",
+      "series_id": "mospi-release.IND.cpi_headline",
+      "start_utc": "2026-12-27T01:10:14.120556+00:00",
+      "input": "live",
+      "records": 1,
+      "repeats": 1,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "November 2026"
+      ],
+      "status": [
+        "provisional"
+      ],
+      "availability_basis": [
+        "documented_release"
+      ],
+      "retrievals": [
+        {
+          "role": "release",
+          "http": 200,
+          "bytes": 529372,
+          "sha256": "43160b0a93b971d1081cf0d2196ed70103896c106e85e28bf2a869c09ad5cbaa",
+          "retained": false
+        }
+      ]
+    },
+    {
+      "run_id": "4e013ffd21c242d19546d228bd5de449",
+      "source": "mospi-release",
+      "series_id": "mospi-release.IND.iip_overall",
+      "start_utc": "2026-12-27T01:10:14.538811+00:00",
+      "input": "live",
+      "records": 1,
+      "repeats": 1,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "Oct 2026-27"
+      ],
+      "status": [
+        "provisional"
+      ],
+      "availability_basis": [
+        "documented_release"
+      ],
+      "retrievals": [
+        {
+          "role": "release",
+          "http": 200,
+          "bytes": 1063397,
+          "sha256": "f7b87c114ba70eea8a751e14b8771d448e64ae036a65ee093aabef34a1142b04",
+          "retained": false
+        }
+      ]
+    },
+    {
+      "run_id": "a539e9bdee5d4057a6a6562837db6d76",
+      "source": "mospi-release",
+      "series_id": "mospi-release.IND.real_gdp",
+      "start_utc": "2026-12-27T01:10:13.442462+00:00",
+      "input": "live",
+      "records": 2,
+      "repeats": 2,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "FY2026-27 Q1",
+        "FY2026-27 Q2"
+      ],
+      "status": [
+        "published",
+        "published"
+      ],
+      "availability_basis": [
+        "documented_release"
+      ],
+      "retrievals": [
+        {
+          "role": "release",
+          "http": 200,
+          "bytes": 902373,
+          "sha256": "38d4f22a494648a076ece7a494f6eb0b647a0ac1b86ccaf007c0256eb7ac2e89",
+          "retained": false
+        }
+      ]
+    },
+    {
+      "run_id": "c57d43db47434de0aca98fb9fa96364e",
+      "source": "mospi",
+      "series_id": "mospi.IND.cpi_legacy_cfpi",
+      "start_utc": "2026-12-27T01:10:10.667596+00:00",
+      "input": "live",
+      "records": 1,
+      "repeats": 1,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "January 2024"
+      ],
+      "status": [
+        "published"
+      ],
+      "availability_basis": [
+        "local_first_seen"
+      ],
+      "retrievals": [
+        {
+          "role": "data",
+          "http": 200,
+          "bytes": 2103,
+          "sha256": "c434529065ac590b4ef8f2ea1b74b33e924e7dd213b24dd2fe47fffe3282f364",
+          "retained": false
+        }
+      ]
+    },
+    {
+      "run_id": "29218b86bcd84969b0f3defece6111dc",
+      "source": "mospi",
+      "series_id": "mospi.IND.iip_legacy_mining",
+      "start_utc": "2026-12-27T01:10:12.065653+00:00",
+      "input": "live",
+      "records": 1,
+      "repeats": 1,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "January 2024"
+      ],
+      "status": [
+        "published"
+      ],
+      "availability_basis": [
+        "local_first_seen"
+      ],
+      "retrievals": [
+        {
+          "role": "data",
+          "http": 200,
+          "bytes": 2043,
+          "sha256": "42be7ff5d6c7f6d62dc62fa3eb2fb8d751cc3ef032092798c324f82ab2c1c8ac",
+          "retained": false
+        }
+      ]
+    },
+    {
+      "run_id": "85359e4148b849829709a0d6d7811f00",
+      "source": "oecd",
+      "series_id": "oecd.USA.leading_indicator",
+      "start_utc": "2026-12-27T01:10:16.091113+00:00",
+      "input": "live",
+      "records": 2,
+      "repeats": 2,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "2025-01",
+        "2025-02"
+      ],
+      "status": [
+        "published",
+        "published"
+      ],
+      "availability_basis": [
+        "local_first_seen"
+      ],
+      "retrievals": [
+        {
+          "role": "structure",
+          "http": 200,
+          "bytes": 20500,
+          "sha256": "3eca1653961601b24a39fda72dd09cfe33030f0c48559a75b1a114a7ae0c5c08",
+          "retained": true
+        },
+        {
+          "role": "data",
+          "http": 200,
+          "bytes": 1001,
+          "sha256": "a3fbec0e91ce095f153faf01dca67e81b617f5e7aeb6efac80f394a19942c88f",
+          "retained": true
+        }
+      ]
+    },
+    {
+      "run_id": "82587d82a11349c188475a5257cb76f6",
+      "source": "rbi",
+      "series_id": "rbi.IND.repo_week_end",
+      "start_utc": "2026-12-27T01:07:06.734059+00:00",
+      "input": "local transcribed CSV",
+      "records": 1,
+      "repeats": 0,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "2026-12-18"
+      ],
+      "status": [
+        "published"
+      ],
+      "availability_basis": [
+        "documented_release"
+      ],
+      "retrievals": [
+        {
+          "role": "local_extract",
+          "http": null,
+          "bytes": 170,
+          "sha256": "683abb366540c9a4e27f5fee483d80e44c599244ac3d9dd95d4530994308c311",
+          "retained": false
+        }
+      ]
+    },
+    {
+      "run_id": "8a5f3b3f0d944e2399b36856a66a3149",
+      "source": "wdi",
+      "series_id": "wdi.IND.real_gdp_growth",
+      "start_utc": "2026-12-27T01:10:08.063511+00:00",
+      "input": "live",
+      "records": 2,
+      "repeats": 2,
+      "revisions": 0,
+      "missing": 0,
+      "periods": [
+        "2023",
+        "2024"
+      ],
+      "status": [
+        "published",
+        "published"
+      ],
+      "availability_basis": [
+        "local_first_seen"
+      ],
+      "retrievals": [
+        {
+          "role": "definition",
+          "http": 200,
+          "bytes": 909,
+          "sha256": "ed7703d841d4dde2d1cb858f0dd53229fe3e841f72abb17dbc8c950ad20c88ce",
+          "retained": true
+        },
+        {
+          "role": "data",
+          "http": 200,
+          "bytes": 513,
+          "sha256": "f98467130053035535cb1afdaf39541f6db1ca29b1acbfa991b25f9a5fd6f154",
+          "retained": true
+        }
+      ]
+    }
+  ],
+  "prior_failed_checks": [
+    {
+      "run_id": "3c48d72c178d4422804958ca822a37c3",
+      "series_id": "imf.IND.real_gdp_growth",
+      "code": "invalid_payload"
+    }
+  ]
+}

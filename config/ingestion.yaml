@@ -1,0 +1,78 @@
+version: 1
+# The intersection of this list and the evidence-validated Phase 01 catalogue is addressable.
+countries: [IND, USA, CHN, JPN, DEU, GBR, FRA, CAN, BRA, KOR]
+providers:
+  fred: &fed
+    host: api.stlouisfed.org
+    timeout: 18
+    interval: 0.65
+    retain_raw: true
+    codes: [GDPC1, CPIAUCSL, CPIAUCNS, INDPRO, PAYEMS, UNRATE, RSAFS, FEDFUNDS, DGS10, DGS2, BOPGSTB, TOTBKCR, DCOILWTICO, CPIUFDNS, CPIENGNS]
+  alfred: *fed
+  wdi:
+    host: api.worldbank.org
+    timeout: 20
+    interval: 1
+    retain_raw: true
+    codes: [NY.GDP.MKTP.KD.ZG, NY.GDP.PCAP.KD, FP.CPI.TOTL.ZG, SL.UEM.TOTL.ZS, SP.POP.TOTL, NE.TRD.GNFS.ZS, BN.CAB.XOKA.GD.ZS, SP.DYN.LE00.IN]
+  imf:
+    host: api.imf.org
+    interval: 1
+    timeout: 24
+    retain_raw: true
+    codes: [NGDP_RPCH, PCPIPCH, GGXWDG_NGDP, GGXCNL_NGDP]
+    max_years: 8
+  oecd:
+    host: sdmx.oecd.org
+    timeout: 22
+    interval: 61
+    retain_raw: true
+    codes: [leading_indicator]
+  mospi:
+    host: api.mospi.gov.in
+    timeout: 20
+    interval: 1
+    retain_raw: false
+    max_years: 1
+    codes: [cpi_legacy_general, cpi_legacy_cfpi, iip_legacy_mining]
+  mospi-release:
+    mode: release
+    host: www.mospi.gov.in
+    timeout: 25
+    interval: 1
+    max_bytes: 1500000
+    retain_raw: false
+    codes: [real_gdp, real_gva, real_pfce, real_exports, real_imports, cpi_headline, cpi_food, cpi_housing_utilities, cpi_transport, iip_overall, iip_mining, iip_manufacturing, iip_electricity_gas, iip_water_waste]
+  rbi:
+    host: rbi.org.in
+    mode: manual
+    retain_raw: false
+    max_bytes: 1000000
+    codes: [repo_week_end, scb_credit_growth, broad_money, inr_neer_40, merch_exports, merch_imports]
+disabled:
+  mospi-nas-api: Obtain a documented public NAS endpoint and indicator codes. Use the reviewed NAS release for supported quarters.
+  mospi-new-base-api: Require verified 2024 CPI and 2022-23 IIP API contracts. Use pinned releases only.
+  mospi-items: Item previews are diagnostic. No item-level series approved for production.
+  mospi-linked: Verify the official 2024-base back-series file and compatible national periods before intake.
+  mospi-weights: Static basket metadata stays in the audit until a complete weight schedule is validated.
+  rbi-api: No verified stable API or workbook export. Use controlled local import only.
+  bls: Local 403. Require an authorized weight history.
+  h10: Alternative FX candidate only. Require an approved historical interface.
+weo:
+  flow: "9.0.0"
+  horizon: 2031
+  # Report table 1.1, independent of the API's country-specific last actual.
+  projection_years:
+    "2026-10-13":
+      NGDP_RPCH: [2026, 2027]
+smoke:
+  - [fred, USA, GDPC1, "2025-01-01", "2025-06-30"]
+  - [alfred, USA, GDPC1, "2023-10-01", "2024-03-31", "2024-06-30"]
+  - [wdi, IND, NY.GDP.MKTP.KD.ZG, "2023-01-01", "2024-12-31"]
+  - [imf, IND, NGDP_RPCH, "2025-04-01", "2027-03-31"]
+  - [mospi, IND, cpi_legacy_cfpi, "2024-01-01", "2024-01-31"]
+  - [mospi, IND, iip_legacy_mining, "2024-01-01", "2024-01-31"]
+  - [mospi-release, IND, real_gdp, "2026-04-01", "2026-09-30"]
+  - [mospi-release, IND, cpi_headline, "2026-11-01", "2026-11-30"]
+  - [mospi-release, IND, iip_overall, "2026-10-01", "2026-10-31"]
+  - [oecd, USA, leading_indicator, "2025-01-01", "2025-02-28"]

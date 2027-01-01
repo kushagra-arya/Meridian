@@ -1,0 +1,533 @@
+series_id,period_start,observation_id,severity,code,detail
+BLS.USA.cpi_energy_importance,,,warning,catalogue_only,"metadata_only in audit, outside Phase 02 allowlist"
+BLS.USA.cpi_food_importance,,,warning,catalogue_only,"metadata_only in audit, outside Phase 02 allowlist"
+Federal Reserve Board.IND.inr_usd,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_food_weight,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_headline_linked,,,warning,catalogue_only,"metadata_only in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_housing_utilities_weight,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_legacy_rice_pds,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+MoSPI.IND.cpi_transport_weight,,,warning,catalogue_only,"verified in audit, outside Phase 02 allowlist"
+RBI.IND.inr_usd,,,warning,catalogue_only,"manual_download in audit, outside Phase 02 allowlist"
+alfred.USA.bank_credit,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.cpi_energy,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.cpi_food,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.cpi_headline,,,warning,native_missing,6 null observations
+alfred.USA.cpi_headline.mom,,,warning,cadence_gap,2 unreported slots inside the observed span
+alfred.USA.cpi_headline.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+alfred.USA.cpi_sa,,,warning,native_missing,6 null observations
+alfred.USA.cpi_sa.mom,,,warning,cadence_gap,2 unreported slots inside the observed span
+alfred.USA.cpi_sa.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+alfred.USA.effective_funds,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.industrial_production,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.real_gdp.yoy,,,warning,short_history,Only 11 distinct reference periods
+alfred.USA.trade_balance_gs,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.treasury_10y,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.treasury_2y,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+alfred.USA.unemployment,,,warning,native_missing,6 null observations
+alfred.USA.unemployment.change_pp,,,warning,cadence_gap,2 unreported slots inside the observed span
+alfred.USA.wti_spot,,,warning,catalogue_only,No ALFRED cutoff selected for this series
+fred.USA.cpi_energy,2005-09-01,3efb50cd43b76c6f7967ee54c862ef20092d6e13cf8bc3e31859f73e43e34489,warning,jump_review,"Review adjacent M change from 2005-08-01, original value retained"
+fred.USA.cpi_energy,2008-10-01,1ff939b0f344479e34e65451c321d2ea7ceb578f91ff0e02bb9cd5eac67e37d5,warning,jump_review,"Review adjacent M change from 2008-09-01, original value retained"
+fred.USA.cpi_energy,2008-11-01,d8760dad1a59902feee5b45a1ce791f4ffa826d1cddb1f6d840edb6de62717fb,warning,jump_review,"Review adjacent M change from 2008-10-01, original value retained"
+fred.USA.cpi_energy,2022-03-01,45a833d46188ffd435615a2224b1030701489971e9058aef1f7c2927db558d52,warning,jump_review,"Review adjacent M change from 2022-02-01, original value retained"
+fred.USA.cpi_energy,2026-03-01,70b5aaeca72740f959188ae26e4655c5dbc54df26522925ce76db6df39a23040,warning,jump_review,"Review adjacent M change from 2026-02-01, original value retained"
+fred.USA.cpi_energy,,,warning,native_missing,1 null observations
+fred.USA.cpi_energy.mom,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.cpi_energy.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.cpi_food,,,warning,native_missing,1 null observations
+fred.USA.cpi_food.mom,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.cpi_food.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.cpi_headline,,,warning,native_missing,1 null observations
+fred.USA.cpi_headline.mom,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.cpi_headline.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.cpi_sa,,,warning,native_missing,1 null observations
+fred.USA.cpi_sa.mom,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.cpi_sa.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.industrial_production,2020-04-01,772a72870c714a1838bd84dba76e8df425351f2a24f79f1f443385378fb3469d,warning,jump_review,"Review adjacent M change from 2020-03-01, original value retained"
+fred.USA.nonfarm_payrolls,2020-04-01,72717c1806cc7b5b20ac4ae595f8e350e96d6a4e76457fab1a36c0605e92132b,warning,jump_review,"Review adjacent M change from 2020-03-01, original value retained"
+fred.USA.retail_food_sales,2020-04-01,ff5c86719b7517ebec9e5cb936b003e897cfea8f4e6984ebca0c71c2e56f9511,warning,jump_review,"Review adjacent M change from 2020-03-01, original value retained"
+fred.USA.retail_food_sales,2020-05-01,aa5a9b1e81bee2b39b730777d732a9e161b66d2ec49e1c5458e97f6be5893912,warning,jump_review,"Review adjacent M change from 2020-04-01, original value retained"
+fred.USA.retail_food_sales,2021-03-01,42e1c486c885dffa5d106f4faf18ab1241c04934adcfab0187c96c30b4867e22,warning,jump_review,"Review adjacent M change from 2021-02-01, original value retained"
+fred.USA.trade_balance_gs,2000-09-01,83205db392246e71631e65bdc068768aeb6c6c3c6efa4b39539b716299d2dba4,warning,jump_review,"Review adjacent M change from 2000-08-01, original value retained"
+fred.USA.trade_balance_gs,2001-02-01,59cc0f8abe22b74ea5838ebc15cd25cacfeac1f0772e91cfbf269717c6949af3,warning,jump_review,"Review adjacent M change from 2001-01-01, original value retained"
+fred.USA.trade_balance_gs,2001-03-01,3882dfb7a32722e7255885dd012752a691d4aa552bdf341d90f5a55fe5aad98b,warning,jump_review,"Review adjacent M change from 2001-02-01, original value retained"
+fred.USA.trade_balance_gs,2001-05-01,d0a6e3c36f8a70e321166f0402706be8b889208bf4943e65217ae85b07201f77,warning,jump_review,"Review adjacent M change from 2001-04-01, original value retained"
+fred.USA.trade_balance_gs,2002-11-01,f717a20d1c929dc9343e01b25178b7b1c3e59007f678298036caf81ee09d07b4,warning,jump_review,"Review adjacent M change from 2002-10-01, original value retained"
+fred.USA.trade_balance_gs,2002-12-01,e49e3476bcfd22e6832c3949f3d2072c951ec7a0dbd11321b421eed247f01c42,warning,jump_review,"Review adjacent M change from 2002-11-01, original value retained"
+fred.USA.trade_balance_gs,2003-12-01,da006f035bf651cf362cc703f6a846a9140b5ee511397a40cf9957c324cc24db,warning,jump_review,"Review adjacent M change from 2003-11-01, original value retained"
+fred.USA.trade_balance_gs,2004-06-01,d25ce39b032608ff1114c8c885e642453ad738b7ed4c1b24e76d9717cd1970fd,warning,jump_review,"Review adjacent M change from 2004-05-01, original value retained"
+fred.USA.trade_balance_gs,2005-09-01,8a823e97964bff8508550def79147866bb89104ecb558744dd367ea369df6dc4,warning,jump_review,"Review adjacent M change from 2005-08-01, original value retained"
+fred.USA.trade_balance_gs,2008-07-01,02e2b1161462c5457d9d95fb5fea3114d12c0424ce3d4f71c2ae9f8f6d755f9b,warning,jump_review,"Review adjacent M change from 2008-06-01, original value retained"
+fred.USA.trade_balance_gs,2008-11-01,64fd887b2c02bb8859c1384d527e594bb98f607f8b1520de284fff7b9a9d47b4,warning,jump_review,"Review adjacent M change from 2008-10-01, original value retained"
+fred.USA.trade_balance_gs,2009-01-01,df85f9de19bd8f213dc26582858110a609b5ac3aa841b5a6c1c458624666cefa,warning,jump_review,"Review adjacent M change from 2008-12-01, original value retained"
+fred.USA.trade_balance_gs,2009-02-01,f2dbf1c9c957e05cf0988718f267ab59445906a28693fe4be44096af309f1f7f,warning,jump_review,"Review adjacent M change from 2009-01-01, original value retained"
+fred.USA.trade_balance_gs,2009-05-01,de19c11e79c626a3d91c28263a2932d994cca877cc6fd1871713aa9a3e3207e6,warning,jump_review,"Review adjacent M change from 2009-04-01, original value retained"
+fred.USA.trade_balance_gs,2009-07-01,c95355fd2bc80e40e32c064189ed8f574557ddba0918eca1c7a5dda3a95770f0,warning,jump_review,"Review adjacent M change from 2009-06-01, original value retained"
+fred.USA.trade_balance_gs,2009-09-01,ca357e69221389e2baa9af45c0af9b905f0677912c83463bb87e788879ea56ee,warning,jump_review,"Review adjacent M change from 2009-08-01, original value retained"
+fred.USA.trade_balance_gs,2009-11-01,2272e70ae4288f1869edab65393524ad89ecc89a67182219cf160e55e59475ee,warning,jump_review,"Review adjacent M change from 2009-10-01, original value retained"
+fred.USA.trade_balance_gs,2010-02-01,3c9801d69a6204c8ccba0b7ef004a40da5be5beeb4c2f6768aa3385c4c2a3b37,warning,jump_review,"Review adjacent M change from 2010-01-01, original value retained"
+fred.USA.trade_balance_gs,2010-06-01,bd8a03af7bda474af16e59a4785114789e6888b16d40d621c3fcf3205b06e53a,warning,jump_review,"Review adjacent M change from 2010-05-01, original value retained"
+fred.USA.trade_balance_gs,2010-07-01,965d21e4ea45026f0c5eabecc5c5729e1b7aad8030d6f6e3f11cbaea207d19d1,warning,jump_review,"Review adjacent M change from 2010-06-01, original value retained"
+fred.USA.trade_balance_gs,2010-08-01,fa95ff8da69a6d5499556073659ba5e9f49373b26700d41842e49bb96c0b779c,warning,jump_review,"Review adjacent M change from 2010-07-01, original value retained"
+fred.USA.trade_balance_gs,2011-01-01,e35504ef02ea98e227757183f4a9593339aa80a376196202c24a101a1a32a261,warning,jump_review,"Review adjacent M change from 2010-12-01, original value retained"
+fred.USA.trade_balance_gs,2011-05-01,87dba6ff6fe9259e67a2dab3b61145228f165fc3487a538dd30827398d574be3,warning,jump_review,"Review adjacent M change from 2011-04-01, original value retained"
+fred.USA.trade_balance_gs,2012-02-01,43e95b5557ef7634d42da910979f05bb2eec1a26d0b892f242b0cd5704342193,warning,jump_review,"Review adjacent M change from 2012-01-01, original value retained"
+fred.USA.trade_balance_gs,2012-03-01,c5fa18b03b33825e49b1210da2d7d283c2f635049629d1a90e5a857b7758b7df,warning,jump_review,"Review adjacent M change from 2012-02-01, original value retained"
+fred.USA.trade_balance_gs,2012-09-01,b278652c94ccf4b501cc7af1c82c1e00987c9c67fafc73efc98e451c1e7aad97,warning,jump_review,"Review adjacent M change from 2012-08-01, original value retained"
+fred.USA.trade_balance_gs,2012-11-01,20f916088ac6e7543dce66fd63411405e30c8af4a1d9a0e880dce3fb81213ef5,warning,jump_review,"Review adjacent M change from 2012-10-01, original value retained"
+fred.USA.trade_balance_gs,2012-12-01,13ee3639143c3cae4b7eaa44b6a7a7030a4d6cebdc29afbcbf4c1d6dd88e0ef5,warning,jump_review,"Review adjacent M change from 2012-11-01, original value retained"
+fred.USA.trade_balance_gs,2013-01-01,7b45c104e4636c1bbf86082046f52bf39a7482642721ba5301a8acf81911a189,warning,jump_review,"Review adjacent M change from 2012-12-01, original value retained"
+fred.USA.trade_balance_gs,2013-03-01,cca9af043547f0cd8aca6ce10005d100b147c628ea7740836de5a913b792eb69,warning,jump_review,"Review adjacent M change from 2013-02-01, original value retained"
+fred.USA.trade_balance_gs,2013-04-01,d8e0db62dfb27d92aad4ae64b7451f3f2d76a389ea792b68ddbcb78e377b57e8,warning,jump_review,"Review adjacent M change from 2013-03-01, original value retained"
+fred.USA.trade_balance_gs,2013-06-01,89b00ab226e4d80d7d1a5e6fc3d0e1714c56d9cb93caa5e6f6f9b8f390a3643b,warning,jump_review,"Review adjacent M change from 2013-05-01, original value retained"
+fred.USA.trade_balance_gs,2014-01-01,1d00c55bba4206814786d4a30769a879087f56141fe35dde297c81e122ecfb66,warning,jump_review,"Review adjacent M change from 2013-12-01, original value retained"
+fred.USA.trade_balance_gs,2014-05-01,124c1255764e786b1e0def1f67c9e322c7ff29a62c53a91f72d22d662dc0ade7,warning,jump_review,"Review adjacent M change from 2014-04-01, original value retained"
+fred.USA.trade_balance_gs,2014-09-01,0b43c29b236dcf364af87bc2220b6aabd04c24e3f1d4a00f0e133978de9d13e7,warning,jump_review,"Review adjacent M change from 2014-08-01, original value retained"
+fred.USA.trade_balance_gs,2015-01-01,94281148b58ad25d40f40746e2b4b23b74040dd7976b57a41075a269c562afc0,warning,jump_review,"Review adjacent M change from 2014-12-01, original value retained"
+fred.USA.trade_balance_gs,2015-02-01,5d27e4319121543b6d3f161978d56cde3ef69169880fe8c90e299b00b7e29400,warning,jump_review,"Review adjacent M change from 2015-01-01, original value retained"
+fred.USA.trade_balance_gs,2015-03-01,ff85edd1d85ea750a56c7f379028dc02490dd1dedc39ac62e2d6ae94a7e4a2e7,warning,jump_review,"Review adjacent M change from 2015-02-01, original value retained"
+fred.USA.trade_balance_gs,2015-04-01,2674d74f8e9f08c83f8af1bac3a6e8bccac7ae451ec219a90a9c931fa3efcd25,warning,jump_review,"Review adjacent M change from 2015-03-01, original value retained"
+fred.USA.trade_balance_gs,2015-06-01,ed9e0bf3c34350f5a49842767720e50bc05b3d213b2d1b2a700234921574745f,warning,jump_review,"Review adjacent M change from 2015-05-01, original value retained"
+fred.USA.trade_balance_gs,2015-08-01,257d89b4b107dfc911d6dea50c496ffb5615e7697fbd535b1b6b918d7baf5b0b,warning,jump_review,"Review adjacent M change from 2015-07-01, original value retained"
+fred.USA.trade_balance_gs,2016-03-01,0295b6e6db6c961fc49d8cd0a83187895c3431fbbd4490e772e121ebfec67d15,warning,jump_review,"Review adjacent M change from 2016-02-01, original value retained"
+fred.USA.trade_balance_gs,2016-11-01,4a25aa0628ca303831ee142d3892013696d7cbbadf6f12722124ff213fcf25fb,warning,jump_review,"Review adjacent M change from 2016-10-01, original value retained"
+fred.USA.trade_balance_gs,2018-03-01,8c4ec5c14fc4dbb280e7cc79d1a5608493adbb38837a773889500c6a3fee08db,warning,jump_review,"Review adjacent M change from 2018-02-01, original value retained"
+fred.USA.trade_balance_gs,2018-05-01,b0efa7d2aa5c263aa10bc235bd14f2320da5b201cd0fe82510c635ee92778147,warning,jump_review,"Review adjacent M change from 2018-04-01, original value retained"
+fred.USA.trade_balance_gs,2018-07-01,c13e97952e8dfeb45f2e32234395fc88d4e9872a3f461e2b37dffec165d4f8f2,warning,jump_review,"Review adjacent M change from 2018-06-01, original value retained"
+fred.USA.trade_balance_gs,2018-12-01,9c8b2ab85b37708c039d0833132599076dc16e28afa69c2da9f8afd409263727,warning,jump_review,"Review adjacent M change from 2018-11-01, original value retained"
+fred.USA.trade_balance_gs,2019-01-01,27190a66ccb5b9f3670ac674865957edca64ff6a660ee513dd5ca98608814795,warning,jump_review,"Review adjacent M change from 2018-12-01, original value retained"
+fred.USA.trade_balance_gs,2019-12-01,c09a78b0be433d6beb30c6e52bea67fe2e95b1d6cf1a712ca1d33022b6234162,warning,jump_review,"Review adjacent M change from 2019-11-01, original value retained"
+fred.USA.trade_balance_gs,2020-03-01,b465e47a09e1dbed68980c11e1a9c0a4016a99826fc122ce39586976e4c203bb,warning,jump_review,"Review adjacent M change from 2020-02-01, original value retained"
+fred.USA.trade_balance_gs,2020-04-01,975343c8e1e904a67449ea8072d0a616f9d9dfd530536613955007583e9f78c2,warning,jump_review,"Review adjacent M change from 2020-03-01, original value retained"
+fred.USA.trade_balance_gs,2020-07-01,994aa5fd39233280d3ffb57105b2bd18457f0d782252195982f96c2442cc43c6,warning,jump_review,"Review adjacent M change from 2020-06-01, original value retained"
+fred.USA.trade_balance_gs,2021-10-01,5c8fb94a72609936fad1b93e258ccae5319e8ad225c81525edcc6c5660220013,warning,jump_review,"Review adjacent M change from 2021-09-01, original value retained"
+fred.USA.trade_balance_gs,2021-11-01,96509715ac3a74c4f03a61672f6a733b98f9a8702409d2af27aaee4b201256bd,warning,jump_review,"Review adjacent M change from 2021-10-01, original value retained"
+fred.USA.trade_balance_gs,2022-03-01,3c94b3947fe7e4bfbb4ecd165164375ddfeaf4676e65ea2247cfe87799e1617f,warning,jump_review,"Review adjacent M change from 2022-02-01, original value retained"
+fred.USA.trade_balance_gs,2022-04-01,e021907c9017b7ee472197f1cc88fa4fce9dbd751df43f6069d391f83cc830a6,warning,jump_review,"Review adjacent M change from 2022-03-01, original value retained"
+fred.USA.trade_balance_gs,2022-07-01,2c015f8f70e406bf5eaeab2449b0a024f28289e0290aedcb5257f5f98468f691,warning,jump_review,"Review adjacent M change from 2022-06-01, original value retained"
+fred.USA.trade_balance_gs,2022-10-01,014029717535d09b99bfe4e9a2507ed655170acd39d5e997d25d6fb14f7db757,warning,jump_review,"Review adjacent M change from 2022-09-01, original value retained"
+fred.USA.trade_balance_gs,2022-11-01,0471849ee576490b62d3f2f37e7721374bfa71ad43763bc32af5a84e695807d8,warning,jump_review,"Review adjacent M change from 2022-10-01, original value retained"
+fred.USA.trade_balance_gs,2023-03-01,be4be3f9e9de7ed9de359bf4c966eea5463688df57d53abcc5dcfe22db8b2f84,warning,jump_review,"Review adjacent M change from 2023-02-01, original value retained"
+fred.USA.trade_balance_gs,2023-04-01,5422cf021d27a20d4d4da9277d0de3900bf99d988365b46fe3594196ea7c8547,warning,jump_review,"Review adjacent M change from 2023-03-01, original value retained"
+fred.USA.trade_balance_gs,2024-04-01,96de4771d9c658bdaa524538dc74d18082cf27aaca6c9dd18fef90c963892e6b,warning,jump_review,"Review adjacent M change from 2024-03-01, original value retained"
+fred.USA.trade_balance_gs,2024-09-01,034ebb2becbc0aa3877ec4a878a057d3e203a37b8cf996374397e9ef8d7c7a49,warning,jump_review,"Review adjacent M change from 2024-08-01, original value retained"
+fred.USA.trade_balance_gs,2024-12-01,fabd14125c57bd7901ce1b3f0bb527fe8901171954c15b58369ebea49b62fda3,warning,jump_review,"Review adjacent M change from 2024-11-01, original value retained"
+fred.USA.trade_balance_gs,2025-01-01,e0bbf2d36be62798115e34a48ffc299ad3c3afc544e62fd9b4a0d7f3aaedd309,warning,jump_review,"Review adjacent M change from 2024-12-01, original value retained"
+fred.USA.trade_balance_gs,2025-03-01,c6b82b1a8af36b13ad703bdc583e1ad5f6495d98f3033f56c6c3490c08ce8c01,warning,jump_review,"Review adjacent M change from 2025-02-01, original value retained"
+fred.USA.trade_balance_gs,2025-04-01,89a9505f40a1216733481480c74d269382f3a88e90a3d27db26561d0228bc4b3,warning,jump_review,"Review adjacent M change from 2025-03-01, original value retained"
+fred.USA.trade_balance_gs,2025-05-01,26fb586fb045d36df41c63fc356c1b0d5b8393022c234b6b20d1120166d85000,warning,jump_review,"Review adjacent M change from 2025-04-01, original value retained"
+fred.USA.trade_balance_gs,2025-06-01,bfd9ac576bebb64c203266ef0704e11c73ae0285635b46945c735011f678a284,warning,jump_review,"Review adjacent M change from 2025-05-01, original value retained"
+fred.USA.trade_balance_gs,2025-07-01,6af24055f1c30389acf2d000706c66a21cb4edeb73d5d1c4637a765d7cb44a0f,warning,jump_review,"Review adjacent M change from 2025-06-01, original value retained"
+fred.USA.trade_balance_gs,2025-08-01,3d370b82a73b1f86b86f29845f2359b70e308b491c6050c4dc7f7d4915cab428,warning,jump_review,"Review adjacent M change from 2025-07-01, original value retained"
+fred.USA.trade_balance_gs,2025-10-01,c44a5877a40ab74f57a808340fd4eb6ee258c2f770eeabc3372152e8ac0ccf6e,warning,jump_review,"Review adjacent M change from 2025-09-01, original value retained"
+fred.USA.trade_balance_gs,2025-11-01,32bb99d1b6b23ae3e72c778d32eed0b549e81865cfe1799332403ef7c4f8fc58,warning,jump_review,"Review adjacent M change from 2025-10-01, original value retained"
+fred.USA.trade_balance_gs,2025-12-01,54c3043d8842abcee1ed2c7f75169d012fdfbb5dbb5c37e6875cd7a5ddd86b70,warning,jump_review,"Review adjacent M change from 2025-11-01, original value retained"
+fred.USA.trade_balance_gs,2026-01-01,9e25bdb5957aaa050bbca203c757d4f96a6123abedfabbd3b75701be94b628a7,warning,jump_review,"Review adjacent M change from 2025-12-01, original value retained"
+fred.USA.trade_balance_gs,2026-05-01,cc1b6aedbb2a003fd03094f9503252c71a02e1ac2690e6e456ce1022de41d27c,warning,jump_review,"Review adjacent M change from 2026-04-01, original value retained"
+fred.USA.trade_balance_gs,2026-07-01,62d31998c58cd170a126fc27771b9876d28249969b0b6d6233689bdc4ecc1604,warning,jump_review,"Review adjacent M change from 2026-06-01, original value retained"
+fred.USA.trade_balance_gs,2026-08-01,51c3d8d49c60750597bdb8ee7df2c293241c169aa467440d916c1824304d3622,warning,jump_review,"Review adjacent M change from 2026-07-01, original value retained"
+fred.USA.trade_balance_gs,2026-10-01,28649fefecbf9484c2a9ded3cb1d64b2971f009edb8b34f2573267e0612933da,warning,jump_review,"Review adjacent M change from 2026-09-01, original value retained"
+fred.USA.treasury_10y,,,warning,native_missing,291 null observations
+fred.USA.treasury_10y.monthly_mean,,,warning,partial_intervals,242 incomplete months
+fred.USA.treasury_10y.monthly_mean,,,warning,stale,"118 days since reference, review threshold 65"
+fred.USA.treasury_10y.monthly_mean.change_pp,,,warning,cadence_gap,222 unreported slots inside the observed span
+fred.USA.treasury_10y.monthly_mean.change_pp,,,warning,short_history,Only 7 distinct reference periods
+fred.USA.treasury_10y.monthly_mean.change_pp,,,warning,stale,"241 days since reference, review threshold 65"
+fred.USA.treasury_2y,,,warning,native_missing,291 null observations
+fred.USA.treasury_2y.monthly_mean,,,warning,partial_intervals,242 incomplete months
+fred.USA.treasury_2y.monthly_mean,,,warning,stale,"118 days since reference, review threshold 65"
+fred.USA.treasury_2y.monthly_mean.change_pp,,,warning,cadence_gap,222 unreported slots inside the observed span
+fred.USA.treasury_2y.monthly_mean.change_pp,,,warning,short_history,Only 7 distinct reference periods
+fred.USA.treasury_2y.monthly_mean.change_pp,,,warning,stale,"241 days since reference, review threshold 65"
+fred.USA.unemployment,2020-04-01,887fa60e5b7a738544d704aab3cefbdbfbcdf5d539db7bb1343f4b280621b187,warning,jump_review,"Review adjacent M change from 2020-03-01, original value retained"
+fred.USA.unemployment,2020-06-01,dd51de21630c5449046936c34519b3bf9f52509527e2cc589894be1bc4b73f3d,warning,jump_review,"Review adjacent M change from 2020-05-01, original value retained"
+fred.USA.unemployment,,,warning,native_missing,1 null observations
+fred.USA.unemployment.change_pp,,,warning,cadence_gap,2 unreported slots inside the observed span
+fred.USA.wti_spot,2020-03-31,2f441afc27bdd487d73bc3487c78d41e038d34ab76e96690df5d21d9044744dc,warning,jump_review,"Review adjacent D change from 2020-03-30, original value retained"
+fred.USA.wti_spot,2020-04-20,5795a95550ddb1ed55a192a430e11e4edc91a9cafc2866089d486ccc44407c37,warning,jump_review,"Review adjacent D change from 2020-04-17, original value retained"
+fred.USA.wti_spot,2020-04-21,c041a61d7d64327bf6c824199b543b9c4283100e162ba0209f7ce01186fab7f6,warning,jump_review,"Review adjacent D change from 2020-04-20, original value retained"
+fred.USA.wti_spot,2020-04-22,acec348166382cf09006ffff175d8038049fb645f89617a308be00bba32a91c9,warning,jump_review,"Review adjacent D change from 2020-04-21, original value retained"
+fred.USA.wti_spot,2020-04-30,d0b4f0ee1718cc0e37fc5954e8d1f47ec6bac95b4fa80fbccc36e823a3186c9d,warning,jump_review,"Review adjacent D change from 2020-04-29, original value retained"
+fred.USA.wti_spot,,,warning,native_missing,651 null observations
+fred.USA.wti_spot,2020-04-20,5795a95550ddb1ed55a192a430e11e4edc91a9cafc2866089d486ccc44407c37,warning,nonpositive_oil,Signed price retained. No log or ratio calculation.
+fred.USA.wti_spot.monthly_mean,,,warning,partial_intervals,250 incomplete months
+imf.BRA.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.BRA.cpi_inflation,2004-01-01,45700e3b621aee164b8f08e72b4d20322324e223b65d0b836f32b8732c752537,warning,jump_review,"Review adjacent A change from 2003-01-01, original value retained"
+imf.BRA.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.BRA.general_gov_gross_debt,2002-01-01,6bfba96ada6d7fa40d00ba1627515662def78776493e5381bb49d7f5d4276ce2,warning,jump_review,"Review adjacent A change from 2001-01-01, original value retained"
+imf.BRA.general_gov_gross_debt,2015-01-01,106be7714e50df984a0c5363efafd177289d06ec601c5f683aefe2cea59830df,warning,jump_review,"Review adjacent A change from 2014-01-01, original value retained"
+imf.BRA.general_gov_gross_debt,2020-01-01,7e818d0c5acd48cd3fab8c6029d8c2c67321edef8579f9c4a357e9a817ab7074,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.BRA.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.BRA.general_gov_net_lending,2021-01-01,9f75a9ab9f46d7effa12f33a66119aeebd2a87e5f538d32d14836a5cbe126eb9,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+imf.BRA.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.BRA.real_gdp_growth,2021-01-01,d521c239f866d14d6189cb374e145ca8d11739d7d97a55b847973ca36f81fb53,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+imf.CAN.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.CAN.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.CAN.general_gov_gross_debt,2009-01-01,162f7ad8387a33b0f460f0db69911915962cd2da40f10d5504409408eaa2fa99,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+imf.CAN.general_gov_gross_debt,2020-01-01,2afab800677e830099f4d5956806c38b869aab8fdbee963eeaa1e8ab9ae5a44c,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.CAN.general_gov_gross_debt,2022-01-01,70ebafac597fa7e93028ccfebf7ec906cc18b3c723ddd56f03b6d5da1ea5a186,warning,jump_review,"Review adjacent A change from 2021-01-01, original value retained"
+imf.CAN.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.CAN.general_gov_net_lending,2020-01-01,1bc4e0276e068930ab1f31ffb40f09cc5e05e58fa924db13abd7488168f2df8f,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.CAN.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.CAN.real_gdp_growth,2021-01-01,abb349acf3493cc80e8875dd348390f0243de541af9b8d6a746a9766fb3880af,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+imf.CHN.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.CHN.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.CHN.general_gov_gross_debt,2016-01-01,dcfafc26a9064e93645f86bb21344157cc2944d00bcb032a07015fbadac3afdc,warning,jump_review,"Review adjacent A change from 2015-01-01, original value retained"
+imf.CHN.general_gov_gross_debt,2020-01-01,69aafd219633795b6e23a1749ba87fbe74fda78ee82a3e38381d4e536b85270e,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.CHN.general_gov_gross_debt,2025-01-01,1176d590a42ce57cd484b1d6cae942f5d2b583928afde83a44ec0306df38a9d6,warning,jump_review,"Review adjacent A change from 2024-01-01, original value retained"
+imf.CHN.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.CHN.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.DEU.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.DEU.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.DEU.general_gov_gross_debt,2010-01-01,c9ad2436da4b2c1a139116a798109d3ba8072acda38ee25dd8d3ed1774d066df,warning,jump_review,"Review adjacent A change from 2009-01-01, original value retained"
+imf.DEU.general_gov_gross_debt,2020-01-01,59f911b382329b57edcc98849052128ee8f0311b6af930e8503f7836a684ca60,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.DEU.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.DEU.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.DEU.real_gdp_growth,2010-01-01,d783034645f74e04e56ee9914bdd47de4f4fea97eda2c1e3ceb5a7145232513d,warning,jump_review,"Review adjacent A change from 2009-01-01, original value retained"
+imf.FRA.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.FRA.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.FRA.general_gov_gross_debt,2009-01-01,1f39d10899d94a1e7d397767cef74f0a1a900802c78f31e9389eeda432eb1913,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+imf.FRA.general_gov_gross_debt,2020-01-01,97b4dc02ec90418e29c3d010b58606bde74869fd342211806095152bdacef339,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.FRA.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.FRA.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.FRA.real_gdp_growth,2020-01-01,3f8c5ae6286053e407fd9700f4fa1430c2bc2eda33407aedc986809a5693dceb,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.FRA.real_gdp_growth,2021-01-01,1eb18ee38a17aef68b7a7078a29d9bd2d18e341c14501e1c2e76270ae0c664b2,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+imf.GBR.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.GBR.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.GBR.general_gov_gross_debt,2009-01-01,1c863058f724b42cc5e9f2a9ead118a71849d7bc561632ed694d0f37d7f93699,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+imf.GBR.general_gov_gross_debt,2010-01-01,f358915081caed122eb90a0b71aa4482c2310c9397ec1f38a71eb3a742bcb468,warning,jump_review,"Review adjacent A change from 2009-01-01, original value retained"
+imf.GBR.general_gov_gross_debt,2020-01-01,63e6ccc4bca20502721dc85de061a806a2c4849e9dc8f039a444a0e909c1f15b,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.GBR.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.GBR.general_gov_net_lending,2020-01-01,73c4f60cc121a9ecf9568eca1ae67c79ed6a9f113e290b3e556f781565a047c6,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.GBR.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.GBR.real_gdp_growth,2020-01-01,814a189a4ed936dc2f731d1d799a154c339636f1f6ca5c334cea051021307506,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.GBR.real_gdp_growth,2021-01-01,293f6026a3ec00ca5a5b4cffff3df2d97aa406831827752f7c9930522506e1c7,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+imf.IND.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.IND.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.IND.general_gov_gross_debt,2020-04-01,9fb0e9c27453468960b3074797f1a00bedb15e6747507f8b793d52aae7e6801e,warning,jump_review,"Review adjacent A change from 2019-04-01, original value retained"
+imf.IND.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.IND.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.IND.real_gdp_growth,2020-04-01,b24366da3b5d86bb413406af66d9516fc44cd310d42aedfbfcd512723173bfa6,warning,jump_review,"Review adjacent A change from 2019-04-01, original value retained"
+imf.IND.real_gdp_growth,2021-04-01,0bf59e57c3288e0ccfb731b476778d2c7c10c4a2a824313c9d5cd32bd64c2ae7,warning,jump_review,"Review adjacent A change from 2020-04-01, original value retained"
+imf.JPN.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.JPN.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.JPN.general_gov_gross_debt,2001-01-01,b136b8e972162f23bab4d48842dfb43bdafb09e96f0208fdfadd665a441fdcd3,warning,jump_review,"Review adjacent A change from 2000-01-01, original value retained"
+imf.JPN.general_gov_gross_debt,2004-01-01,201b2e493f3cf8d2ca765510d590a0395547273717856f599429ce7d758986d7,warning,jump_review,"Review adjacent A change from 2003-01-01, original value retained"
+imf.JPN.general_gov_gross_debt,2009-01-01,a17962219a5a54854369cf336058829a197b4e85d66060f06a909e98cfd27ca0,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+imf.JPN.general_gov_gross_debt,2011-01-01,b6a1cea9557796140dd8bf3a5fef7ff339d7c6c3d3656634792cd7297d576203,warning,jump_review,"Review adjacent A change from 2010-01-01, original value retained"
+imf.JPN.general_gov_gross_debt,2020-01-01,89557646d24a474edaad8bc3025d46919b12470fdec731939b8c84c6c075b0c2,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.JPN.general_gov_gross_debt,2025-01-01,a671b04af2ebd3b67f53c9e55408ef2357426f90a68e0688ddc537d24375111b,warning,jump_review,"Review adjacent A change from 2024-01-01, original value retained"
+imf.JPN.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.JPN.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.JPN.real_gdp_growth,2010-01-01,daa6f7ab57ed64d756353ae65edb04994f3e6f79ad05d2b62e841b1b29ac3239,warning,jump_review,"Review adjacent A change from 2009-01-01, original value retained"
+imf.KOR.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.KOR.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.KOR.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.KOR.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.USA.cpi_inflation,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.USA.general_gov_gross_debt,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.USA.general_gov_gross_debt,2008-01-01,75dd597e3816df7b7c0775cc920e32331261f5b7822165558f5abd75367fb218,warning,jump_review,"Review adjacent A change from 2007-01-01, original value retained"
+imf.USA.general_gov_gross_debt,2009-01-01,096ddb406f58e10e70d8a160f1b5b5a151b88e8c74594e0017aa4157fb8f2bb1,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+imf.USA.general_gov_gross_debt,2010-01-01,7980e67b0025005c5e5292ec601f23c02202a4a4dcfa2d1d4fc01d06105b4d1e,warning,jump_review,"Review adjacent A change from 2009-01-01, original value retained"
+imf.USA.general_gov_gross_debt,2020-01-01,3b756fb6b942602bc2750c2f881fb94b8b4f78a6ce1279c324be0fc902809c6a,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.USA.general_gov_net_lending,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.USA.general_gov_net_lending,2020-01-01,e45d4eb1c13065fa1d539ed7a66976b5de2312085f67a82a5a64b66930185e8c,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+imf.USA.real_gdp_growth,,,warning,estimate_boundary,Unresolved staff estimate split. Keep outside observed inputs.
+imf.USA.real_gdp_growth,2021-01-01,0df16e2f618398ee58e57f2abb3875c44654bc5d629891b77bb7a3de64aa3e85,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+mospi-release.IND.cpi_food,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.cpi_food,,,warning,cadence_gap,9 unreported slots inside the observed span
+mospi-release.IND.cpi_food,,,warning,release_metadata_change,Release references changed with the same economic definition
+mospi-release.IND.cpi_food,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.cpi_headline,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.cpi_headline,,,warning,cadence_gap,9 unreported slots inside the observed span
+mospi-release.IND.cpi_headline,,,warning,release_metadata_change,Release references changed with the same economic definition
+mospi-release.IND.cpi_headline,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.cpi_housing_utilities,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.cpi_housing_utilities,,,warning,cadence_gap,9 unreported slots inside the observed span
+mospi-release.IND.cpi_housing_utilities,,,warning,release_metadata_change,Release references changed with the same economic definition
+mospi-release.IND.cpi_housing_utilities,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.cpi_transport,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.cpi_transport,,,warning,cadence_gap,9 unreported slots inside the observed span
+mospi-release.IND.cpi_transport,,,warning,release_metadata_change,Release references changed with the same economic definition
+mospi-release.IND.cpi_transport,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.iip_electricity_gas,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.iip_electricity_gas,,,warning,cadence_gap,11 unreported slots inside the observed span
+mospi-release.IND.iip_electricity_gas,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.iip_electricity_gas.yoy,,,warning,short_history,Only 1 distinct reference periods
+mospi-release.IND.iip_manufacturing,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.iip_manufacturing,,,warning,cadence_gap,11 unreported slots inside the observed span
+mospi-release.IND.iip_manufacturing,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.iip_manufacturing.yoy,,,warning,short_history,Only 1 distinct reference periods
+mospi-release.IND.iip_mining,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.iip_mining,,,warning,cadence_gap,11 unreported slots inside the observed span
+mospi-release.IND.iip_mining,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.iip_mining.yoy,,,warning,short_history,Only 1 distinct reference periods
+mospi-release.IND.iip_overall,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.iip_overall,,,warning,cadence_gap,11 unreported slots inside the observed span
+mospi-release.IND.iip_overall,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.iip_overall.yoy,,,warning,short_history,Only 1 distinct reference periods
+mospi-release.IND.iip_water_waste,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.iip_water_waste,,,warning,cadence_gap,11 unreported slots inside the observed span
+mospi-release.IND.iip_water_waste,,,warning,short_history,Only 2 distinct reference periods
+mospi-release.IND.iip_water_waste.yoy,,,warning,short_history,Only 1 distinct reference periods
+mospi-release.IND.real_exports,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.real_exports,,,warning,cadence_gap,4 unreported slots inside the observed span
+mospi-release.IND.real_exports,,,warning,short_history,Only 6 distinct reference periods
+mospi-release.IND.real_exports.qoq,,,warning,cadence_gap,6 unreported slots inside the observed span
+mospi-release.IND.real_exports.qoq,,,warning,short_history,Only 3 distinct reference periods
+mospi-release.IND.real_exports.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+mospi-release.IND.real_exports.yoy,,,warning,short_history,Only 4 distinct reference periods
+mospi-release.IND.real_gdp,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.real_gdp,,,warning,cadence_gap,4 unreported slots inside the observed span
+mospi-release.IND.real_gdp,,,warning,short_history,Only 6 distinct reference periods
+mospi-release.IND.real_gdp.qoq,,,warning,cadence_gap,6 unreported slots inside the observed span
+mospi-release.IND.real_gdp.qoq,,,warning,short_history,Only 3 distinct reference periods
+mospi-release.IND.real_gdp.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+mospi-release.IND.real_gdp.yoy,,,warning,short_history,Only 4 distinct reference periods
+mospi-release.IND.real_gva,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.real_gva,,,warning,cadence_gap,4 unreported slots inside the observed span
+mospi-release.IND.real_gva,,,warning,short_history,Only 6 distinct reference periods
+mospi-release.IND.real_gva.qoq,,,warning,cadence_gap,6 unreported slots inside the observed span
+mospi-release.IND.real_gva.qoq,,,warning,short_history,Only 3 distinct reference periods
+mospi-release.IND.real_gva.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+mospi-release.IND.real_gva.yoy,,,warning,short_history,Only 4 distinct reference periods
+mospi-release.IND.real_imports,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.real_imports,,,warning,cadence_gap,4 unreported slots inside the observed span
+mospi-release.IND.real_imports,,,warning,short_history,Only 6 distinct reference periods
+mospi-release.IND.real_imports.qoq,,,warning,cadence_gap,6 unreported slots inside the observed span
+mospi-release.IND.real_imports.qoq,,,warning,short_history,Only 3 distinct reference periods
+mospi-release.IND.real_imports.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+mospi-release.IND.real_imports.yoy,,,warning,short_history,Only 4 distinct reference periods
+mospi-release.IND.real_pfce,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi-release.IND.real_pfce,,,warning,cadence_gap,4 unreported slots inside the observed span
+mospi-release.IND.real_pfce,,,warning,short_history,Only 6 distinct reference periods
+mospi-release.IND.real_pfce.qoq,,,warning,cadence_gap,6 unreported slots inside the observed span
+mospi-release.IND.real_pfce.qoq,,,warning,short_history,Only 3 distinct reference periods
+mospi-release.IND.real_pfce.yoy,,,warning,cadence_gap,2 unreported slots inside the observed span
+mospi-release.IND.real_pfce.yoy,,,warning,short_history,Only 4 distinct reference periods
+mospi.IND.cpi_legacy_cfpi,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi.IND.cpi_legacy_cfpi,2020-04-01,e5a02c4ab4a1697d21e5143a06f7aff4cd0c52ea47e9540936d26f48d4544d39,warning,provider_footnote,Check the provider's exceptional status marker
+mospi.IND.cpi_legacy_cfpi,,,warning,stale,"361 days since reference, review threshold 65"
+mospi.IND.cpi_legacy_cfpi.mom,,,warning,stale,"361 days since reference, review threshold 65"
+mospi.IND.cpi_legacy_cfpi.yoy,,,warning,stale,"361 days since reference, review threshold 65"
+mospi.IND.cpi_legacy_general,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi.IND.cpi_legacy_general,,,warning,stale,"4958 days since reference, review threshold 65"
+mospi.IND.cpi_legacy_general.mom,,,warning,stale,"4958 days since reference, review threshold 65"
+mospi.IND.cpi_legacy_general.yoy,,,warning,short_history,Only 5 distinct reference periods
+mospi.IND.cpi_legacy_general.yoy,,,warning,stale,"4958 days since reference, review threshold 65"
+mospi.IND.iip_legacy_mining,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+mospi.IND.iip_legacy_mining,2012-10-01,ad650278e4ba33edc50f08db051b1b6de6d2b0873588c70b8b91e2475c8780ea,warning,jump_review,"Review adjacent M change from 2012-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2012-12-01,6ddad913f336a1df6b63f0a62e5c3f3e99aac041df25d99cf7bc58712ee6999c,warning,jump_review,"Review adjacent M change from 2012-11-01, original value retained"
+mospi.IND.iip_legacy_mining,2013-03-01,61a478ceda33b49b9bac36bacc9f73dabb8613ecc4cad27a32d18620ec2bf489,warning,jump_review,"Review adjacent M change from 2013-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2013-04-01,e711f66b8048749133cc9c4c2010706d879290f16339d4fa730848cf8d1e1576,warning,jump_review,"Review adjacent M change from 2013-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2013-12-01,c6975a262634708b39bef7fddc1a95c8306b52c62c79f57f77120df63dff4e33,warning,jump_review,"Review adjacent M change from 2013-11-01, original value retained"
+mospi.IND.iip_legacy_mining,2014-03-01,10a6bccbd6be533d22897b3d948362a92f1cdc5ecabea3fab8d810a0c62c02b4,warning,jump_review,"Review adjacent M change from 2014-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2014-04-01,13a7707e413e04953e3515f2a1464cdae582b715e0eaa32b13196724e3d2614a,warning,jump_review,"Review adjacent M change from 2014-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2015-03-01,90c46074cd978c7e53c1808db779b43f891c75e97568a1cfb79513f3abdb77ed,warning,jump_review,"Review adjacent M change from 2015-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2015-04-01,610410b418e18319b705865900f533720b8f69dd12d5d5fb0f7816e147d371dd,warning,jump_review,"Review adjacent M change from 2015-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2015-10-01,63e2efd205668eba270684385357a1c5aafa523cc713ec3318d1bab70e322a40,warning,jump_review,"Review adjacent M change from 2015-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2016-04-01,e7e873e1e7acc72e4387e607ed3ad7806dab5b282a2cc7ef508eef8e1fae8ef4,warning,jump_review,"Review adjacent M change from 2016-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2016-07-01,99a3e2a36e99d63b5f80b2f91f467078838bb7e36c661902d9b6b04187f3c336,warning,jump_review,"Review adjacent M change from 2016-06-01, original value retained"
+mospi.IND.iip_legacy_mining,2016-10-01,64d88eeaf2590405c935ef5547df3a5f15022f84699ec5d4cd78ac4f71843893,warning,jump_review,"Review adjacent M change from 2016-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2017-03-01,fd1b68177e3db0e53bc11a05bd3053eef1cafddc7e31283010a583a63e989752,warning,jump_review,"Review adjacent M change from 2017-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2017-04-01,583071651507c19433246ec93c779156f11b99c77d4e2999aea1b2ba78b16799,warning,jump_review,"Review adjacent M change from 2017-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2018-03-01,b1f375fe75291eb3ce4f4e3e6e3df63b9001e4294145422f6e0c9e926eb57d7e,warning,jump_review,"Review adjacent M change from 2018-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2018-04-01,b5095c4ba2f31d0dcb1ea02c5c9bb8fef49431adb907b2c3c8e80686b472403f,warning,jump_review,"Review adjacent M change from 2018-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2018-10-01,5f14892ba0be63bbb492d8bbe6aed102c4a0493f310625ba1c1d28a092a3ab18,warning,jump_review,"Review adjacent M change from 2018-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2019-03-01,f534c8cbe8a948310b6bdd12bc962debb25057aeb7230fbce6ff450d6f9c8917,warning,jump_review,"Review adjacent M change from 2019-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2019-04-01,8704ab291cb0fe713f49a2eed1cb0c545aae38f84caf2e06163335eb89cdface,warning,jump_review,"Review adjacent M change from 2019-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2019-10-01,2ea0d3c7608ac0801e137b7652bcf6b4dadc7eeb3f4ef3752e658f7d60dbc9bb,warning,jump_review,"Review adjacent M change from 2019-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2019-11-01,0bcc4fac4dd97fc5fb50e9545a47d19852afe71a35b2e1981971bd63c9415871,warning,jump_review,"Review adjacent M change from 2019-10-01, original value retained"
+mospi.IND.iip_legacy_mining,2020-04-01,a257ed589bd6207012024695fe852e26155b1998dc1344570a12187a7d0e5b87,warning,jump_review,"Review adjacent M change from 2020-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2020-05-01,6eba6c9d7007342aa74343106039bcdae482fc9a6cd4575efc045a1f0dc0fe28,warning,jump_review,"Review adjacent M change from 2020-04-01, original value retained"
+mospi.IND.iip_legacy_mining,2020-10-01,a2b228aae1d91590066d0d32875e564ceeb96f68fd58bd96c1581f8bd29549d3,warning,jump_review,"Review adjacent M change from 2020-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2020-12-01,2476960c0a36caea802e4fa2f754c38cda511e050bd8f0145f98cd4200e77adc,warning,jump_review,"Review adjacent M change from 2020-11-01, original value retained"
+mospi.IND.iip_legacy_mining,2021-03-01,e4cf7438de5546ea98657e5fde05e5687e5dfe6862fc4f8fc21c4ffc4a1272b9,warning,jump_review,"Review adjacent M change from 2021-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2021-04-01,08bcde690836de0242de34fbd3946c96644e5881dbc8acaa4f6b18f762f0feb1,warning,jump_review,"Review adjacent M change from 2021-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2021-10-01,73f66dff65f70a56eef4d002db749c654343622f731293e031a78484aa22c7a1,warning,jump_review,"Review adjacent M change from 2021-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2022-03-01,993e376fcad9a8410d0e4fb9f7f7ab4356859835e15a3ddc7b702e3fa476d2ec,warning,jump_review,"Review adjacent M change from 2022-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2022-04-01,a8b85cee4e01ec0af85a6e3ce946e743bb6bf00461323fab8e9d46038f1c19ad,warning,jump_review,"Review adjacent M change from 2022-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2022-07-01,4a0d8d0647378f32150a872f4b6c349e0ac7013ee7a8743a307036fde0116a4a,warning,jump_review,"Review adjacent M change from 2022-06-01, original value retained"
+mospi.IND.iip_legacy_mining,2022-10-01,dcc444b232bfc83b73b0b1c0c34fa12d361033736188e1968e19fb0a563ae294,warning,jump_review,"Review adjacent M change from 2022-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2023-03-01,afa2af6c9345bff80cb85ac2d7aa3b20c5aa99d827b69fae386bb29de14997aa,warning,jump_review,"Review adjacent M change from 2023-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2023-04-01,09046a9a644c0cc103c6b41068d286dbd574908c6c4754fe2b12c7c1b6fc1086,warning,jump_review,"Review adjacent M change from 2023-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2023-10-01,e2502929fc721e6609dbc4fdc28864c2dae3619fdbd8cb54de4699aad7262988,warning,jump_review,"Review adjacent M change from 2023-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2024-03-01,326e4b48130e3aff5eeefe0044b9ad9b42d08c2f53505057a6b68fa589c07e36,warning,jump_review,"Review adjacent M change from 2024-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2024-04-01,26e63c3c6fe997db2e49ea931d4fe34600287357327c8bee8d8f96ba11552c68,warning,jump_review,"Review adjacent M change from 2024-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2024-07-01,de6c49d8324ba6cf8ba6605346ff481ace0f72e3d581646b973049ed71194f99,warning,jump_review,"Review adjacent M change from 2024-06-01, original value retained"
+mospi.IND.iip_legacy_mining,2024-10-01,783e21f256c91cadf509a616eac2cac5abe88e470501ce0300b2f71fcb82cc0a,warning,jump_review,"Review adjacent M change from 2024-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2025-03-01,5fd08637b96b61f5930f5e2384e24348717b367e04f61bee33bb2226e95fa9d8,warning,jump_review,"Review adjacent M change from 2025-02-01, original value retained"
+mospi.IND.iip_legacy_mining,2025-04-01,b6f168813b50a7479522379489d07937194550ee92f9627927e941258bb15944,warning,jump_review,"Review adjacent M change from 2025-03-01, original value retained"
+mospi.IND.iip_legacy_mining,2025-07-01,88d52561869c93135e296f862ca5a0089238d8916aaafd2e88a9eb53fab1b339,warning,jump_review,"Review adjacent M change from 2025-06-01, original value retained"
+mospi.IND.iip_legacy_mining,2025-10-01,64bca8584c328a485fc3954a8a7ad18d99db172d60bcb72543ceae03fd0dd294,warning,jump_review,"Review adjacent M change from 2025-09-01, original value retained"
+mospi.IND.iip_legacy_mining,2025-11-01,b904ba78ae3e11d7d3808129950c8112177e463200f53a68bebc3a021a1961f3,warning,jump_review,"Review adjacent M change from 2025-10-01, original value retained"
+mospi.IND.iip_legacy_mining,2026-03-01,11622e366d6417122f9560fc9bbd7e0e8d81c4411c4883b70b7d8c3b6ad6acb8,warning,jump_review,"Review adjacent M change from 2026-02-01, original value retained"
+mospi.IND.iip_legacy_mining,,,warning,stale,"271 days since reference, review threshold 65"
+mospi.IND.iip_legacy_mining.mom,,,warning,stale,"271 days since reference, review threshold 65"
+mospi.IND.iip_legacy_mining.yoy,,,warning,stale,"271 days since reference, review threshold 65"
+oecd.IND.leading_indicator,2020-03-01,2ba8c4410961901355c34beaa12d82da3f6f1c4240b1f88e7fa99da4bffefb6f,warning,jump_review,"Review adjacent M change from 2020-02-01, original value retained"
+oecd.IND.leading_indicator,2020-04-01,f4e0485de777fd4e6b33c9716a07a0f45e283eee708e8c2115a40e1c9b261a86,warning,jump_review,"Review adjacent M change from 2020-03-01, original value retained"
+oecd.IND.leading_indicator,2020-05-01,b349392f4c7ab874b347d85df72f0b0158f778cb676258b6b4dd71e280e6dfb9,warning,jump_review,"Review adjacent M change from 2020-04-01, original value retained"
+oecd.IND.leading_indicator,2020-06-01,1b09a2a21d55a07d264d1154f4da5444ad153458bc4f65262d0d350b9b5acd95,warning,jump_review,"Review adjacent M change from 2020-05-01, original value retained"
+rbi.IND.broad_money,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+rbi.IND.broad_money,,,warning,cadence_gap,9 unreported slots inside the observed span
+rbi.IND.broad_money,,,warning,short_history,Only 2 distinct reference periods
+rbi.IND.broad_money,,,warning,stale,"118 days since reference, review threshold 40"
+rbi.IND.inr_neer_40,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+rbi.IND.inr_neer_40,,,warning,cadence_gap,10 unreported slots inside the observed span
+rbi.IND.inr_neer_40,,,warning,short_history,Only 3 distinct reference periods
+rbi.IND.inr_neer_40.mom,,,warning,short_history,Only 1 distinct reference periods
+rbi.IND.inr_neer_40.yoy,,,warning,short_history,Only 1 distinct reference periods
+rbi.IND.merch_exports,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+rbi.IND.merch_exports,,,warning,cadence_gap,7 unreported slots inside the observed span
+rbi.IND.merch_exports,2026-06-01,6cc00edeb36f36de77debb7495133e0d0fe399daf50072fc22a809dfbca4393a,warning,jump_review,"Review adjacent M change from 2026-05-01, original value retained"
+rbi.IND.merch_exports,2026-07-01,70086ea7d67dfcf77b415ff5eccde0c1103e8fdd980743fff5f0a608d8ae2623,warning,jump_review,"Review adjacent M change from 2026-06-01, original value retained"
+rbi.IND.merch_exports,,,warning,short_history,Only 6 distinct reference periods
+rbi.IND.merch_exports.mom,,,warning,short_history,Only 4 distinct reference periods
+rbi.IND.merch_exports.yoy,,,warning,short_history,Only 1 distinct reference periods
+rbi.IND.merch_imports,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+rbi.IND.merch_imports,,,warning,cadence_gap,7 unreported slots inside the observed span
+rbi.IND.merch_imports,,,warning,short_history,Only 6 distinct reference periods
+rbi.IND.merch_imports.mom,,,warning,short_history,Only 4 distinct reference periods
+rbi.IND.merch_imports.yoy,,,warning,short_history,Only 1 distinct reference periods
+rbi.IND.repo_week_end,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+rbi.IND.repo_week_end,,,warning,cadence_gap,47 unreported slots inside the observed span
+rbi.IND.repo_week_end,,,warning,short_history,Only 6 distinct reference periods
+rbi.IND.scb_credit_growth,,,warning,adjustment_unknown,"Preserve source series, no assumed adjustment"
+rbi.IND.scb_credit_growth,,,warning,short_history,Only 1 distinct reference periods
+rbi.IND.scb_credit_growth,,,warning,stale,"118 days since reference, review threshold 40"
+wdi.BRA.cpi_inflation,2004-01-01,1a8850866051261a3008cbf5de499cee981bead5ced4ef2fe29e3602f347ee8e,warning,jump_review,"Review adjacent A change from 2003-01-01, original value retained"
+wdi.BRA.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.BRA.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.BRA.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.BRA.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.BRA.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.BRA.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.BRA.real_gdp_growth,2021-01-01,b7eda123070786561e98b800896b7c935dc8851e53af9a7fbe734c0e4b26cacf,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+wdi.BRA.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.BRA.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.BRA.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.BRA.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.CAN.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.CAN.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.real_gdp_growth,2021-01-01,e2d2224055af0d60adf87510e1c8e1d0082c8cab2d7f1528929df6d35b12e564,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+wdi.CAN.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.trade_share,2009-01-01,0696b31cbac8723c3c9cb6c053e27cdfc8c72703f675075b1a4004b364db8d05,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+wdi.CAN.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CAN.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.CHN.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.CHN.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.trade_share,2003-01-01,e6172021aeb38e07ca188b60019af4a8050ad64d2070b8d2a92a621a0f531214,warning,jump_review,"Review adjacent A change from 2002-01-01, original value retained"
+wdi.CHN.trade_share,2009-01-01,0c87a78fadd3e316e2b31ace28598128d2faa16cca0ca3e7a7c9b2b83eea6407,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+wdi.CHN.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.CHN.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.DEU.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.DEU.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.real_gdp_growth,2010-01-01,61c676a706214b15200454c392b5e4ee34784aa74358311e55dd6532254bea54,warning,jump_review,"Review adjacent A change from 2009-01-01, original value retained"
+wdi.DEU.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.trade_share,2009-01-01,fbe16dbb6f34be866bb4480cb15047ce878925b7a8830a2e6a72d0055d26a711,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+wdi.DEU.trade_share,2022-01-01,9f8b0b9dd3cf32e6accee5bb870fb8916d41abcf8b2bc1498b34b2c58fef8e32,warning,jump_review,"Review adjacent A change from 2021-01-01, original value retained"
+wdi.DEU.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.DEU.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.FRA.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.FRA.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.real_gdp_growth,2020-01-01,0f7103cb627f05203802d51dd5872866b01534a26ac649dcebd5e1897ba44c57,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+wdi.FRA.real_gdp_growth,2021-01-01,c6534f1779597d5848e9838b8f0dea43acdc24265ab6c37d822503e93f7128dd,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+wdi.FRA.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.trade_share,2022-01-01,d7c29718e007a94d57506e618acfcaa3bce7d0a2a1652b6abd71fc6e7aa1a7b0,warning,jump_review,"Review adjacent A change from 2021-01-01, original value retained"
+wdi.FRA.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.FRA.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.GBR.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.GBR.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.real_gdp_growth,2020-01-01,f93dae7d2e63860db290374425ef869fe83a1c7a7269c8b437bc0e167f93eda3,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+wdi.GBR.real_gdp_growth,2021-01-01,cce0cf30841ab995432527e070482367a14e2378726d17440fd46da66e4a7048,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+wdi.GBR.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.trade_share,2022-01-01,28ec489666a377781d8abfff39638e2bc72a814794e3e44c3e18ec620007dcec,warning,jump_review,"Review adjacent A change from 2021-01-01, original value retained"
+wdi.GBR.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.GBR.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.IND.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.IND.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.real_gdp_growth,2020-01-01,9581166ff1aa9d3b384299c3cc89459fb01ef8a90bf864108af269fb9b7538a3,warning,jump_review,"Review adjacent A change from 2019-01-01, original value retained"
+wdi.IND.real_gdp_growth,2021-01-01,760d83fed3cd05e683c9af0e319ca7c5023e50185be8c4c2f34c61ad328880e0,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+wdi.IND.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.IND.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.JPN.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.JPN.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.real_gdp_growth,2010-01-01,44f3c6b17e4fa2b6473a96be78e62b872ce3ce346152aa2dd7b765541e6aeeda,warning,jump_review,"Review adjacent A change from 2009-01-01, original value retained"
+wdi.JPN.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.trade_share,2009-01-01,277fb0492384102bd9b84d5093bc7518696a72f7bb0b4f4ed8ab0011a286d644,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+wdi.JPN.trade_share,2022-01-01,5e7f88e50c391dbcd0315ed9de7698fb9506a4a2774423804fa78e0c2738922b,warning,jump_review,"Review adjacent A change from 2021-01-01, original value retained"
+wdi.JPN.trade_share,,,warning,native_missing,1 null observations
+wdi.JPN.trade_share,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.JPN.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.JPN.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.KOR.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.KOR.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.trade_share,2004-01-01,9e46c9181515f94f0daa4fc8b7651f364a7f70bb11bf6d673f465ade03519985,warning,jump_review,"Review adjacent A change from 2003-01-01, original value retained"
+wdi.KOR.trade_share,2008-01-01,5bdea94a98c3bea116adea30f14267c471c3db77bec663521d9e4ecadd0fc79e,warning,jump_review,"Review adjacent A change from 2007-01-01, original value retained"
+wdi.KOR.trade_share,2009-01-01,8810f03720e811c9a92da300ce22973fb64853dc22f36fb21ea29a480e8e90c8,warning,jump_review,"Review adjacent A change from 2008-01-01, original value retained"
+wdi.KOR.trade_share,2011-01-01,a31f89a226e09c374f858da474864383e181fcf0d9b4914e13f45ee975e1ee1b,warning,jump_review,"Review adjacent A change from 2010-01-01, original value retained"
+wdi.KOR.trade_share,2015-01-01,a06fed7f62ea2cf7354635339d239fd3dbd7b4fdac2170e44e8c59bbc4bb35ef,warning,jump_review,"Review adjacent A change from 2014-01-01, original value retained"
+wdi.KOR.trade_share,2021-01-01,ad8f2c5d50b47463506509703562f245bdd712d9d08b29c873053ad7c680f701,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+wdi.KOR.trade_share,2022-01-01,485c74e3303fc6b9ef0e025130c741ecf75819c61dcad19493c28843f33acd2e,warning,jump_review,"Review adjacent A change from 2021-01-01, original value retained"
+wdi.KOR.trade_share,2023-01-01,ea357574f9b852ef02055a9610d5dd2b41a29e87db4e131d3ff3e879ee92b572,warning,jump_review,"Review adjacent A change from 2022-01-01, original value retained"
+wdi.KOR.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.KOR.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.cpi_inflation,,,warning,native_missing,1 null observations
+wdi.USA.cpi_inflation,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.USA.cpi_inflation,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.current_account_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.life_expectancy_at_birth,,,warning,native_missing,1 null observations
+wdi.USA.life_expectancy_at_birth,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.USA.life_expectancy_at_birth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.population,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.real_gdp_growth,2021-01-01,046167d23ef39d8999f01e6162a8b6a2e75bb9bd8ec2ba98be87a12e78f570cf,warning,jump_review,"Review adjacent A change from 2020-01-01, original value retained"
+wdi.USA.real_gdp_growth,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.real_gdp_per_capita,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.trade_share,,,warning,native_missing,1 null observations
+wdi.USA.trade_share,,,warning,stale,"726 days since reference, review threshold 550"
+wdi.USA.trade_share,,,warning,year_label,National period unverified. Compare year labels only.
+wdi.USA.unemployment_ilo,,,warning,year_label,National period unverified. Compare year labels only.

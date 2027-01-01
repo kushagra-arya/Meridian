@@ -1,0 +1,189 @@
+.lens-nav {
+  display: flex;
+  gap: 25px;
+  border-bottom: 1px solid var(--control-edge);
+  margin: -4px 0 22px;
+}
+.lens-nav button {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--sub);
+  padding: 12px 5px 14px;
+  border-bottom: 2px solid transparent;
+  position: relative;
+  bottom: -1px;
+  font-weight: 500;
+}
+.lens-nav button:hover,
+.lens-nav [aria-pressed="true"] {
+  color: var(--accent);
+}
+.lens-nav [aria-pressed="true"] {
+  border-color: currentColor;
+  font-weight: 600;
+}
+.lens-body {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--gap);
+  margin-bottom: 20px;
+}
+.lens-inputs {
+  width: clamp(280px, 25%, 340px);
+  flex: none;
+}
+.lens-inputs p {
+  color: var(--text);
+  line-height: 1.62;
+  font-size: 13.5px;
+  text-wrap: pretty;
+}
+.lens-chart {
+  min-width: 0;
+  flex: 1;
+}
+.lens-chart .statline {
+  gap: 10px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.lens-chart .statline > div {
+  padding-right: 0;
+}
+.lens-chart .statline strong {
+  font-size: clamp(21px, 1.7vw, 30px);
+}
+.lens-mode {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: end;
+}
+.lens-period,
+.lens-control > span,
+.lens-control small {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+.lens-control {
+  display: block;
+  cursor: pointer;
+  margin: 23px 0;
+}
+.lens-control > span,
+.lens-period {
+  font-size: 13px;
+  font-weight: 530;
+}
+.lens-control output {
+  font: 500 13px var(--font-mono);
+  color: var(--accent);
+  white-space: nowrap;
+}
+.lens-control small {
+  font: 400 11px var(--font-mono);
+  color: var(--muted);
+}
+.lens-control input[type="range"] {
+  width: 100%;
+  padding: 0;
+  display: block;
+  height: 32px;
+  cursor: pointer;
+  accent-color: var(--accent);
+  border: none;
+  background: none;
+}
+.lens-period {
+  margin: 22px 0;
+}
+.lens-save {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid var(--edge);
+  color: var(--sub);
+  font-size: 12.5px;
+  line-height: 1.6;
+}
+.lens-ledger {
+  margin-top: 16px;
+  padding-top: 15px;
+  border-top: 1px solid var(--edge);
+  color: var(--text);
+}
+.lens-ledger summary {
+  font-size: 13px;
+  font-weight: 540;
+}
+.lens-chart .chartfoot {
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+@media (max-width: 1220px) {
+  .lens-inputs + .lens-chart .statline {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+  }
+  .lens-inputs + .lens-chart .statline > div:nth-child(odd) {
+    border: 0;
+    padding: 0;
+  }
+}
+@media (max-width: 875px) {
+  .lens-body {
+    display: block;
+  }
+  .lens-inputs {
+    width: 100%;
+    margin-bottom: var(--gap);
+  }
+  .lens-chart .statline {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lens-inputs .lens-control {
+    margin: 15px 0;
+  }
+  .lens-nav {
+    gap: 14px;
+  }
+  .lens-period {
+    justify-content: flex-start;
+    gap: 16px;
+    margin: 14px 0;
+  }
+}
+@media (max-width: 590px) {
+  .lens-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    border: 0;
+    margin-bottom: 14px;
+  }
+  .lens-nav button {
+    padding: 10px;
+    border: 1px solid var(--edge);
+    border-radius: 7px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .lens-nav button[aria-pressed="true"] {
+    background: var(--active);
+    border-color: var(--active-edge);
+  }
+  .lens-chart .panelhead h2 {
+    font-size: 16px;
+  }
+  .lens-chart .statline > div:nth-child(odd) {
+    border: 0;
+    padding: 0;
+  }
+  .lens-chart .statline strong {
+    font-size: 22px;
+  }
+  .lens-mode {
+    justify-content: flex-start;
+  }
+}

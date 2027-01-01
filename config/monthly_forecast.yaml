@@ -1,0 +1,58 @@
+version: monthly-direct-v1
+seed: 807
+horizons: [1, 3, 6]
+embargo_months: 1
+# Inclusive origin months. Six-month gaps let all selection and calibration outcomes mature.
+splits:
+  USA:
+    validation: ['2015-01-01', '2017-12-01']
+    calibration: ['2018-07-01', '2021-12-01']
+    test_start: '2022-07-01'
+  IND:
+    # Development inside the first 120-point history. No sub-minimum window is an outer score.
+    validation: ['2019-01-01', '2020-12-01']
+    calibration: ['2021-07-01', '2023-06-01']
+    test_start: '2024-01-01'
+targets:
+  usa_cpi:
+    country: USA
+    method: cpi_forecast
+    series: fred.USA.cpi_headline
+    provider_code: CPIAUCNS
+    transform: YoY
+    base: 1982-84
+    adjustment: NSA
+  ind_cpi:
+    country: IND
+    method: cpi_forecast
+    series: mospi.IND.cpi_headline_2024_linked
+    provider_code: All India Combined general CPI
+    transform: YoY
+    base: '2024'
+    adjustment: unknown
+    break_month: '2025-01-01'
+  usa_ip:
+    country: USA
+    method: industrial_production
+    series: fred.USA.industrial_production
+    provider_code: INDPRO
+    transform: YoY
+    base: '2022'
+    adjustment: SA
+  usa_unemployment:
+    country: USA
+    method: unemployment
+    series: fred.USA.unemployment
+    provider_code: UNRATE
+    transform: level
+    base: null
+    adjustment: SA
+selection:
+  simplicity_tolerance: 0.03
+  inner_min: 60
+  min_validation: 18
+  min_calibration: {80: 19, 95: 39}
+  lightgbm_min_pairs: 140
+  ets_alphas: [0.2, 0.5, 0.8, 1.0]
+  elastic_net: {alpha: 0.05, l1_ratio: 0.5, max_iter: 5000, tol: 0.000001}
+  lightgbm: {n_estimators: 24, learning_rate: 0.05, max_depth: 2, num_leaves: 3, min_child_samples: 30, max_bin: 31}

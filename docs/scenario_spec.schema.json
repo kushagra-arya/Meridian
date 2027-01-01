@@ -1,0 +1,75 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "pattern": "^[a-z][a-z0-9_]{0,47}$",
+      "title": "Name",
+      "type": "string"
+    },
+    "economy": {
+      "default": "USA",
+      "enum": [
+        "USA",
+        "IND"
+      ],
+      "title": "Economy",
+      "type": "string"
+    },
+    "horizon": {
+      "maximum": 4,
+      "minimum": 1,
+      "title": "Horizon",
+      "type": "integer"
+    },
+    "variable": {
+      "enum": [
+        "funds",
+        "payroll"
+      ],
+      "title": "Variable",
+      "type": "string"
+    },
+    "unit": {
+      "enum": [
+        "pp",
+        "bp"
+      ],
+      "title": "Unit",
+      "type": "string"
+    },
+    "kind": {
+      "enum": [
+        "impulse",
+        "sustained",
+        "path"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "implementation": {
+      "format": "date",
+      "title": "Implementation",
+      "type": "string"
+    },
+    "values": {
+      "items": {
+        "type": "number"
+      },
+      "maxItems": 4,
+      "minItems": 1,
+      "title": "Values",
+      "type": "array"
+    }
+  },
+  "required": [
+    "name",
+    "horizon",
+    "variable",
+    "unit",
+    "kind",
+    "implementation",
+    "values"
+  ],
+  "title": "Spec",
+  "type": "object"
+}

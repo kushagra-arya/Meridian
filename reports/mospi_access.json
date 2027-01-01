@@ -1,0 +1,296 @@
+{
+  "page_one": [
+    {
+      "id": "mospi_login",
+      "method": "POST",
+      "url": "https://api.mospi.gov.in/api/users/login",
+      "http": 200,
+      "bytes_read": 475,
+      "result": "authenticated",
+      "retrieved_utc": "2026-12-27T00:46:45+00:00",
+      "media": "application/json",
+      "declared_bytes": "475",
+      "server_date": "Sun, 27 Dec 2026 00:46:46 GMT",
+      "elapsed_ms": 375
+    },
+    {
+      "id": "cpi_groups_authorized",
+      "method": "GET",
+      "url": "https://api.mospi.gov.in/api/cpi/getCPIIndex?base_year=2012&series=Current&year=2024&month_code=1&state_code=99&sector_code=3&page=1&Format=JSON",
+      "http": 200,
+      "bytes_read": 2103,
+      "result": "sample",
+      "retrieved_utc": "2026-12-27T00:46:45+00:00",
+      "media": "application/json",
+      "declared_bytes": "2103",
+      "server_date": "Sun, 27 Dec 2026 00:46:46 GMT",
+      "sha256_read": "c434529065ac590b4ef8f2ea1b74b33e924e7dd213b24dd2fe47fffe3282f364",
+      "elapsed_ms": 422,
+      "page": {
+        "page": 1,
+        "totalRecords": 28,
+        "totalPages": 3,
+        "recordPerPage": 10
+      },
+      "records": 10,
+      "first": "2024-01",
+      "last": "2024-01",
+      "fields": [
+        "baseyear",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "group",
+        "subgroup",
+        "index",
+        "inflation",
+        "status"
+      ],
+      "coverage": {
+        "2012/All India/Combined/Consumer Food Price/Consumer Food Price-Overall": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Fuel and Light/Fuel and Light-Overall": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Housing/Housing-Overall": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Miscellaneous/Education": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Miscellaneous/Health": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Miscellaneous/Household Goods and Services": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Miscellaneous/Miscellaneous-Overall": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Miscellaneous/Personal Care and Effects": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Miscellaneous/Recreation and Amusement": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Miscellaneous/Transport and Communication": [
+          "2024-01"
+        ]
+      }
+    },
+    {
+      "id": "mospi_iip_authorized",
+      "method": "GET",
+      "url": "https://api.mospi.gov.in/api/iip/getIIPMonthly?base_year=2011-12&year=2024&month_code=1&type=Sectoral&page=1&Format=JSON",
+      "http": 200,
+      "bytes_read": 2043,
+      "result": "sample",
+      "retrieved_utc": "2026-12-27T00:46:46+00:00",
+      "media": "application/json",
+      "declared_bytes": "2043",
+      "server_date": "Sun, 27 Dec 2026 00:46:47 GMT",
+      "sha256_read": "42be7ff5d6c7f6d62dc62fa3eb2fb8d751cc3ef032092798c324f82ab2c1c8ac",
+      "elapsed_ms": 157,
+      "page": {
+        "page": 1,
+        "totalRecords": 26,
+        "totalPages": 3,
+        "recordPerPage": 10
+      },
+      "records": 10,
+      "first": "2024-01",
+      "last": "2024-01",
+      "fields": [
+        "base_year",
+        "year",
+        "month",
+        "type",
+        "category",
+        "sub_category",
+        "index",
+        "growth_rate"
+      ],
+      "coverage": {
+        "2011-12/Manufacturing/Manufacture of Beverages": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Food Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Leather and Related Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Paper and Paper Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Textiles": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Tobacco Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Wearing Apparel": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Wood and Products of Wood and Cork, Except Furniture; Manufacture of Articles of Straw and Plaiting Materials": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Printing and Reproduction of Recorded Media": [
+          "2024-01"
+        ],
+        "2011-12/Mining": [
+          "2024-01"
+        ]
+      }
+    }
+  ],
+  "page_two": [
+    {
+      "id": "mospi_login",
+      "method": "POST",
+      "url": "https://api.mospi.gov.in/api/users/login",
+      "http": 200,
+      "bytes_read": 475,
+      "result": "authenticated",
+      "retrieved_utc": "2026-12-27T00:47:01+00:00",
+      "media": "application/json",
+      "declared_bytes": "475",
+      "server_date": "Sun, 27 Dec 2026 00:47:03 GMT",
+      "elapsed_ms": 203
+    },
+    {
+      "id": "mospi_iip_page2",
+      "method": "GET",
+      "url": "https://api.mospi.gov.in/api/iip/getIIPMonthly?base_year=2011-12&year=2024&month_code=1&type=Sectoral&page=2&Format=JSON",
+      "http": 200,
+      "bytes_read": 2170,
+      "result": "sample",
+      "retrieved_utc": "2026-12-27T00:47:01+00:00",
+      "media": "application/json",
+      "declared_bytes": "2170",
+      "server_date": "Sun, 27 Dec 2026 00:47:02 GMT",
+      "sha256_read": "867cfa25ac22cd5cafbba835759c187ce58c841a373bcbd42d7f085ac8bf2e8b",
+      "elapsed_ms": 203,
+      "page": {
+        "page": 2,
+        "totalRecords": 26,
+        "totalPages": 3,
+        "recordPerPage": 10
+      },
+      "records": 10,
+      "first": "2024-01",
+      "last": "2024-01",
+      "fields": [
+        "base_year",
+        "year",
+        "month",
+        "type",
+        "category",
+        "sub_category",
+        "index",
+        "growth_rate"
+      ],
+      "coverage": {
+        "2011-12/Manufacturing/Manufacture of Basic Metals": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Chemicals and Chemical Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Coke and Refined Petroleum Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Computer, Electronic and Optical Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Electrical Equipment": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Fabricated Metal Products, Except Machinery and Equipment": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Machinery and Equipment n.e.c.": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Other Non-metallic Mineral Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of Rubber and Plastics Products": [
+          "2024-01"
+        ],
+        "2011-12/Manufacturing/Manufacture of basic pharmaceutical products and pharmaceutical preparations": [
+          "2024-01"
+        ]
+      }
+    },
+    {
+      "id": "cpi_groups_page2",
+      "method": "GET",
+      "url": "https://api.mospi.gov.in/api/cpi/getCPIIndex?base_year=2012&series=Current&year=2024&month_code=1&state_code=99&sector_code=3&page=2&Format=JSON",
+      "http": 200,
+      "bytes_read": 2121,
+      "result": "sample",
+      "retrieved_utc": "2026-12-27T00:47:02+00:00",
+      "media": "application/json",
+      "declared_bytes": "2121",
+      "server_date": "Sun, 27 Dec 2026 00:47:02 GMT",
+      "sha256_read": "cc9ff31bd67d924521243cbfbadbd70e251617c1944f2afa87f7ae2e9a3d31eb",
+      "elapsed_ms": 188,
+      "page": {
+        "page": 2,
+        "totalRecords": 28,
+        "totalPages": 3,
+        "recordPerPage": 10
+      },
+      "records": 10,
+      "first": "2024-01",
+      "last": "2024-01",
+      "fields": [
+        "baseyear",
+        "year",
+        "month",
+        "state",
+        "sector",
+        "group",
+        "subgroup",
+        "index",
+        "inflation",
+        "status"
+      ],
+      "coverage": {
+        "2012/All India/Combined/Clothing and Footwear/Clothing": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Clothing and Footwear/Clothing and Footwear-Overall": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Clothing and Footwear/Footwear": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Food and Beverages/Cereals and Products": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Food and Beverages/Egg": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Food and Beverages/Fruits": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Food and Beverages/Meat and Fish": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Food and Beverages/Milk and Products": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Food and Beverages/Oils and Fats": [
+          "2024-01"
+        ],
+        "2012/All India/Combined/Pan, Tobacco and Intoxicants/Pan, Tobacco and Intoxicants-Overall": [
+          "2024-01"
+        ]
+      }
+    }
+  ]
+}

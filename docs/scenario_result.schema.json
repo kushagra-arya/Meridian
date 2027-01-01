@@ -1,0 +1,529 @@
+{
+  "$defs": {
+    "Estimate": {
+      "additionalProperties": false,
+      "properties": {
+        "exposure_lag": {
+          "title": "Exposure Lag",
+          "type": "integer"
+        },
+        "first_target": {
+          "format": "date",
+          "title": "First Target",
+          "type": "string"
+        },
+        "last_target": {
+          "format": "date",
+          "title": "Last Target",
+          "type": "string"
+        },
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "intercept": {
+          "title": "Intercept",
+          "type": "number"
+        },
+        "gdp": {
+          "title": "Gdp",
+          "type": "number"
+        },
+        "payroll": {
+          "title": "Payroll",
+          "type": "number"
+        },
+        "funds": {
+          "title": "Funds",
+          "type": "number"
+        },
+        "penalty": {
+          "title": "Penalty",
+          "type": "number"
+        },
+        "vif": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Vif",
+          "type": "object"
+        },
+        "residual_acf1": {
+          "title": "Residual Acf1",
+          "type": "number"
+        },
+        "residual_sd": {
+          "title": "Residual Sd",
+          "type": "number"
+        }
+      },
+      "required": [
+        "exposure_lag",
+        "first_target",
+        "last_target",
+        "n",
+        "intercept",
+        "gdp",
+        "payroll",
+        "funds",
+        "penalty",
+        "vif",
+        "residual_acf1",
+        "residual_sd"
+      ],
+      "title": "Estimate",
+      "type": "object"
+    },
+    "Limit": {
+      "additionalProperties": false,
+      "properties": {
+        "low_pp": {
+          "title": "Low Pp",
+          "type": "number"
+        },
+        "high_pp": {
+          "title": "High Pp",
+          "type": "number"
+        },
+        "observed_min": {
+          "title": "Observed Min",
+          "type": "number"
+        },
+        "observed_max": {
+          "title": "Observed Max",
+          "type": "number"
+        },
+        "typical_low": {
+          "title": "Typical Low",
+          "type": "number"
+        },
+        "typical_high": {
+          "title": "Typical High",
+          "type": "number"
+        },
+        "step_min": {
+          "title": "Step Min",
+          "type": "number"
+        },
+        "step_max": {
+          "title": "Step Max",
+          "type": "number"
+        }
+      },
+      "required": [
+        "low_pp",
+        "high_pp",
+        "observed_min",
+        "observed_max",
+        "typical_low",
+        "typical_high",
+        "step_min",
+        "step_max"
+      ],
+      "title": "Limit",
+      "type": "object"
+    },
+    "Range": {
+      "additionalProperties": false,
+      "properties": {
+        "point": {
+          "title": "Point",
+          "type": "number"
+        },
+        "lower80": {
+          "title": "Lower80",
+          "type": "number"
+        },
+        "upper80": {
+          "title": "Upper80",
+          "type": "number"
+        },
+        "lower95": {
+          "title": "Lower95",
+          "type": "number"
+        },
+        "upper95": {
+          "title": "Upper95",
+          "type": "number"
+        }
+      },
+      "required": [
+        "point",
+        "lower80",
+        "upper80",
+        "lower95",
+        "upper95"
+      ],
+      "title": "Range",
+      "type": "object"
+    },
+    "Score": {
+      "additionalProperties": false,
+      "properties": {
+        "horizon": {
+          "title": "Horizon",
+          "type": "integer"
+        },
+        "n": {
+          "title": "N",
+          "type": "integer"
+        },
+        "mae": {
+          "title": "Mae",
+          "type": "number"
+        },
+        "rmse": {
+          "title": "Rmse",
+          "type": "number"
+        },
+        "bias": {
+          "title": "Bias",
+          "type": "number"
+        },
+        "persistence_mae": {
+          "title": "Persistence Mae",
+          "type": "number"
+        },
+        "persistence_rmse": {
+          "title": "Persistence Rmse",
+          "type": "number"
+        },
+        "skill": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Skill"
+        },
+        "coverage80": {
+          "title": "Coverage80",
+          "type": "number"
+        },
+        "width80": {
+          "title": "Width80",
+          "type": "number"
+        },
+        "coverage95": {
+          "title": "Coverage95",
+          "type": "number"
+        },
+        "width95": {
+          "title": "Width95",
+          "type": "number"
+        }
+      },
+      "required": [
+        "horizon",
+        "n",
+        "mae",
+        "rmse",
+        "bias",
+        "persistence_mae",
+        "persistence_rmse",
+        "skill",
+        "coverage80",
+        "width80",
+        "coverage95",
+        "width95"
+      ],
+      "title": "Score",
+      "type": "object"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "series_id": {
+          "title": "Series Id",
+          "type": "string"
+        },
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "frequency": {
+          "title": "Frequency",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "adjustment": {
+          "title": "Adjustment",
+          "type": "string"
+        },
+        "base": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Base"
+        },
+        "attribution": {
+          "title": "Attribution",
+          "type": "string"
+        },
+        "start": {
+          "format": "date",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "format": "date",
+          "title": "End",
+          "type": "string"
+        },
+        "observed": {
+          "title": "Observed",
+          "type": "integer"
+        },
+        "missing": {
+          "title": "Missing",
+          "type": "integer"
+        },
+        "definition_id": {
+          "title": "Definition Id",
+          "type": "string"
+        },
+        "availability_basis": {
+          "title": "Availability Basis",
+          "type": "string"
+        }
+      },
+      "required": [
+        "series_id",
+        "code",
+        "frequency",
+        "unit",
+        "adjustment",
+        "base",
+        "attribution",
+        "start",
+        "end",
+        "observed",
+        "missing",
+        "definition_id",
+        "availability_basis"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "Step": {
+      "additionalProperties": false,
+      "properties": {
+        "horizon": {
+          "title": "Horizon",
+          "type": "integer"
+        },
+        "quarter": {
+          "format": "date",
+          "title": "Quarter",
+          "type": "string"
+        },
+        "exposure_month": {
+          "format": "date",
+          "title": "Exposure Month",
+          "type": "string"
+        },
+        "baseline_funds_pct": {
+          "title": "Baseline Funds Pct",
+          "type": "number"
+        },
+        "scenario_funds_pct": {
+          "title": "Scenario Funds Pct",
+          "type": "number"
+        },
+        "baseline_payroll_yoy": {
+          "title": "Baseline Payroll Yoy",
+          "type": "number"
+        },
+        "scenario_payroll_yoy": {
+          "title": "Scenario Payroll Yoy",
+          "type": "number"
+        },
+        "baseline": {
+          "$ref": "#/$defs/Range"
+        },
+        "scenario": {
+          "$ref": "#/$defs/Range"
+        },
+        "delta_pp": {
+          "$ref": "#/$defs/Range"
+        }
+      },
+      "required": [
+        "horizon",
+        "quarter",
+        "exposure_month",
+        "baseline_funds_pct",
+        "scenario_funds_pct",
+        "baseline_payroll_yoy",
+        "scenario_payroll_yoy",
+        "baseline",
+        "scenario",
+        "delta_pp"
+      ],
+      "title": "Step",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "record_type": {
+      "const": "conditional_research_scenario",
+      "default": "conditional_research_scenario",
+      "title": "Record Type",
+      "type": "string"
+    },
+    "run_id": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Run Id",
+      "type": "string"
+    },
+    "spec_id": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Spec Id",
+      "type": "string"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "model_id": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Model Id",
+      "type": "string"
+    },
+    "snapshot_id": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Snapshot Id",
+      "type": "string"
+    },
+    "cutoff": {
+      "format": "date",
+      "title": "Cutoff",
+      "type": "string"
+    },
+    "recorded_at": {
+      "format": "date-time",
+      "title": "Recorded At",
+      "type": "string"
+    },
+    "target": {
+      "default": "US quarterly real GDP YoY percent, calendar quarters",
+      "title": "Target",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Sources",
+      "type": "array"
+    },
+    "estimate": {
+      "$ref": "#/$defs/Estimate"
+    },
+    "limits": {
+      "additionalProperties": {
+        "$ref": "#/$defs/Limit"
+      },
+      "title": "Limits",
+      "type": "object"
+    },
+    "bootstrap": {
+      "additionalProperties": true,
+      "title": "Bootstrap",
+      "type": "object"
+    },
+    "validation_start": {
+      "format": "date",
+      "title": "Validation Start",
+      "type": "string"
+    },
+    "validation_end": {
+      "format": "date",
+      "title": "Validation End",
+      "type": "string"
+    },
+    "anchor_month": {
+      "format": "date",
+      "title": "Anchor Month",
+      "type": "string"
+    },
+    "bridge_quarter": {
+      "format": "date",
+      "title": "Bridge Quarter",
+      "type": "string"
+    },
+    "bridge": {
+      "$ref": "#/$defs/Range"
+    },
+    "evaluation": {
+      "items": {
+        "$ref": "#/$defs/Score"
+      },
+      "title": "Evaluation",
+      "type": "array"
+    },
+    "steps": {
+      "items": {
+        "$ref": "#/$defs/Step"
+      },
+      "title": "Steps",
+      "type": "array"
+    },
+    "assumptions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "warnings": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Warnings",
+      "type": "array"
+    }
+  },
+  "required": [
+    "run_id",
+    "spec_id",
+    "model_version",
+    "model_id",
+    "snapshot_id",
+    "cutoff",
+    "recorded_at",
+    "sources",
+    "estimate",
+    "limits",
+    "bootstrap",
+    "validation_start",
+    "validation_end",
+    "anchor_month",
+    "bridge_quarter",
+    "bridge",
+    "evaluation",
+    "steps",
+    "assumptions",
+    "warnings"
+  ],
+  "title": "Result",
+  "type": "object"
+}

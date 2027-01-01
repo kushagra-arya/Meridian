@@ -1,0 +1,175 @@
+source,series_id,country_iso3,frequency,latest_period,latest_realized,stale_after_days,stale_status,indicator,provider_dataset,issue,age_days,failed,last_check
+alfred,alfred.USA.cpi_headline,USA,M,2026-11-01,2026-11-30,,snapshot_only,cpi_headline,BLS CPI,,27,False,2026-12-27
+alfred,alfred.USA.cpi_sa,USA,M,2026-11-01,2026-11-30,,snapshot_only,cpi_sa,BLS CPI,,27,False,2026-12-27
+alfred,alfred.USA.nonfarm_payrolls,USA,M,2026-11-01,2026-11-30,,snapshot_only,nonfarm_payrolls,BLS Employment Situation,,27,False,2026-12-27
+alfred,alfred.USA.real_gdp,USA,Q,2026-07-01,2026-09-30,,snapshot_only,real_gdp,BEA GDP,,88,False,2026-12-27
+alfred,alfred.USA.retail_food_sales,USA,M,2026-11-01,2026-11-30,,snapshot_only,retail_food_sales,Census Advance Monthly Sales,,27,False,2026-12-27
+alfred,alfred.USA.unemployment,USA,M,2026-11-01,2026-11-30,,snapshot_only,unemployment,BLS Employment Situation,,27,False,2026-12-27
+fred,fred.USA.bank_credit,USA,W,2026-12-03,2026-12-09,21,within_window,bank_credit,Board H.8,,18,False,2026-12-27
+fred,fred.USA.cpi_energy,USA,M,2026-11-01,2026-11-30,65,within_window,cpi_energy,BLS CPI,,27,False,2026-12-27
+fred,fred.USA.cpi_food,USA,M,2026-11-01,2026-11-30,65,within_window,cpi_food,BLS CPI,,27,False,2026-12-27
+fred,fred.USA.cpi_headline,USA,M,2026-11-01,2026-11-30,65,within_window,cpi_headline,BLS CPI,,27,False,2026-12-27
+fred,fred.USA.cpi_sa,USA,M,2026-11-01,2026-11-30,65,within_window,cpi_sa,BLS CPI,,27,False,2026-12-27
+fred,fred.USA.effective_funds,USA,M,2026-11-01,2026-11-30,65,within_window,effective_funds,Board H.15,,27,False,2026-12-27
+fred,fred.USA.industrial_production,USA,M,2026-11-01,2026-11-30,65,within_window,industrial_production,Board G.17,,27,False,2026-12-27
+fred,fred.USA.nonfarm_payrolls,USA,M,2026-11-01,2026-11-30,65,within_window,nonfarm_payrolls,BLS Employment Situation,,27,False,2026-12-27
+fred,fred.USA.real_gdp,USA,Q,2026-07-01,2026-09-30,120,within_window,real_gdp,BEA GDP,,88,False,2026-12-27
+fred,fred.USA.retail_food_sales,USA,M,2026-11-01,2026-11-30,65,within_window,retail_food_sales,Census Advance Monthly Sales,,27,False,2026-12-27
+fred,fred.USA.trade_balance_gs,USA,M,2026-10-01,2026-10-31,65,within_window,trade_balance_gs,BEA and Census international trade,,57,False,2026-12-27
+fred,fred.USA.treasury_10y,USA,D,2026-12-22,2026-12-22,8,within_window,treasury_10y,Board H.15,,5,False,2026-12-27
+fred,fred.USA.treasury_2y,USA,D,2026-12-22,2026-12-22,8,within_window,treasury_2y,Board H.15,,5,False,2026-12-27
+fred,fred.USA.unemployment,USA,M,2026-11-01,2026-11-30,65,within_window,unemployment,BLS Employment Situation,,27,False,2026-12-27
+fred,fred.USA.wti_spot,USA,D,2026-12-22,2026-12-22,8,within_window,wti_spot,EIA spot prices,,5,False,2026-12-27
+imf,imf.BRA.cpi_inflation,BRA,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.BRA.general_gov_gross_debt,BRA,A,2031-01-01,2025-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.BRA.general_gov_net_lending,BRA,A,2031-01-01,2025-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.BRA.real_gdp_growth,BRA,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CAN.cpi_inflation,CAN,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CAN.general_gov_gross_debt,CAN,A,2031-01-01,2025-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CAN.general_gov_net_lending,CAN,A,2031-01-01,2025-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CAN.real_gdp_growth,CAN,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CHN.cpi_inflation,CHN,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CHN.general_gov_gross_debt,CHN,A,2031-01-01,2025-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CHN.general_gov_net_lending,CHN,A,2031-01-01,2025-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.CHN.real_gdp_growth,CHN,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.DEU.cpi_inflation,DEU,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.DEU.general_gov_gross_debt,DEU,A,2031-01-01,2025-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.DEU.general_gov_net_lending,DEU,A,2031-01-01,2025-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.DEU.real_gdp_growth,DEU,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.FRA.cpi_inflation,FRA,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.FRA.general_gov_gross_debt,FRA,A,2031-01-01,2025-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.FRA.general_gov_net_lending,FRA,A,2031-01-01,2025-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.FRA.real_gdp_growth,FRA,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.GBR.cpi_inflation,GBR,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.GBR.general_gov_gross_debt,GBR,A,2031-01-01,2025-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.GBR.general_gov_net_lending,GBR,A,2031-01-01,2025-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.GBR.real_gdp_growth,GBR,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.IND.cpi_inflation,IND,A,2031-04-01,2026-03-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.IND.general_gov_gross_debt,IND,A,2031-04-01,2025-03-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.IND.general_gov_net_lending,IND,A,2031-04-01,2025-03-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.IND.real_gdp_growth,IND,A,2031-04-01,2026-03-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.JPN.cpi_inflation,JPN,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.JPN.general_gov_gross_debt,JPN,A,2031-01-01,2024-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.JPN.general_gov_net_lending,JPN,A,2031-01-01,2024-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.JPN.real_gdp_growth,JPN,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.KOR.cpi_inflation,KOR,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.KOR.general_gov_gross_debt,KOR,A,2031-01-01,2024-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.KOR.general_gov_net_lending,KOR,A,2031-01-01,2024-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.KOR.real_gdp_growth,KOR,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.USA.cpi_inflation,USA,A,2031-01-01,2025-12-31,550,within_window,cpi_inflation,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.USA.general_gov_gross_debt,USA,A,2031-01-01,2025-12-31,550,within_window,general_gov_gross_debt,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.USA.general_gov_net_lending,USA,A,2031-01-01,2025-12-31,550,within_window,general_gov_net_lending,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+imf,imf.USA.real_gdp_growth,USA,A,2031-01-01,2025-12-31,550,within_window,real_gdp_growth,IMF.RES:WEO 9.0.0,2026-10-13,75,False,2026-12-27
+mospi,mospi.IND.cpi_legacy_cfpi,IND,M,2025-12-01,2025-12-31,65,stale,cpi_legacy_cfpi,CPI API,,361,False,2026-12-27
+mospi,mospi.IND.cpi_legacy_general,IND,M,2013-05-01,2013-05-31,65,stale,cpi_legacy_general,CPI Back API,,4958,False,2026-12-27
+mospi,mospi.IND.iip_legacy_mining,IND,M,2026-03-01,2026-03-31,65,stale,iip_legacy_mining,IIP API,,271,False,2026-12-27
+mospi-release,mospi-release.IND.cpi_food,IND,M,2026-11-01,2026-11-30,65,within_window,cpi_food,CPI 2024 Annex I Combined,2026-12-14,27,False,
+mospi-release,mospi-release.IND.cpi_headline,IND,M,2026-11-01,2026-11-30,65,within_window,cpi_headline,CPI 2024 Annex I Combined,2026-12-14,27,False,
+mospi-release,mospi-release.IND.cpi_housing_utilities,IND,M,2026-11-01,2026-11-30,65,within_window,cpi_housing_utilities,CPI 2024 Annex I Combined,2026-12-14,27,False,
+mospi-release,mospi-release.IND.cpi_transport,IND,M,2026-11-01,2026-11-30,65,within_window,cpi_transport,CPI 2024 Annex I Combined,2026-12-14,27,False,
+mospi-release,mospi-release.IND.iip_electricity_gas,IND,M,2026-10-01,2026-10-31,65,within_window,iip_electricity_gas,IIP statement I,2026-11-30,57,False,
+mospi-release,mospi-release.IND.iip_manufacturing,IND,M,2026-10-01,2026-10-31,65,within_window,iip_manufacturing,IIP statement I,2026-11-30,57,False,
+mospi-release,mospi-release.IND.iip_mining,IND,M,2026-10-01,2026-10-31,65,within_window,iip_mining,IIP statement I,2026-11-30,57,False,
+mospi-release,mospi-release.IND.iip_overall,IND,M,2026-10-01,2026-10-31,65,within_window,iip_overall,IIP statement I,2026-11-30,57,False,
+mospi-release,mospi-release.IND.iip_water_waste,IND,M,2026-10-01,2026-10-31,65,within_window,iip_water_waste,IIP statement I,2026-11-30,57,False,
+mospi-release,mospi-release.IND.real_exports,IND,Q,2026-07-01,2026-09-30,130,within_window,real_exports,NAS Q2 FY2026-27 statement 2,2026-11-30,88,False,
+mospi-release,mospi-release.IND.real_gdp,IND,Q,2026-07-01,2026-09-30,130,within_window,real_gdp,NAS Q2 FY2026-27 statement 1,2026-11-30,88,False,
+mospi-release,mospi-release.IND.real_gva,IND,Q,2026-07-01,2026-09-30,130,within_window,real_gva,NAS Q2 FY2026-27 statement 1,2026-11-30,88,False,
+mospi-release,mospi-release.IND.real_imports,IND,Q,2026-07-01,2026-09-30,130,within_window,real_imports,NAS Q2 FY2026-27 statement 2,2026-11-30,88,False,
+mospi-release,mospi-release.IND.real_pfce,IND,Q,2026-07-01,2026-09-30,130,within_window,real_pfce,NAS Q2 FY2026-27 statement 2,2026-11-30,88,False,
+oecd,oecd.BRA.leading_indicator,BRA,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.CAN.leading_indicator,CAN,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.CHN.leading_indicator,CHN,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.DEU.leading_indicator,DEU,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.FRA.leading_indicator,FRA,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.GBR.leading_indicator,GBR,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.IND.leading_indicator,IND,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.JPN.leading_indicator,JPN,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.KOR.leading_indicator,KOR,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+oecd,oecd.USA.leading_indicator,USA,M,2026-11-01,2026-11-30,90,within_window,leading_indicator,OECD.SDD.STES DSD_STES@DF_CLI 4.1,,27,False,2026-12-27
+rbi,rbi.IND.broad_money,IND,fortnightly,2026-08-31,2026-08-31,40,stale,broad_money,WSS 6,2026-09-11,118,False,2026-12-27
+rbi,rbi.IND.inr_neer_40,IND,M,2026-10-01,2026-10-31,95,within_window,inr_neer_40,Bulletin 37 trade weighted 40 currencies,2026-11-25,57,False,2026-12-27
+rbi,rbi.IND.merch_exports,IND,M,2026-09-01,2026-09-30,95,within_window,merch_exports,Bulletin 32 DGCI&S,2026-11-25,88,False,2026-12-27
+rbi,rbi.IND.merch_imports,IND,M,2026-09-01,2026-09-30,95,within_window,merch_imports,Bulletin 32 DGCI&S,2026-11-25,88,False,2026-12-27
+rbi,rbi.IND.repo_week_end,IND,W,2026-12-12,2026-12-18,21,within_window,repo_week_end,WSS 5,2026-12-25,9,False,2026-12-27
+rbi,rbi.IND.scb_credit_growth,IND,fortnightly,2026-08-31,2026-08-31,40,stale,scb_credit_growth,WSS 4,2026-09-11,118,False,2026-12-27
+wdi,wdi.BRA.cpi_inflation,BRA,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.BRA.current_account_share,BRA,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.BRA.life_expectancy_at_birth,BRA,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.BRA.population,BRA,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.BRA.real_gdp_growth,BRA,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.BRA.real_gdp_per_capita,BRA,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.BRA.trade_share,BRA,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.BRA.unemployment_ilo,BRA,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.CAN.cpi_inflation,CAN,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.CAN.current_account_share,CAN,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.CAN.life_expectancy_at_birth,CAN,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.CAN.population,CAN,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.CAN.real_gdp_growth,CAN,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.CAN.real_gdp_per_capita,CAN,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.CAN.trade_share,CAN,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.CAN.unemployment_ilo,CAN,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.CHN.cpi_inflation,CHN,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.CHN.current_account_share,CHN,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.CHN.life_expectancy_at_birth,CHN,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.CHN.population,CHN,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.CHN.real_gdp_growth,CHN,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.CHN.real_gdp_per_capita,CHN,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.CHN.trade_share,CHN,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.CHN.unemployment_ilo,CHN,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.DEU.cpi_inflation,DEU,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.DEU.current_account_share,DEU,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.DEU.life_expectancy_at_birth,DEU,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.DEU.population,DEU,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.DEU.real_gdp_growth,DEU,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.DEU.real_gdp_per_capita,DEU,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.DEU.trade_share,DEU,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.DEU.unemployment_ilo,DEU,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.FRA.cpi_inflation,FRA,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.FRA.current_account_share,FRA,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.FRA.life_expectancy_at_birth,FRA,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.FRA.population,FRA,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.FRA.real_gdp_growth,FRA,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.FRA.real_gdp_per_capita,FRA,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.FRA.trade_share,FRA,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.FRA.unemployment_ilo,FRA,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.GBR.cpi_inflation,GBR,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.GBR.current_account_share,GBR,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.GBR.life_expectancy_at_birth,GBR,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.GBR.population,GBR,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.GBR.real_gdp_growth,GBR,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.GBR.real_gdp_per_capita,GBR,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.GBR.trade_share,GBR,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.GBR.unemployment_ilo,GBR,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.IND.cpi_inflation,IND,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.IND.current_account_share,IND,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.IND.life_expectancy_at_birth,IND,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.IND.population,IND,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.IND.real_gdp_growth,IND,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.IND.real_gdp_per_capita,IND,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.IND.trade_share,IND,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.IND.unemployment_ilo,IND,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.JPN.cpi_inflation,JPN,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.JPN.current_account_share,JPN,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.JPN.life_expectancy_at_birth,JPN,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.JPN.population,JPN,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.JPN.real_gdp_growth,JPN,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.JPN.real_gdp_per_capita,JPN,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.JPN.trade_share,JPN,A,2024-01-01,2024-12-31,550,stale,trade_share,WDI 2,,726,False,2026-12-27
+wdi,wdi.JPN.unemployment_ilo,JPN,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.KOR.cpi_inflation,KOR,A,2025-01-01,2025-12-31,550,within_window,cpi_inflation,WDI 2,,361,False,2026-12-27
+wdi,wdi.KOR.current_account_share,KOR,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.KOR.life_expectancy_at_birth,KOR,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.KOR.population,KOR,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.KOR.real_gdp_growth,KOR,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.KOR.real_gdp_per_capita,KOR,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.KOR.trade_share,KOR,A,2025-01-01,2025-12-31,550,within_window,trade_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.KOR.unemployment_ilo,KOR,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27
+wdi,wdi.USA.cpi_inflation,USA,A,2024-01-01,2024-12-31,550,stale,cpi_inflation,WDI 2,,726,False,2026-12-27
+wdi,wdi.USA.current_account_share,USA,A,2025-01-01,2025-12-31,550,within_window,current_account_share,WDI 2,,361,False,2026-12-27
+wdi,wdi.USA.life_expectancy_at_birth,USA,A,2024-01-01,2024-12-31,550,stale,life_expectancy_at_birth,WDI 2,,726,False,2026-12-27
+wdi,wdi.USA.population,USA,A,2025-01-01,,550,within_window,population,WDI 2,,361,False,2026-12-27
+wdi,wdi.USA.real_gdp_growth,USA,A,2025-01-01,2025-12-31,550,within_window,real_gdp_growth,WDI 2,,361,False,2026-12-27
+wdi,wdi.USA.real_gdp_per_capita,USA,A,2025-01-01,2025-12-31,550,within_window,real_gdp_per_capita,WDI 2,,361,False,2026-12-27
+wdi,wdi.USA.trade_share,USA,A,2024-01-01,2024-12-31,550,stale,trade_share,WDI 2,,726,False,2026-12-27
+wdi,wdi.USA.unemployment_ilo,USA,A,2025-01-01,,550,within_window,unemployment_ilo,WDI 2,,361,False,2026-12-27

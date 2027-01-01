@@ -1,0 +1,31 @@
+start: '2003-01-01'
+max_requests: 50
+# Each date is tied to a BEA release or calendar published by BEA.
+calendars:
+  2022q1: https://www.bea.gov/news/2022/gross-domestic-product-first-quarter-2022-advance-estimate
+  2022q2: https://www.bea.gov/news/2022/gross-domestic-product-second-quarter-2022-advance-estimate
+  2022q3: https://www.bea.gov/news/2022/gross-domestic-product-third-quarter-2022-advance-estimate
+  2023: https://www.bea.gov/news/2023/gross-domestic-product-fourth-quarter-and-year-2022-advance-estimate
+  2024: https://www.bea.gov/news/2024/gross-domestic-product-fourth-quarter-and-year-2023-advance-estimate
+  2025: https://www.bea.gov/news/schedule/full-2025
+  2026: https://www.bea.gov/news/schedule/full
+releases:
+  '2022-01-01': ['2022-04-28', 2022q1]
+  '2022-04-01': ['2022-07-28', 2022q2]
+  '2022-07-01': ['2022-10-27', 2022q3]
+  '2022-10-01': ['2023-01-26', 2023]
+  '2023-01-01': ['2023-04-27', 2023]
+  '2023-04-01': ['2023-07-27', 2023]
+  '2023-07-01': ['2023-10-26', 2023]
+  '2023-10-01': ['2024-01-25', 2024]
+  '2024-01-01': ['2024-04-25', 2024]
+  '2024-04-01': ['2024-07-25', 2024]
+  '2024-07-01': ['2024-10-30', 2024]
+  '2024-10-01': ['2025-01-30', 2025]
+  '2025-01-01': ['2025-04-30', 2025]
+  '2025-04-01': ['2025-07-30', 2025]
+  '2025-07-01': ['2025-12-23', 2025]
+  '2025-10-01': ['2026-02-20', 2026]
+  '2026-01-01': ['2026-04-30', 2026]
+  '2026-04-01': ['2026-07-30', 2026]
+  '2026-07-01': ['2026-10-29', 2026]

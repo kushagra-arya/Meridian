@@ -1,0 +1,17 @@
+version: us-bridge-v1
+economy: USA
+target: fred.USA.real_gdp
+quarterly: alfred.USA.real_gdp
+monthly: alfred.USA.nonfarm_payrolls
+provider_codes: [GDPC1, PAYEMS]
+# Fixed before the first walk-forward run. Five development quarters then fourteen test quarters.
+holdout_start: '2023-04-01'
+primary: ridge
+# penalty = n times this value on standardized predictors
+ridge_penalty: 0.10
+calibration_minimum: {80: 9, 95: 19}
+# Each entry is a separately archived date, not a release inferred from a month label.
+inference:
+  quarter: '2026-10-01'
+  train_as_of: '2026-09-30'
+  cuts: ['2026-10-31', '2026-11-30', '2026-12-26']

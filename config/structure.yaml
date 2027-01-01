@@ -1,0 +1,27 @@
+version: structure-v1
+targets:
+  usa_gdp: {series: fred.USA.real_gdp, code: GDPC1, base: '2017', frequency: Q, adjustment: SAAR}
+  usa_cpi: {series: fred.USA.cpi_headline, code: CPIAUCNS, base: 1982-84, frequency: M, adjustment: NSA}
+  ind_cpi:
+    series: mospi.IND.cpi_headline_2024_linked
+    code: All India Combined general CPI
+    base: '2024'
+    adjustment: unknown
+    frequency: M
+    change: '2025-01-01'
+    documentation: https://mospi.gov.in/uploads/documents/documents/1770891066052-Annexure_V.pdf
+regimes:
+  window: 2
+  windows: [1, 2, 4]
+  threshold_pp: 0.10
+  components: [1, 2, 3, 4]
+  seeds: [17, 53, 89]
+  tail: 0.05
+  min_share: 0.10
+  min_ari: 0.75
+  bic_gain: 6
+breaks:
+  multipliers: [1.5, 3.0, 6.0]
+  primary: 3.0
+  noise_clip: 0.02
+  tolerance: {Q: 1, M: 3}

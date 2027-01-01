@@ -1,0 +1,7 @@
+[
+  {"name":"unchanged","economy":"USA","horizon":4,"variable":"funds","unit":"pp","kind":"sustained","implementation":"2026-12-31","values":[0]},
+  {"name":"funds_once","economy":"USA","horizon":4,"variable":"funds","unit":"bp","kind":"impulse","implementation":"2026-12-31","values":[50]},
+  {"name":"funds_held","economy":"USA","horizon":4,"variable":"funds","unit":"bp","kind":"sustained","implementation":"2026-12-31","values":[50]},
+  {"name":"lighter_payroll_growth","economy":"USA","horizon":4,"variable":"payroll","unit":"pp","kind":"sustained","implementation":"2027-03-31","values":[-0.5]},
+  {"name":"payroll_path","economy":"USA","horizon":4,"variable":"payroll","unit":"pp","kind":"path","implementation":"2026-12-31","values":[-0.25,-0.5,-0.25,0]}
+]
