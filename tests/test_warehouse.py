@@ -13,10 +13,10 @@ import pyarrow.parquet as pq
 
 from meridian.ingest.contracts import period
 from meridian.warehouse import build as pipeline
-from meridian.warehouse.catalog import EXAMPLES, VIEWS, connect
+from meridian.warehouse.catalog import EXAMPLES, VIEWS, connect, create_catalog
 from meridian.warehouse.derive import comparable, monthly, pairs, ratio
 from meridian.warehouse.normalize import classify, economic_error, exact
-from meridian.warehouse.tables import SCHEMAS
+from meridian.warehouse.tables import SCHEMAS, write_tables
 
 RULES = {"breaks": {}}
 
@@ -167,6 +167,27 @@ class EconomicRules(TestCase):
                 db.execute("SELECT frequency,value FROM latest_observations ORDER BY 1").fetchall(),
                 [("A", 11), ("Q", 4)],
             )
+
+
+class CataloguePortability(TestCase):
+    def test_moved_catalogue_keeps_its_snapshot_day_and_file_boundary(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            original = root / "original"
+            original.mkdir()
+            write_tables(original, {name: [] for name in SCHEMAS})
+            cutoff = date(2024, 1, 1)
+            catalogue = original / "meridian.duckdb"
+            create_catalog(catalogue, original, cutoff)
+            archive = catalogue.read_bytes()
+            moved = original.rename(root / "moved")
+
+            with connect(moved) as db:
+                self.assertEqual(db.execute("SELECT snapshot_day()").fetchone(), (cutoff,))
+                self.assertEqual(db.execute("SELECT count(*) FROM observed_inputs").fetchone(), (0,))
+                with self.assertRaises(duckdb.Error):
+                    db.execute("SELECT * FROM read_csv('config/series_catalog.yaml')")
+            self.assertEqual((moved / catalogue.name).read_bytes(), archive)
 
 
 @skipUnless(Path("data/backfill/2026-12-27/checkpoints").is_dir(), "requires local Phase 03 archive")
