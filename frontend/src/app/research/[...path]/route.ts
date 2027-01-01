@@ -53,24 +53,32 @@ async function relay(req: NextRequest, ctx: Context) {
     return fail(403)
   try {
     const url = new URL(process.env.MERIDIAN_API_URL || "http://127.0.0.1:8765")
+    const protectedUpstream = url.protocol === "https:"
+    const token = process.env.MERIDIAN_API_TOKEN
     if (
       !["http:", "https:"].includes(url.protocol) ||
       (!hosted && (url.protocol !== "http:" || !["localhost", "127.0.0.1"].includes(url.hostname))) ||
+      (protectedUpstream && !token) ||
       url.username ||
       url.password
     )
       return fail(503)
     url.pathname = "/api/v1/" + path
     url.search = req.nextUrl.search
-    const signal = AbortSignal.any([req.signal, AbortSignal.timeout(20000)])
+    // A free HTTPS backend can take about a minute to wake after inactivity.
+    const signal = AbortSignal.any([req.signal, AbortSignal.timeout(protectedUpstream ? 90000 : 20000)])
     const body = post ? await req.text() : undefined
     if (body !== undefined && Buffer.byteLength(body) > 4096) return fail(413)
+    const upstreamHeaders = new Headers()
+    if (protectedUpstream) upstreamHeaders.set("Authorization", "Bearer " + token)
+    if (post) upstreamHeaders.set("Content-Type", "application/json")
     const res = await fetch(url, {
       method: req.method,
       redirect: "error",
       cache: "no-store",
       signal,
-      ...(post ? { headers: { "Content-Type": "application/json" }, body } : {}),
+      headers: upstreamHeaders,
+      body,
     })
     const headers = new Headers({ "cache-control": "private, no-store", "x-content-type-options": "nosniff" })
     for (const k of [

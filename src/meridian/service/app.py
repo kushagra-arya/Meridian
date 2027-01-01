@@ -3,6 +3,7 @@
 import logging
 import time
 from contextlib import asynccontextmanager
+from secrets import compare_digest
 
 from fastapi import Depends, FastAPI, Request
 from fastapi.exceptions import RequestValidationError, ResponseValidationError
@@ -23,6 +24,7 @@ def failure(code, headers=None):
         code, "error"
     )
     message = {
+        401: "API authentication required",
         404: "Resource unavailable",
         409: "Incompatible comparison or inactive snapshot",
         422: "Invalid or unsupported request",
@@ -55,8 +57,9 @@ def validate_query(request: Request):
             raise HTTPException(422, "Unsupported query parameter")
 
 
-def create_app(*, development=False, store=None, allowed_hosts=()):
+def create_app(*, development=False, store=None, allowed_hosts=(), api_token=None):
     state = store or Store()
+    expected_credential = f"Bearer {api_token}".encode("utf-8") if api_token else None
 
     @asynccontextmanager
     async def lifespan(app):
@@ -106,6 +109,12 @@ def create_app(*, development=False, store=None, allowed_hosts=()):
     async def boundary(request: Request, call_next):
         start = time.monotonic()
         try:
+            if expected_credential is not None:
+                credentials = request.headers.getlist("authorization")
+                if len(credentials) != 1 or not compare_digest(
+                    credentials[0].encode("utf-8"), expected_credential
+                ):
+                    return failure(401, {"WWW-Authenticate": "Bearer", "Cache-Control": "no-store"})
             if len(request.scope["query_string"]) > 2048 or len(request.url.path) > 200:
                 return failure(413)
             if request.method == "POST":

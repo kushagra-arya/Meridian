@@ -1,6 +1,45 @@
 # Deploy Meridian to Render
 
-Create two services from the same GitHub repository. FastAPI stays on Render's private network. Next.js provides the public dashboard and calls FastAPI from its server. Pick the **same Render region and workspace** for both services. The dashboard has no sign-in screen, so only deploy data that you have permission to show to its visitors. [Render private networking](https://render.com/docs/private-network)
+Create two services from the same GitHub repository. Next.js provides the public dashboard and calls FastAPI from its server. The dashboard has no sign-in screen, so only deploy data that you have permission to show to its visitors.
+
+## Render Free
+
+Use two **Free Web Services**. The FastAPI service restores a pinned bundle every time it starts. It accepts API calls only with the bearer token configured on the frontend server. Free services sleep when idle, have no persistent disk, and have a 512 MB memory limit. Test the selected snapshot on that plan before relying on it. [Render Free limits](https://render.com/docs/free) · [Render pricing](https://render.com/pricing)
+
+### Backend
+
+Prepare a reviewed **tar.gz** archive with the directories below at its root. The archive needs a matching warehouse snapshot and model registry. It should contain serving files only. Leave out environment files, writer locks, raw provider downloads, and any data that cannot be shared. Keep the archive outside Git. On Windows use `Get-FileHash -Algorithm SHA256 path-to-archive.tar.gz` to get the digest after the archive is finalized.
+
+| Directory in archive | Contents |
+| --- | --- |
+| `warehouse/` | Warehouse files, including `CURRENT.json` |
+| `service/` | Model registry files, including `CURRENT.json` |
+| `models/` | Artifacts used by the registry |
+| `coverage/`, `point_in_time/` | Optional reviewed supplemental or revision data |
+
+Provide the archive from a private storage endpoint that can return the full file directly over HTTPS without a redirect. Use a download URL and credential that will still work on later cold starts. An expiring signed URL must be rotated before it expires. The startup process allows up to 256 MiB of compressed data and 512 MiB after extraction.
+
+Create a **New > Web Service** with the Python runtime and choose **Free**. Leave **Root Directory** blank. Use the following settings. Keep Render's default TCP health check while setting up the service. Meridian only opens its port after verifying the data and matching registry. The HTTP `/health` endpoint requires the API token.
+
+| Setting | Value |
+| --- | --- |
+| Build Command | `python -m pip install -e .` |
+| Start Command | `python -m meridian.service serve --restore-bundle --host 0.0.0.0 --port "$PORT" --allowed-host "$RENDER_EXTERNAL_HOSTNAME"` |
+| `PYTHON_VERSION` | `3.12.10` |
+| `MERIDIAN_BUNDLE_URL` | Direct HTTPS download URL |
+| `MERIDIAN_BUNDLE_SHA256` | SHA-256 digest of the archive |
+| `MERIDIAN_BUNDLE_TOKEN` | Only if the storage endpoint requires a bearer token |
+| `MERIDIAN_API_TOKEN` | A random token of at least 32 characters using letters, digits, hyphens, or underscores |
+
+### Frontend and verification
+
+Create a **New > Web Service** with the Node runtime and choose **Free**. Use the [frontend build and start commands](#3-create-the-frontend) below. Set `NODE_VERSION=26.13.1`. Set `MERIDIAN_API_URL` to the backend's **public HTTPS URL** and set `MERIDIAN_API_TOKEN` to the same value as the backend. Both variables are server-only. Render supplies the frontend's public origin.
+
+First check that the direct backend URL with `/api/v1/status` appended returns **401** without credentials. Then check that the frontend URL with `/research/status` appended returns **200** and contains the expected snapshot ID. Open `/dashboard` and verify the charts. Repeat after a cold start and check the Render deployment logs and memory usage. If the backend exceeds the Free instance's memory, reduce the approved snapshot and retest before choosing a paid instance.
+
+## Paid setup with a private backend
+
+Pick the **same Render region and workspace** for both services. The backend stays on Render's private network. [Render private networking](https://render.com/docs/private-network)
 
 ## 1. Create the backend
 

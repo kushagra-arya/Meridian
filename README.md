@@ -29,7 +29,7 @@ Open the [dashboard](http://127.0.0.1:3140/dashboard). FastAPI listens on port 8
 
 ## Deploy to Render
 
-Run FastAPI as a **Private Service** and Next.js as a **Web Service** in the same region. Attach a persistent disk to the backend for the verified warehouse and model artifacts. Follow the [step-by-step Render guide](docs/RENDER.md).
+Follow the [Render guide](docs/RENDER.md) for two Free Web Services with startup data restoration, or a paid private backend with a persistent disk.
 
 ## Verify
 

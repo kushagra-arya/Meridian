@@ -49,3 +49,28 @@ it("rejects a hosted POST from another origin before calling the API", async () 
   expect(response.status).toBe(403)
   expect(fetchUpstream).not.toHaveBeenCalled()
 })
+
+it("sends only the server token to a protected HTTPS API", async () => {
+  vi.stubEnv("RENDER_EXTERNAL_URL", frontend)
+  vi.stubEnv("MERIDIAN_API_URL", "https://api.example")
+  vi.stubEnv("MERIDIAN_API_TOKEN", "server-test-token")
+  const fetchUpstream = vi.fn(async (_url: URL, options: RequestInit) => {
+    expect(new Headers(options.headers).get("authorization")).toBe("Bearer server-test-token")
+    expect(options.redirect).toBe("error")
+    return Response.json({ status: "ready" })
+  })
+  vi.stubGlobal("fetch", fetchUpstream)
+  const request = new NextRequest(frontend + "/research/status", {
+    headers: { host: new URL(frontend).host, authorization: "Bearer browser-test-token" },
+  })
+  const context = { params: Promise.resolve({ path: ["status"] }) }
+
+  const response = await GET(request, context)
+  expect(fetchUpstream).toHaveBeenCalledOnce()
+  expect(response.status).toBe(200)
+  expect(response.headers.has("authorization")).toBe(false)
+
+  vi.stubEnv("MERIDIAN_API_TOKEN", "")
+  expect((await GET(request, context)).status).toBe(503)
+  expect(fetchUpstream).toHaveBeenCalledOnce()
+})

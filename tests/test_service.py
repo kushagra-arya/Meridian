@@ -20,6 +20,22 @@ BASE = "/api/v1"
 
 
 class BoundaryTests(TestCase):
+    def test_hosted_api_requires_the_configured_bearer_token(self):
+        token = "test-token-for-hosted-service-only"
+        client = TestClient(create_app(api_token=token))
+        for path in ("/health", BASE + "/status", "/openapi.json"):
+            result = client.get(path)
+            self.assertEqual(result.status_code, 401)
+            self.assertEqual(result.headers["www-authenticate"], "Bearer")
+            self.assertNotIn(token, result.text)
+        self.assertEqual(
+            client.get("/openapi.json", headers={"Authorization": "Bearer wrong"}).status_code, 401
+        )
+        self.assertEqual(
+            client.get("/openapi.json", headers={"Authorization": f"Bearer {token}"}).status_code,
+            200,
+        )
+
     def test_offline_ineligible_unchanged_target(self):
         self.assertFalse(due("2026-11", "2026-11"))
         self.assertTrue(due("2026-11", "2026-12"))
